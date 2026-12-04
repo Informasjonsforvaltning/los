@@ -2,6 +2,9 @@
 
 ## Endringer etter RC1 til neste arbeidsutgave
 
+- RC1-temaet «Ikke-rutesatt persontransport» (`130030`) er tatt ut. Det smalere temaet «Drosje» har fått ny lokal ID `130062` og søkeordet «Taxi». Drosjeløyve og kjøreseddel for drosje inngår. Turbuss og turvognløyve faller utenfor. Bestillingstransport i det offentlige kollektivtilbudet er presisert under «Kollektivtransport».
+- «Bildeling» (`130063`) og «Deling av sykler og elsparkesykler» (`130064`) er nye temaer direkte under «Trafikk og transport». «Bilkollektiv» og «Bysykkel» er søkeord for hvert sitt tema. «El-sparkesykkel» er avgrenset til bruk og regler, og viser videre til delingstemaet for oversikter over ledige elsparkesykler.
+- «Reisebillett» heter nå «Billetter og takster» og beholder lokal ID `130027`, plasseringen under «Kollektivtransport» og medlemskapet i samlingen «Fylkeskommune». «Billett» og «Reisebillett» er søkeord.
 - «Kjøretøy» med undertemaer ligger nå direkte under «Trafikk og transport» og dekker kjøretøy på veg. «Se også» knytter «Vegtrafikk» og «Kjøretøy» sammen.
 - «Ladestasjon for kjøretøy» og «Drivstoffstasjon for kjøretøy» er flyttet fra «Energiinfrastruktur» til «Veginfrastruktur» med samme lokale ID-er. «Ladestasjon», «Drivstoffstasjon» og «Bensinstasjon» er søkeord.
 - «Døgnhvileplass» er et nytt tema under «Godstransport og logistikk». En gjensidig «Se også»-kobling gir en inngang fra «Rasteplass».
