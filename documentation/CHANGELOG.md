@@ -1,6 +1,8 @@
 # Endringslogg
 
-## Endringer etter RC1 til neste arbeidsutgave
+## Los 4.0 – arbeidsutgave 1 (4.0.0-rc.1.1), 2026-12-04
+
+Utgaven samler transportendringene etter høringen om RC1. Hele vokabularet følger med. Grunnlaget for endringene er samlet i [høringsoversikten](https://github.com/Informasjonsforvaltning/los/issues/496).
 
 - «Ruteplanlegging for bil» (`130065`) og «Ruteplanlegging for sykkel og gange» (`130066`) er nye temaer under «Trafikkinformasjon». En ruteplanlegger som dekker begge, kan merkes med begge temaene. «Ruteinformasjon» under «Kollektivtransport» dekker fortsatt planlegging av kollektivreiser.
 - RC1-temaet «Ikke-rutesatt persontransport» (`130030`) er tatt ut. Det smalere temaet «Drosje» har fått ny lokal ID `130062` og søkeordet «Taxi». Drosjeløyve og kjøreseddel for drosje inngår. Turbuss og turvognløyve faller utenfor. Bestillingstransport i det offentlige kollektivtilbudet er presisert under «Kollektivtransport».
