@@ -6,6 +6,7 @@
 - Tre gjensidige «Se også»-koblinger gir innganger fra «Infrastruktur» til «Transportinfrastruktur», fra «Transportinfrastruktur» til «Kollektivknutepunkt» og fra «Vegtrafikk» til «Vegnett». Merknader på bokmål og nynorsk viser til de nye plasseringene.
 - «Fritidsbåt» heter nå «Fritidsfartøy» og kan fortsatt finnes med det gamle navnet. «Fritidsfartøy» og «Vannscooter» ligger begge under «Fartøy» og er knyttet sammen med «Se også».
 - «Passasjerskip», «Lasteskip», «Lekter» og «Fiskefartøy» er nye temaer under «Skip». En «Se også»-kobling knytter «Fiskefartøy» til «Fiskeri og havbruk». «Flyttbar innretning til havs» er nytt tema direkte under «Fartøy».
+- Fire nye temaer ligger direkte under «Sjøfart»: «Bygging og ombygging av skip og flyttbare innretninger», «Tilsyn og sertifisering av fartøy», «Registrering av fartøy» og «Avgifter og gebyrer for fartøy». Søkeordene «Skipsbygg» og «Skipsbygging» leder til byggetemaet. Omtalen av registrering er flyttet fra «Skip» til «Registrering av fartøy».
 
 ## Release Candidate 1 – språk- og etikettkvalitet, 2026-08-24
 

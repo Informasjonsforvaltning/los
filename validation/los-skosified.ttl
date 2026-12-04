@@ -2581,6 +2581,50 @@ los:130043 a skos:Concept ;
         "Flyttbar innretning til havs"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130044 a skos:Concept ;
+    xkos:inclusionNote "nybygg og ombygging av skip og flyttbare innretninger til havs, blant annet prosjektering og dokumentasjon av byggearbeidet"@nb,
+        "nybygg og ombygging av skip og flyttbare innretningar til havs, mellom anna prosjektering og dokumentasjon av byggjearbeidet"@nn ;
+    skos:altLabel "Skipsbygg"@nb,
+        "Skipsbygging"@nb,
+        "Skipsbygg"@nn,
+        "Skipsbygging"@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Construction and conversion of ships and mobile offshore units"@en,
+        "Bygging og ombygging av skip og flyttbare innretninger"@nb,
+        "Bygging og ombygging av skip og flyttbare innretningar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130045 a skos:Concept ;
+    xkos:inclusionNote "tilsyn med skip og flyttbare innretninger, samt utstedelse og fornyelse av sertifikater for disse"@nb,
+        "tilsyn med skip og flyttbare innretningar, og utferding og fornying av sertifikat for desse"@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Vessel inspection and certification"@en,
+        "Tilsyn og sertifisering av fartøy"@nb,
+        "Tilsyn og sertifisering av fartøy"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130046 a skos:Concept ;
+    xkos:inclusionNote "nyregistrering av fartøy, registrering av eierskifte og registrering av pant og andre rettigheter i skipsregistrene"@nb,
+        "nyregistrering av fartøy, registrering av eigarskifte og registrering av pant og andre rettar i skipsregistra"@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Vessel registration"@en,
+        "Registrering av fartøy"@nb,
+        "Registrering av fartøy"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130047 a skos:Concept ;
+    xkos:inclusionNote "årsgebyr og registreringsgebyr for fartøy, losavgifter og sikkerhetsavgift for bruk av sjøtrafikksentraler"@nb,
+        "årsgebyr og registreringsgebyr for fartøy, losavgifter og tryggleiksavgift for bruk av sjøtrafikksentralar"@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Vessel dues and fees"@en,
+        "Avgifter og gebyrer for fartøy"@nb,
+        "Avgifter og gebyr for fartøy"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:140026 a skos:Concept ;
     xkos:inclusionNote "rutiner, ansvar, avvikshåndtering, dokumentasjon, risikovurdering og styringssystem"@nb,
         "rutinar, ansvar, avvikshandtering, dokumentasjon, risikovurdering og styringssystem"@nn ;
@@ -5526,23 +5570,6 @@ los:130009 a skos:Concept ;
         "Førarkort"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:130016 a skos:Concept ;
-    xkos:exclusionNote "Havner, kaier og farleder hører til Havneanlegg og farleder."@nb,
-        "Hamner, kaiar og farleier høyrer til Hamneanlegg og farleier."@nn ;
-    xkos:inclusionNote "fartøy, skipstrafikk, fritidsbåt, sjøtransport og tillatelse til å føre fartøy"@nb,
-        "fartøy, skipstrafikk, fritidsbåt, sjøtransport og løyve til å føre fartøy"@nn ;
-    skos:altLabel "Sjøtransport"@nb,
-        "Skipsfart"@nb,
-        "Sjøtransport"@nn,
-        "Skipsfart"@nn ;
-    skos:broader los:130001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130017 ;
-    skos:prefLabel "Maritime transport"@en,
-        "Sjøfart"@nb,
-        "Sjøfart"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:130021 a skos:Concept ;
     xkos:exclusionNote "Lufthavner, rullebaner og landingsplasser hører til Lufthavnanlegg."@nb,
         "Lufthamner, rullebanar og landingsplassar høyrer til Lufthamnanlegg."@nn ;
@@ -6469,8 +6496,8 @@ los:130017 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:130019 a skos:Concept ;
-    xkos:inclusionNote "passasjerskip, lasteskip, registrering av skip og skipsfart"@nb,
-        "passasjerskip, lasteskip, registrering av skip og skipsfart"@nn ;
+    xkos:inclusionNote "passasjerskip, lasteskip og skipsfart"@nb,
+        "passasjerskip, lasteskip og skipsfart"@nn ;
     skos:broader los:130017 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:130039,
@@ -6961,6 +6988,27 @@ los:120001 a skos:Concept ;
         "Sosial og økonomisk trygghet"@nb,
         "Sosial og økonomisk tryggleik"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:130016 a skos:Concept ;
+    xkos:exclusionNote "Havner, kaier og farleder hører til Havneanlegg og farleder."@nb,
+        "Hamner, kaiar og farleier høyrer til Hamneanlegg og farleier."@nn ;
+    xkos:inclusionNote "fartøy, skipstrafikk, fritidsbåt, sjøtransport og tillatelse til å føre fartøy"@nb,
+        "fartøy, skipstrafikk, fritidsbåt, sjøtransport og løyve til å føre fartøy"@nn ;
+    skos:altLabel "Sjøtransport"@nb,
+        "Skipsfart"@nb,
+        "Sjøtransport"@nn,
+        "Skipsfart"@nn ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130017,
+        los:130044,
+        los:130045,
+        los:130046,
+        los:130047 ;
+    skos:prefLabel "Maritime transport"@en,
+        "Sjøfart"@nb,
+        "Sjøfart"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:140011 a skos:Concept ;
