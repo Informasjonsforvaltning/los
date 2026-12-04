@@ -2723,6 +2723,28 @@ los:130058 a skos:Concept ;
         "Tryggleik til sjøs"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130059 a skos:Concept ;
+    xkos:inclusionNote "anlegg der fartøy kan lade batteriene sine, for eksempel et ladeanlegg for ferjer ved en kai"@nb,
+        "anlegg der fartøy kan lade batteria sine, til dømes eit ladeanlegg for ferjer ved ein kai"@nn ;
+    skos:broader los:150011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Vessel charging facility"@en,
+        "Ladeanlegg for fartøy"@nb,
+        "Ladeanlegg for fartøy"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130060 a skos:Concept ;
+    xkos:inclusionNote "anlegg der fartøy kan fylle drivstoff, for eksempel et bunkringsanlegg i en trafikkhavn eller en drivstoffpumpe ved en marina"@nb,
+        "anlegg der fartøy kan fylle drivstoff, til dømes eit bunkringsanlegg i ei trafikkhamn eller ei drivstoffpumpe ved ein marina"@nn ;
+    skos:altLabel "Bunkringsanlegg"@nb,
+        "Bunkringsanlegg"@nn ;
+    skos:broader los:150011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Vessel refuelling facility"@en,
+        "Drivstoffanlegg for fartøy"@nb,
+        "Drivstoffanlegg for fartøy"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:140026 a skos:Concept ;
     xkos:inclusionNote "rutiner, ansvar, avvikshåndtering, dokumentasjon, risikovurdering og styringssystem"@nb,
         "rutinar, ansvar, avvikshandtering, dokumentasjon, risikovurdering og styringssystem"@nn ;
@@ -7123,23 +7145,6 @@ los:140011 a skos:Concept ;
         "Landbruk, fiske og havbruk"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:150011 a skos:Concept ;
-    xkos:inclusionNote "havn, kai, terminal, farled, gjestehavn og ferjekai"@nb,
-        "hamn, kai, terminal, farlei, gjestehamn og ferjekai"@nn ;
-    skos:altLabel "Havn og farled"@nb,
-        "Hamn og farlei"@nn ;
-    skos:broader los:150002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130052,
-        los:130053,
-        los:150012,
-        los:150013,
-        los:150014 ;
-    skos:prefLabel "Port infrastructure and fairways"@en,
-        "Havneanlegg og farleder"@nb,
-        "Hamneanlegg og farleier"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:150033 a skos:Concept ;
     xkos:exclusionNote "Dette begrepet gjelder produksjonsanlegg, nett og annen fysisk energiinfrastruktur."@nb,
         "Dette begrepet gjeld produksjonsanlegg, nett og annan fysisk energiinfrastruktur."@nn ;
@@ -7550,6 +7555,25 @@ los:150002 a skos:Concept ;
         "Transportinfrastruktur"@nn ;
     skos:related los:150001,
         los:150016 ;
+    euvoc:status concept-status:CURRENT .
+
+los:150011 a skos:Concept ;
+    xkos:inclusionNote "havn, kai, terminal, farled, gjestehavn og ferjekai"@nb,
+        "hamn, kai, terminal, farlei, gjestehamn og ferjekai"@nn ;
+    skos:altLabel "Havn og farled"@nb,
+        "Hamn og farlei"@nn ;
+    skos:broader los:150002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130052,
+        los:130053,
+        los:130059,
+        los:130060,
+        los:150012,
+        los:150013,
+        los:150014 ;
+    skos:prefLabel "Port infrastructure and fairways"@en,
+        "Havneanlegg og farleder"@nb,
+        "Hamneanlegg og farleier"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:150065 a skos:Concept ;
