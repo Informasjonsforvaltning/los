@@ -4,6 +4,8 @@
 
 - «Transportinfrastruktur» er flyttet til «Trafikk og transport». «Kollektivknutepunkt» ligger under «Kollektivtransport». «Vegnett» ligger fortsatt under «Veginfrastruktur».
 - Tre gjensidige «Se også»-koblinger gir innganger fra «Infrastruktur» til «Transportinfrastruktur», fra «Transportinfrastruktur» til «Kollektivknutepunkt» og fra «Vegtrafikk» til «Vegnett». Merknader på bokmål og nynorsk viser til de nye plasseringene.
+- «Fritidsbåt» heter nå «Fritidsfartøy» og kan fortsatt finnes med det gamle navnet. «Fritidsfartøy» og «Vannscooter» ligger begge under «Fartøy» og er knyttet sammen med «Se også».
+- «Passasjerskip», «Lasteskip», «Lekter» og «Fiskefartøy» er nye temaer under «Skip». En «Se også»-kobling knytter «Fiskefartøy» til «Fiskeri og havbruk». «Flyttbar innretning til havs» er nytt tema direkte under «Fartøy».
 
 ## Release Candidate 1 – språk- og etikettkvalitet, 2026-08-24
 
