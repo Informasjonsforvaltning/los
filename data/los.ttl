@@ -2625,6 +2625,26 @@ los:130047 a skos:Concept ;
         "Avgifter og gebyr for fartøy"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130050 a skos:Concept ;
+    xkos:inclusionNote "helsekrav for arbeid om bord, helseundersøkelse hos godkjent sjøfartslege og helseerklæring for sjøfolk"@nb,
+        "helsekrav for arbeid om bord, helseundersøking hos godkjend sjøfartslege og helsefråsegn for sjøfolk"@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Medical fitness requirements for seafarers"@en,
+        "Helsekrav for sjøfolk"@nb,
+        "Helsekrav for sjøfolk"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130051 a skos:Concept ;
+    xkos:inclusionNote "ansettelsesforhold, arbeids- og hviletid, psykososialt arbeidsmiljø, innkvartering og forpleining om bord. Omfatter også retten til å klage på arbeidsforhold om bord, varsle om kritikkverdige forhold og få vern mot gjengjeldelse."@nb,
+        "tilsetjingsforhold, arbeids- og kviletid, psykososialt arbeidsmiljø, innkvartering og forpleiing om bord. Omfattar òg retten til å klage på arbeidsforhold om bord, varsle om kritikkverdige forhold og få vern mot gjengjelding."@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Working and living conditions for seafarers"@en,
+        "Arbeids- og levevilkår for sjøfolk"@nb,
+        "Arbeids- og levevilkår for sjøfolk"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:140026 a skos:Concept ;
     xkos:inclusionNote "rutiner, ansvar, avvikshåndtering, dokumentasjon, risikovurdering og styringssystem"@nb,
         "rutinar, ansvar, avvikshandtering, dokumentasjon, risikovurdering og styringssystem"@nn ;
@@ -4718,6 +4738,30 @@ los:130042 a skos:Concept ;
         "Fiskefartøy"@nb,
         "Fiskefartøy"@nn ;
     skos:related los:140016 ;
+    euvoc:status concept-status:CURRENT .
+
+los:130048 a skos:Concept ;
+    xkos:inclusionNote "kompetanse- og ferdighetssertifikater for sjøfolk, båtførerbevis og andre kompetansebevis for fritidsbåtførere, samt fornyelse av sertifikater og påtegning av utenlandske sertifikater. Temaet omfatter kvalifikasjonskrav ved førstegangsutstedelse og fornyelse av personlige maritime sertifikater. Omfatter også bedømmelse av sjøfolks kompetanse og praktiske prøver som inngår i sertifiseringen."@nb,
+        "kompetanse- og ferdigheitssertifikat for sjøfolk, båtførarbevis og andre kompetansebevis for fritidsbåtførarar, og fornying av sertifikat og påteikning av utanlandske sertifikat. Temaet omfattar kvalifikasjonskrav ved førstegongsutferding og fornying av personlege maritime sertifikat. Omfattar òg vurdering av kompetansen til sjøfolk og praktiske prøver som inngår i sertifiseringa."@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Personal maritime certificates"@en,
+        "Personlige maritime sertifikater"@nb,
+        "Personlege maritime sertifikat"@nn ;
+    skos:related los:130049 ;
+    euvoc:status concept-status:CURRENT .
+
+los:130049 a skos:Concept ;
+    xkos:inclusionNote "innrapportering, dokumentasjon og beregning av sjøfolks tjenestetid om bord"@nb,
+        "innrapportering, dokumentasjon og utrekning av tenestetida til sjøfolk om bord"@nn ;
+    skos:altLabel "Fartstid"@nb,
+        "Fartstid"@nn ;
+    skos:broader los:130016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Sea service for seafarers"@en,
+        "Fartstid for sjøfolk"@nb,
+        "Fartstid for sjøfolk"@nn ;
+    skos:related los:130048 ;
     euvoc:status concept-status:CURRENT .
 
 los:140005 a skos:Concept ;
@@ -6990,27 +7034,6 @@ los:120001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:130016 a skos:Concept ;
-    xkos:exclusionNote "Havner, kaier og farleder hører til Havneanlegg og farleder."@nb,
-        "Hamner, kaiar og farleier høyrer til Hamneanlegg og farleier."@nn ;
-    xkos:inclusionNote "fartøy, skipstrafikk, fritidsbåt, sjøtransport og tillatelse til å føre fartøy"@nb,
-        "fartøy, skipstrafikk, fritidsbåt, sjøtransport og løyve til å føre fartøy"@nn ;
-    skos:altLabel "Sjøtransport"@nb,
-        "Skipsfart"@nb,
-        "Sjøtransport"@nn,
-        "Skipsfart"@nn ;
-    skos:broader los:130001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130017,
-        los:130044,
-        los:130045,
-        los:130046,
-        los:130047 ;
-    skos:prefLabel "Maritime transport"@en,
-        "Sjøfart"@nb,
-        "Sjøfart"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:140011 a skos:Concept ;
     xkos:exclusionNote "Omfatter ikke mattrygghet, ernæring, forbrukerrettigheter, naturvern eller næringsutvikling generelt."@nb,
         "Omfattar ikkje mattryggleik, ernæring, forbrukarrettar, naturvern eller næringsutvikling generelt."@nn ;
@@ -7662,6 +7685,31 @@ los:040002 a skos:Concept ;
     skos:prefLabel "Health promotion and prevention"@en,
         "Helsefremming og forebygging"@nb,
         "Helsefremming og førebygging"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130016 a skos:Concept ;
+    xkos:exclusionNote "Havner, kaier og farleder hører til Havneanlegg og farleder."@nb,
+        "Hamner, kaiar og farleier høyrer til Hamneanlegg og farleier."@nn ;
+    xkos:inclusionNote "fartøy, skipstrafikk, fritidsbåt, sjøtransport og tillatelse til å føre fartøy"@nb,
+        "fartøy, skipstrafikk, fritidsbåt, sjøtransport og løyve til å føre fartøy"@nn ;
+    skos:altLabel "Sjøtransport"@nb,
+        "Skipsfart"@nb,
+        "Sjøtransport"@nn,
+        "Skipsfart"@nn ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130017,
+        los:130044,
+        los:130045,
+        los:130046,
+        los:130047,
+        los:130048,
+        los:130049,
+        los:130050,
+        los:130051 ;
+    skos:prefLabel "Maritime transport"@en,
+        "Sjøfart"@nb,
+        "Sjøfart"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;
