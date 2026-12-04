@@ -2,6 +2,7 @@
 
 ## Endringer etter RC1 til neste arbeidsutgave
 
+- «Ladeanlegg for fartøy» og «Drivstoffanlegg for fartøy» er nye temaer direkte under «Havneanlegg og farleder». «Bunkringsanlegg» er søkeord for «Drivstoffanlegg for fartøy».
 - «Farled» og «Fyr og sjømerker» er nye temaer under «Havneanlegg og farleder». «Sporing av fartøy» ligger under «Trafikkinformasjon» og kan finnes med «AIS» og «AIS-data».
 - «Fartsområde», «Fartsgrenser til sjøs», «Sjøtrafikk og navigasjon» og «Sikkerhet til sjøs» er nye temaer under «Sjøfart». «Fartsgrenser på sjøen» og «Sjøsikkerhet» er søkeord for henholdsvis «Fartsgrenser til sjøs» og «Sikkerhet til sjøs».
 - «Personlige maritime sertifikater», «Fartstid for sjøfolk», «Helsekrav for sjøfolk» og «Arbeids- og levevilkår for sjøfolk» er nye temaer under «Sjøfart». «Fartstid» er søkeord for «Fartstid for sjøfolk». En gjensidig «Se også»-kobling knytter fartstid til personlige maritime sertifikater.
