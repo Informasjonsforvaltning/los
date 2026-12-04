@@ -1,6 +1,6 @@
 # Validering av Los
 
-Valideringen er kjørt på nytt for Release Candidate 1 den 24. august 2026 etter kvalitetssikringen av foretrukne etiketter, alternative etiketter og inklusjonsmerknader på bokmål, nynorsk og engelsk.
+Arbeidsutgave `4.0.0-rc.1.1` ble validert 4. desember 2026. Hele vokabularet inngår i kontrollen, med 665 temaer, 10 samlinger og 15 toppbegreper.
 
 ## RDF-syntaks
 
@@ -8,7 +8,7 @@ Valideringen er kjørt på nytt for Release Candidate 1 den 24. august 2026 ette
 
 ## SHACL
 
-Kravene i `validation/los-shapes.ttl` er kontrollert med en lokal, tilsvarende validering. Kontrollen dekker de samme kravene til begreper, språkmerkede etiketter, tilhørighet til begrepsskjema, hierarkiske relasjoner, toppbegreper og samlinger. Den kontrollerer også de obligatoriske etikettene og beskrivelsene for `xkos:inclusionNote` og `xkos:exclusionNote`. pySHACL var ikke tilgjengelig i arbeidsmiljøet ved denne regenereringen.
+Pakkens valideringsskript kontrollerer kravene i `validation/los-shapes.ttl` med tilsvarende lokale kontroller. De dekker begreper, språkmerkede etiketter, tilhørighet til begrepsskjema, hierarkiske relasjoner, toppbegreper og samlinger. De kontrollerer også de obligatoriske etikettene og beskrivelsene for `xkos:inclusionNote` og `xkos:exclusionNote`.
 
 Resultat:
 
@@ -27,7 +27,7 @@ pyshacl -s validation/los-shapes.ttl -f human data/los.ttl
 
 ## Skosify
 
-Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 7 022 tripler.
+Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 7 346 tripler.
 
 ```bash
 skosify -o validation/los-skosified.ttl \

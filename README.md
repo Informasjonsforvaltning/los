@@ -1,18 +1,18 @@
 # Los publiseringspakke
 
-Denne pakken inneholder en publiseringsklar kandidat av Los som SKOS-vokabular, kildegrunnlag og valideringsressurser.
+Denne pakken inneholder Los 4.0 – arbeidsutgave 1 som SKOS-vokabular, med Excel-master og valideringsresultater. Utgaven omfatter hele Los. Faglig kvalitetssikring gjelder «Trafikk og transport».
 
 ## Versjon
 
 Metadata i vokabularet angir:
 
-- `dct:hasVersion`: `4.0.0-rc.1`
-- `owl:versionInfo`: `Los 4.0 RC1`
-- `dct:issued`: `2026-08-06`
+- `dct:hasVersion`: `4.0.0-rc.1.1`
+- `owl:versionInfo`: `Los 4.0 – arbeidsutgave 1`
+- `dct:issued`: `2026-12-04`
 
 Høringspakken for RC1 ble satt sammen 6. august 2026 og oppdatert 24. august 2026. Oppdateringen omfattet revidert struktur for drikkevanns-, spillvanns- og overvannsinfrastruktur, utvidet medlemskap i samlingen «Kommune» og en samlet kvalitetssikring av etiketter og inklusjonsmerknader på bokmål, nynorsk og engelsk.
 
-Etter høringen samles vedtatte endringer i arbeidsgrunnlaget. Versjonen og publiseringsdatoen oppdateres ved neste publisering til Skosmos.
+Ved manuell innlasting i Skosmos brukes `data/los.ttl` fra GitHub-taggen `v4.0.0-rc.1.1` på den flettede, validerte pakken. Kontroller deretter at Skosmos viser «Los 4.0 – arbeidsutgave 1» og at «Ruteplanlegging for bil» finnes under «Trafikkinformasjon». Oppdater publiseringsstatusen på [arbeidssiden](docs/index.md) når dette er bekreftet.
 
 ## Innhold
 
