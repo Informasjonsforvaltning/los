@@ -65,13 +65,13 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 
 ## Nøkkeltall
 
-- 651 `skos:Concept`
+- 658 `skos:Concept`
 - 10 `skos:Collection`
 - 15 toppbegreper
-- 636 `skos:broader`
-- 636 inverse `skos:narrower`
+- 643 `skos:broader`
+- 643 inverse `skos:narrower`
 - 6 «Se også»-koblinger, publisert som 12 `skos:related`-tripler
-- 7 175 RDF-tripler
+- 7 253 RDF-tripler
 
 `xkos:belongsTo` er ikke tatt med i denne utgaven.
 
@@ -87,7 +87,7 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 - Samsvar med Excel-kilden og statisk RDF: identisk graf
 - `skos:prefLabel`/`skos:altLabel`-kollisjoner: ingen
 - Inklusjons- og eksklusjonsmerknader uten parallelltekst på bokmål og nynorsk: ingen
-- Skosify fullførte med 7 175 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
+- Skosify fullførte med 7 253 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
 
 Skosify-loggen inneholder informative meldinger om at verktøyet ikke transformerer enkelte XKOS- og EUVoc-egenskaper. Egenskapene er beholdt.
 

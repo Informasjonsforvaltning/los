@@ -2,6 +2,8 @@
 
 ## Endringer etter RC1 til neste arbeidsutgave
 
+- «Farled» og «Fyr og sjømerker» er nye temaer under «Havneanlegg og farleder». «Sporing av fartøy» ligger under «Trafikkinformasjon» og kan finnes med «AIS» og «AIS-data».
+- «Fartsområde», «Fartsgrenser til sjøs», «Sjøtrafikk og navigasjon» og «Sikkerhet til sjøs» er nye temaer under «Sjøfart». «Fartsgrenser på sjøen» og «Sjøsikkerhet» er søkeord for henholdsvis «Fartsgrenser til sjøs» og «Sikkerhet til sjøs».
 - «Personlige maritime sertifikater», «Fartstid for sjøfolk», «Helsekrav for sjøfolk» og «Arbeids- og levevilkår for sjøfolk» er nye temaer under «Sjøfart». «Fartstid» er søkeord for «Fartstid for sjøfolk». En gjensidig «Se også»-kobling knytter fartstid til personlige maritime sertifikater.
 - «Transportinfrastruktur» er flyttet til «Trafikk og transport». «Kollektivknutepunkt» ligger under «Kollektivtransport». «Vegnett» ligger fortsatt under «Veginfrastruktur».
 - Tre gjensidige «Se også»-koblinger gir innganger fra «Infrastruktur» til «Transportinfrastruktur», fra «Transportinfrastruktur» til «Kollektivknutepunkt» og fra «Vegtrafikk» til «Vegnett». Merknader på bokmål og nynorsk viser til de nye plasseringene.
