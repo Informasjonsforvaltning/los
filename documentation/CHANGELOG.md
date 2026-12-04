@@ -2,6 +2,7 @@
 
 ## Endringer etter RC1 til neste arbeidsutgave
 
+- «Personlige maritime sertifikater», «Fartstid for sjøfolk», «Helsekrav for sjøfolk» og «Arbeids- og levevilkår for sjøfolk» er nye temaer under «Sjøfart». «Fartstid» er søkeord for «Fartstid for sjøfolk». En gjensidig «Se også»-kobling knytter fartstid til personlige maritime sertifikater.
 - «Transportinfrastruktur» er flyttet til «Trafikk og transport». «Kollektivknutepunkt» ligger under «Kollektivtransport». «Vegnett» ligger fortsatt under «Veginfrastruktur».
 - Tre gjensidige «Se også»-koblinger gir innganger fra «Infrastruktur» til «Transportinfrastruktur», fra «Transportinfrastruktur» til «Kollektivknutepunkt» og fra «Vegtrafikk» til «Vegnett». Merknader på bokmål og nynorsk viser til de nye plasseringene.
 - «Fritidsbåt» heter nå «Fritidsfartøy» og kan fortsatt finnes med det gamle navnet. «Fritidsfartøy» og «Vannscooter» ligger begge under «Fartøy» og er knyttet sammen med «Se også».
