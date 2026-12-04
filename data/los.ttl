@@ -2771,6 +2771,26 @@ los:130064 a skos:Concept ;
         "Deling av syklar og elsparkesyklar"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130065 a skos:Concept ;
+    xkos:inclusionNote "tjenester og data for å finne en kjørerute mellom to steder"@nb,
+        "tenester og data for å finne ei køyrerute mellom to stader"@nn ;
+    skos:broader los:130034 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Car route planning"@en,
+        "Ruteplanlegging for bil"@nb,
+        "Ruteplanlegging for bil"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130066 a skos:Concept ;
+    xkos:inclusionNote "tjenester og data for å finne en sykkelrute eller en gangrute mellom to steder"@nb,
+        "tenester og data for å finne ei sykkelrute eller ei gangrute mellom to stader"@nn ;
+    skos:broader los:130034 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Cycling and walking route planning"@en,
+        "Ruteplanlegging for sykkel og gange"@nb,
+        "Ruteplanlegging for sykkel og gange"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:140026 a skos:Concept ;
     xkos:inclusionNote "rutiner, ansvar, avvikshåndtering, dokumentasjon, risikovurdering og styringssystem"@nb,
         "rutinar, ansvar, avvikshandtering, dokumentasjon, risikovurdering og styringssystem"@nn ;
@@ -6975,23 +6995,6 @@ los:120006 a skos:Concept ;
         "Sosial inkludering og deltaking"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:130034 a skos:Concept ;
-    xkos:inclusionNote "trafikkmeldinger, sanntidsinformasjon, vei- og føreforhold, veiarbeid og avvik i trafikken"@nb,
-        "trafikkmeldingar, sanntidsinformasjon, veg- og føreforhold, vegarbeid og avvik i trafikken"@nn ;
-    skos:altLabel "Dynamic traffic information"@en,
-        "Dynamisk trafikkinformasjon"@nb,
-        "Dynamisk trafikkinformasjon"@nn ;
-    skos:broader los:130001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130035,
-        los:130036,
-        los:130037,
-        los:130054 ;
-    skos:prefLabel "Traffic information"@en,
-        "Trafikkinformasjon"@nb,
-        "Trafikkinformasjon"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:140006 a skos:Concept ;
     xkos:inclusionNote "anbud, konkurransegrunnlag, kunngjøring, kvalifikasjonskrav, tilbud, tildeling, kontrakt og leverandøroppfølging"@nb,
         "anbod, konkurransegrunnlag, kunngjering, kvalifikasjonskrav, tilbod, tildeling, kontrakt og leverandøroppfølging"@nn ;
@@ -7440,6 +7443,25 @@ los:130025 a skos:Concept ;
     skos:prefLabel "Public transport"@en,
         "Kollektivtransport"@nb,
         "Kollektivtransport"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130034 a skos:Concept ;
+    xkos:inclusionNote "trafikkmeldinger, sanntidsinformasjon, vei- og føreforhold, veiarbeid, avvik i trafikken og ruteplanlegging for bil, sykkel og gange"@nb,
+        "trafikkmeldingar, sanntidsinformasjon, veg- og føreforhold, vegarbeid, avvik i trafikken og ruteplanlegging for bil, sykkel og gange"@nn ;
+    skos:altLabel "Dynamic traffic information"@en,
+        "Dynamisk trafikkinformasjon"@nb,
+        "Dynamisk trafikkinformasjon"@nn ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130035,
+        los:130036,
+        los:130037,
+        los:130054,
+        los:130065,
+        los:130066 ;
+    skos:prefLabel "Traffic information"@en,
+        "Trafikkinformasjon"@nb,
+        "Trafikkinformasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:140002 a skos:Concept ;

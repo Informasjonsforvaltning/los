@@ -2,6 +2,7 @@
 
 ## Endringer etter RC1 til neste arbeidsutgave
 
+- «Ruteplanlegging for bil» (`130065`) og «Ruteplanlegging for sykkel og gange» (`130066`) er nye temaer under «Trafikkinformasjon». En ruteplanlegger som dekker begge, kan merkes med begge temaene. «Ruteinformasjon» under «Kollektivtransport» dekker fortsatt planlegging av kollektivreiser.
 - RC1-temaet «Ikke-rutesatt persontransport» (`130030`) er tatt ut. Det smalere temaet «Drosje» har fått ny lokal ID `130062` og søkeordet «Taxi». Drosjeløyve og kjøreseddel for drosje inngår. Turbuss og turvognløyve faller utenfor. Bestillingstransport i det offentlige kollektivtilbudet er presisert under «Kollektivtransport».
 - «Bildeling» (`130063`) og «Deling av sykler og elsparkesykler» (`130064`) er nye temaer direkte under «Trafikk og transport». «Bilkollektiv» og «Bysykkel» er søkeord for hvert sitt tema. «El-sparkesykkel» er avgrenset til bruk og regler, og viser videre til delingstemaet for oversikter over ledige elsparkesykler.
 - «Reisebillett» heter nå «Billetter og takster» og beholder lokal ID `130027`, plasseringen under «Kollektivtransport» og medlemskapet i samlingen «Fylkeskommune». «Billett» og «Reisebillett» er søkeord.
