@@ -2372,8 +2372,10 @@ los:130005 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:130006 a skos:Concept ;
-    xkos:inclusionNote "bruk, utleie og regler for el-sparkesykkel"@nb,
-        "bruk, utleige og reglar for el-sparkesykkel"@nn ;
+    xkos:exclusionNote "Delingsordninger og oversikter over ledige elsparkesykler hører til «Deling av sykler og elsparkesykler»."@nb,
+        "Delingsordningar og oversikter over ledige elsparkesyklar høyrer til «Deling av syklar og elsparkesyklar»."@nn ;
+    xkos:inclusionNote "bruk av elsparkesykkel og regler for kjøring med elsparkesykkel"@nb,
+        "bruk av elsparkesykkel og reglar for køyring med elsparkesykkel"@nn ;
     skos:altLabel "E-scooter"@en,
         "Elsparkesykkel"@nb,
         "Elsparkesykkel"@nn ;
@@ -2457,20 +2459,6 @@ los:130024 a skos:Concept ;
     skos:prefLabel "Drone"@en,
         "Drone"@nb,
         "Drone"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:130030 a skos:Concept ;
-    xkos:inclusionNote "drosjetillatelse, kjøreseddel og tillatelse for ikke-rutesatt persontransport"@nb,
-        "drosjeløyve, køyresetel og løyve for ikkje-rutesett persontransport"@nn ;
-    skos:altLabel "Drosje"@nb,
-        "Taxi"@nb,
-        "Drosje"@nn,
-        "Taxi"@nn ;
-    skos:broader los:130001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Non-scheduled passenger transport"@en,
-        "Ikke-rutesatt persontransport"@nb,
-        "Ikkje-rutesett persontransport"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130032 a skos:Concept ;
@@ -2743,6 +2731,44 @@ los:130060 a skos:Concept ;
     skos:prefLabel "Vessel refuelling facility"@en,
         "Drivstoffanlegg for fartøy"@nb,
         "Drivstoffanlegg for fartøy"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130062 a skos:Concept ;
+    xkos:exclusionNote "Temaet omfatter ikke turbuss eller turvognløyve."@nb,
+        "Temaet omfattar ikkje turbuss eller turvognløyve."@nn ;
+    xkos:inclusionNote "drosjetransport, drosjeløyve og kjøreseddel for drosje"@nb,
+        "drosjetransport, drosjeløyve og køyresetel for drosje"@nn ;
+    skos:altLabel "Taxi"@nb,
+        "Taxi"@nn ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Taxi"@en,
+        "Drosje"@nb,
+        "Drosje"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130063 a skos:Concept ;
+    xkos:inclusionNote "ordninger der flere bruker samme bil til ulike tider, og informasjon om parkeringsplasser som er reservert for delebiler"@nb,
+        "ordningar der fleire bruker same bil til ulike tider, og informasjon om parkeringsplassar som er reserverte for delebilar"@nn ;
+    skos:altLabel "Bilkollektiv"@nb,
+        "Bilkollektiv"@nn ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Car sharing"@en,
+        "Bildeling"@nb,
+        "Bildeling"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130064 a skos:Concept ;
+    xkos:inclusionNote "bysykkelordninger, deling av elsparkesykler og informasjon om hvor delte sykler og elsparkesykler er tilgjengelige"@nb,
+        "bysykkelordningar, deling av elsparkesyklar og informasjon om kvar delte syklar og elsparkesyklar er tilgjengelege"@nn ;
+    skos:altLabel "Bysykkel"@nb,
+        "Bysykkel"@nn ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Bicycle and e-scooter sharing"@en,
+        "Deling av sykler og elsparkesykler"@nb,
+        "Deling av syklar og elsparkesyklar"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:140026 a skos:Concept ;
@@ -4802,15 +4828,18 @@ los:130026 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:130027 a skos:Concept ;
-    xkos:inclusionNote "billett, periodebillett, kjøpsinformasjon, takst og billettkontroll"@nb,
-        "billett, periodebillett, kjøpsinformasjon, takst og billettkontroll"@nn ;
-    skos:altLabel "Billett"@nb,
-        "Billett"@nn ;
+    xkos:inclusionNote "billettyper, takster, hvor og hvordan man kjøper billett, og billettkontroll"@nb,
+        "billettypar, takstar, kvar og korleis ein kjøper billett, og billettkontroll"@nn ;
+    skos:altLabel "Travel ticket"@en,
+        "Billett"@nb,
+        "Reisebillett"@nb,
+        "Billett"@nn,
+        "Reisebillett"@nn ;
     skos:broader los:130025 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Travel ticket"@en,
-        "Reisebillett"@nb,
-        "Reisebillett"@nn ;
+    skos:prefLabel "Tickets and fares"@en,
+        "Billetter og takster"@nb,
+        "Billettar og takstar"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130028 a skos:Concept ;
@@ -7397,8 +7426,8 @@ los:130002 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:130025 a skos:Concept ;
-    xkos:inclusionNote "rutesatt persontransport, reisebillett, ruteinformasjon, takster, reisegaranti og kollektivknutepunkt"@nb,
-        "rutesett persontransport, reisebillett, ruteinformasjon, takstar, reisegaranti og kollektivknutepunkt"@nn ;
+    xkos:inclusionNote "rutesatt persontransport, bestillingstransport i det offentlige kollektivtilbudet, billetter og takster, ruteinformasjon, reisegaranti og kollektivknutepunkt"@nb,
+        "rutesett persontransport, bestillingstransport i det offentlege kollektivtilbodet, billettar og takstar, ruteinformasjon, reisegaranti og kollektivknutepunkt"@nn ;
     skos:altLabel "Kollektivtrafikk"@nb,
         "Kollektivtrafikk"@nn ;
     skos:broader los:130001 ;
@@ -7777,24 +7806,6 @@ los:040002 a skos:Concept ;
         "Helsefremming og førebygging"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:130001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130002,
-        los:130003,
-        los:130013,
-        los:130016,
-        los:130021,
-        los:130025,
-        los:130030,
-        los:130031,
-        los:130034,
-        los:150002 ;
-    skos:prefLabel "Traffic and transport"@en,
-        "Trafikk og transport"@nb,
-        "Trafikk og transport"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:080012 a skos:Concept ;
     skos:altLabel "Skolemiljø"@nb,
         "Skulemiljø"@nn ;
@@ -7874,6 +7885,26 @@ los:050002 a skos:Concept ;
     skos:prefLabel "Identity and population registration"@en,
         "Identitet og folkeregistrering"@nb,
         "Identitet og folkeregistrering"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130002,
+        los:130003,
+        los:130013,
+        los:130016,
+        los:130021,
+        los:130025,
+        los:130031,
+        los:130034,
+        los:130062,
+        los:130063,
+        los:130064,
+        los:150002 ;
+    skos:prefLabel "Traffic and transport"@en,
+        "Trafikk og transport"@nb,
+        "Trafikk og transport"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:040001 a skos:Concept ;
