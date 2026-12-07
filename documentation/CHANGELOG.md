@@ -1,5 +1,11 @@
 # Endringslogg
 
+## Endringer etter arbeidsutgave 1
+
+- «Kjøretøygodkjenning og registrering» (`130007`) er delt i «Kjøretøyregistrering» (`130067`) og «Kjøretøygodkjenning» (`130068`). Den gamle ID-en er tatt ut. Ved migrering velges ett eller begge temaene ut fra hva ressursen handler om. Begge ligger under «Kjøretøy» og inngår i samlingen «Stat». «Registrering av kjøretøy» følger registreringstemaet. [#550](https://github.com/Informasjonsforvaltning/los/issues/550)
+- «Kjøretøykontroll» (`130008`) er flyttet under «Kjøretøy». Der ligger også de nye temaene «Tekniske kjøretøyopplysninger» (`130069`) og «Import og eksport av kjøretøy» (`130070`). Merknadene under «Kjøretøy» og «Motorvogn» er presisert. [#551](https://github.com/Informasjonsforvaltning/los/issues/551) · [#553](https://github.com/Informasjonsforvaltning/los/issues/553) · [#554](https://github.com/Informasjonsforvaltning/los/issues/554) · [#555](https://github.com/Informasjonsforvaltning/los/issues/555) · [#567](https://github.com/Informasjonsforvaltning/los/issues/567)
+- «Kjøretøyavgifter» (`130038`) er flyttet til «Skatt og avgift», med en gjensidig «Se også»-kobling til «Kjøretøy». Piggdekkgebyr dekkes under «Vegtrafikk». [#552](https://github.com/Informasjonsforvaltning/los/issues/552)
+
 ## Los 4.0 – arbeidsutgave 1 (4.0.0-rc.1.1), 2026-12-04
 
 Utgaven samler transportendringene etter høringen om RC1. Hele vokabularet følger med. Grunnlaget for endringene er samlet i [høringsoversikten](https://github.com/Informasjonsforvaltning/los/issues/496).
