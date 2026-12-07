@@ -1,6 +1,6 @@
 # Validering av Los
 
-Arbeidsutgave `4.0.0-rc.1.1` ble validert 4. desember 2026. Hele vokabularet inngår i kontrollen, med 665 temaer, 10 samlinger og 15 toppbegreper.
+Arbeidsutgave `4.0.0-rc.1.2` ble validert 7. desember 2026. Hele vokabularet inngår i kontrollen, med 684 temaer, 10 samlinger og 15 toppbegreper.
 
 ## RDF-syntaks
 
@@ -27,7 +27,7 @@ pyshacl -s validation/los-shapes.ttl -f human data/los.ttl
 
 ## Skosify
 
-Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 7 346 tripler.
+Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 7 543 tripler.
 
 ```bash
 skosify -o validation/los-skosified.ttl \

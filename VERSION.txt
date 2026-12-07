@@ -1,3 +1,3 @@
-Los 4.0 – arbeidsutgave 1
-RDF version: 4.0.0-rc.1.1
-Package date: 2026-12-04
+Los 4.0 – arbeidsutgave 2
+RDF version: 4.0.0-rc.1.2
+Package date: 2026-12-07

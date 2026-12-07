@@ -1,6 +1,8 @@
 # Endringslogg
 
-## Endringer etter arbeidsutgave 1
+## Los 4.0 – arbeidsutgave 2 (4.0.0-rc.1.2), 2026-12-07
+
+Utgaven omfatter hele Los. Endringene siden arbeidsutgave 1 gjelder særlig kjøretøy, førerkort, tilsyn, trafikkontroll og turvogntransport. Detaljene er samlet i [#568](https://github.com/Informasjonsforvaltning/los/pull/568), [#569](https://github.com/Informasjonsforvaltning/los/pull/569), [#570](https://github.com/Informasjonsforvaltning/los/pull/570) og [#571](https://github.com/Informasjonsforvaltning/los/pull/571).
 
 - «Yrkessjåførkompetanse» (`130081`) og «Fartsskriverkort» (`130085`) er nye temaer direkte under «Vegtrafikk». «YSK» er søkeord på bokmål. [#563](https://github.com/Informasjonsforvaltning/los/issues/563) · [#565](https://github.com/Informasjonsforvaltning/los/issues/565)
 - «Trafikkontroll» (`130082`) er lagt under «Vegtrafikk» med undertemaene «Trafikkontroll langs veg» (`130083`) og «Kontroll av transportforetak» (`130084`). Reaksjoner etter kontroll er omtalt i «Omfatter» under «Trafikkontroll». [#564](https://github.com/Informasjonsforvaltning/los/issues/564)
