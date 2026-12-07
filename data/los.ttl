@@ -2388,9 +2388,9 @@ los:130006 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:130010 a skos:Concept ;
-    xkos:inclusionNote "trafikalt grunnkurs, teorikurs, kjøreopplæring og godkjenning av trafikkskole"@nb,
-        "trafikalt grunnkurs, teorikurs, køyreopplæring og godkjenning av trafikkskule"@nn ;
-    skos:broader los:130009 ;
+    xkos:inclusionNote "trafikkskoler og opplæringen de tilbyr, blant annet trafikalt grunnkurs, teorikurs og praktisk kjøreopplæring."@nb,
+        "trafikkskular og opplæringa dei tilbyr, mellom anna trafikalt grunnkurs, teorikurs og praktisk køyreopplæring."@nn ;
+    skos:broader los:130002 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Driving school"@en,
         "Trafikkskole"@nb,
@@ -2802,6 +2802,36 @@ los:130070 a skos:Concept ;
         "Import og eksport av køyretøy"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130072 a skos:Concept ;
+    xkos:inclusionNote "privat øvelseskjøring med ledsager som ledd i føreropplæringen, blant annet krav til eleven, ledsageren og kjøretøyet."@nb,
+        "privat øvingskøyring med følgjeperson som ledd i føraropplæringa, mellom anna krav til eleven, følgjepersonen og køyretøyet."@nn ;
+    skos:broader los:130002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Supervised driving practice"@en,
+        "Øvelseskjøring"@nb,
+        "Øvingskøyring"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130073 a skos:Concept ;
+    xkos:inclusionNote "teoriprøve og praktisk førerprøve (oppkjøring) for den aktuelle førerkortklassen, blant annet bestilling og gjennomføring av prøvene."@nb,
+        "teoriprøve og praktisk førarprøve (oppkøyring) for den aktuelle førarkortklassen, mellom anna bestilling og gjennomføring av prøvene."@nn ;
+    skos:broader los:130002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Driving test"@en,
+        "Førerprøve"@nb,
+        "Førarprøve"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130074 a skos:Concept ;
+    xkos:inclusionNote "kjørevurdering ved helsesvekkelse eller funksjonsnedsettelse, samt ny førerprøve som politiet pålegger for å avklare om en person kan beholde føreretten."@nb,
+        "køyrevurdering ved svekt helse eller nedsett funksjonsevne, og ny førarprøve som politiet pålegg for å avklare om ein person kan behalde førarretten."@nn ;
+    skos:broader los:130002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Driver health and driving assessments"@en,
+        "Helse og kjørevurdering"@nb,
+        "Helse og køyrevurdering"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:140026 a skos:Concept ;
     xkos:inclusionNote "rutiner, ansvar, avvikshåndtering, dokumentasjon, risikovurdering og styringssystem"@nb,
         "rutinar, ansvar, avvikshandtering, dokumentasjon, risikovurdering og styringssystem"@nn ;
@@ -3106,8 +3136,8 @@ los:010003 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:010005 a skos:Concept ;
-    xkos:inclusionNote "fysisk arbeidsmiljø, psykososialt arbeidsmiljø, organisatorisk arbeidsmiljø, ergonomi, vernearbeid, sikkerhet på arbeidsplassen"@nb,
-        "fysisk arbeidsmiljø, psykososialt arbeidsmiljø, organisatorisk arbeidsmiljø, ergonomi, vernearbeid, tryggleik på arbeidsplassen"@nn ;
+    xkos:inclusionNote "fysisk arbeidsmiljø, psykososialt arbeidsmiljø, organisatorisk arbeidsmiljø, ergonomi, vernearbeid, sikkerhet på arbeidsplassen, truckførerbevis som dokumentasjon på sikkerhetsopplæring i bruk av arbeidsutstyr"@nb,
+        "fysisk arbeidsmiljø, psykososialt arbeidsmiljø, organisatorisk arbeidsmiljø, ergonomi, vernearbeid, tryggleik på arbeidsplassen, truckførarbevis som dokumentasjon på tryggleiksopplæring i bruk av arbeidsutstyr"@nn ;
     skos:broader los:010001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Work environment"@en,
@@ -4966,6 +4996,18 @@ los:130068 a skos:Concept ;
         "Køyretøygodkjenning"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130071 a skos:Concept ;
+    xkos:inclusionNote "hvilke kjøretøy en person har rett til å føre i ulike førerkortklasser, begrensninger i føreretten, prikkbelastning ved trafikkovertredelser og tap og gjenerverv av førerett."@nb,
+        "kva køyretøy ein person har rett til å føre i ulike førarkortklassar, avgrensingar i førarretten, prikkbelastning ved trafikkbrot og tap og gjenerverv av førarrett."@nn ;
+    skos:altLabel "Førerrett"@nb ;
+    skos:broader los:130002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Entitlement to drive"@en,
+        "Førerett"@nb,
+        "Førarrett"@nn ;
+    skos:related los:130009 ;
+    euvoc:status concept-status:CURRENT .
+
 los:140005 a skos:Concept ;
     xkos:exclusionNote "Fagspesifikke tillatelser og godkjenninger hører til det aktuelle fagtemaet når hovedinnholdet gjelder fagområdet."@nb,
         "Fagspesifikke løyve og godkjenningar høyrer til det aktuelle fagtemaet når hovudinnhaldet gjeld fagområdet."@nn ;
@@ -5804,16 +5846,16 @@ los:120036 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:130009 a skos:Concept ;
-    xkos:inclusionNote "førerrett, føreropplæring, førerprøve, internasjonalt førerkort og truckførerbevis"@nb,
-        "førarrett, føraropplæring, førarprøve, internasjonalt førarkort og truckførarbevis"@nn ;
+    xkos:inclusionNote "fysisk og digitalt førerkort, utstedelse, fornyelse og erstatning av førerkort, samt internasjonalt førerkort."@nb,
+        "fysisk og digitalt førarkort, utferding, fornying og erstatning av førarkort, og internasjonalt førarkort."@nn ;
     skos:altLabel "Kjørekort"@nb,
         "Køyrekort"@nn ;
     skos:broader los:130002 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130010 ;
     skos:prefLabel "Driving licence"@en,
         "Førerkort"@nb,
         "Førarkort"@nn ;
+    skos:related los:130071 ;
     euvoc:status concept-status:CURRENT .
 
 los:130021 a skos:Concept ;
@@ -7010,24 +7052,6 @@ los:120006 a skos:Concept ;
         "Sosial inkludering og deltaking"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:130002 a skos:Concept ;
-    xkos:exclusionNote "Fysisk vegnett hører til Vegnett. Annen fysisk infrastruktur for vegtrafikk hører til Veginfrastruktur."@nb,
-        "Fysisk vegnett høyrer til Vegnett. Annan fysisk infrastruktur for vegtrafikk høyrer til Veginfrastruktur."@nn ;
-    xkos:inclusionNote "trafikk på vei, førerkort, trafikkregulering, trafikksikkerhet og piggdekkgebyr"@nb,
-        "trafikk på veg, førarkort, trafikkregulering, trafikktryggleik og piggdekkgebyr"@nn ;
-    skos:altLabel "Veitrafikk"@nb ;
-    skos:broader los:130001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130009,
-        los:130011,
-        los:130012 ;
-    skos:prefLabel "Road traffic"@en,
-        "Vegtrafikk"@nb,
-        "Vegtrafikk"@nn ;
-    skos:related los:130003,
-        los:150004 ;
-    euvoc:status concept-status:CURRENT .
-
 los:140006 a skos:Concept ;
     xkos:inclusionNote "anbud, konkurransegrunnlag, kunngjøring, kvalifikasjonskrav, tilbud, tildeling, kontrakt og leverandøroppfølging"@nb,
         "anbod, konkurransegrunnlag, kunngjering, kvalifikasjonskrav, tilbod, tildeling, kontrakt og leverandøroppfølging"@nn ;
@@ -7840,6 +7864,29 @@ los:040002 a skos:Concept ;
     skos:prefLabel "Health promotion and prevention"@en,
         "Helsefremming og forebygging"@nb,
         "Helsefremming og førebygging"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130002 a skos:Concept ;
+    xkos:exclusionNote "Fysisk vegnett hører til Vegnett. Annen fysisk infrastruktur for vegtrafikk hører til Veginfrastruktur."@nb,
+        "Fysisk vegnett høyrer til Vegnett. Annan fysisk infrastruktur for vegtrafikk høyrer til Veginfrastruktur."@nn ;
+    xkos:inclusionNote "trafikk på vei, førerkort, trafikkregulering, trafikksikkerhet og piggdekkgebyr"@nb,
+        "trafikk på veg, førarkort, trafikkregulering, trafikktryggleik og piggdekkgebyr"@nn ;
+    skos:altLabel "Veitrafikk"@nb ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130009,
+        los:130010,
+        los:130011,
+        los:130012,
+        los:130071,
+        los:130072,
+        los:130073,
+        los:130074 ;
+    skos:prefLabel "Road traffic"@en,
+        "Vegtrafikk"@nb,
+        "Vegtrafikk"@nn ;
+    skos:related los:130003,
+        los:150004 ;
     euvoc:status concept-status:CURRENT .
 
 los:130003 a skos:Concept ;
