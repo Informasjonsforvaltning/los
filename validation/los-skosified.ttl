@@ -2832,6 +2832,56 @@ los:130074 a skos:Concept ;
         "Helse og køyrevurdering"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130076 a skos:Concept ;
+    xkos:inclusionNote "godkjenning av og tilsyn med kjøretøyverksteder og kontrollorgan som utfører periodisk kjøretøykontroll."@nb,
+        "godkjenning av og tilsyn med køyretøyverkstader og kontrollorgan som utfører periodisk køyretøykontroll."@nn ;
+    skos:broader los:130075 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Approval and supervision of vehicle workshops and inspection bodies"@en,
+        "Godkjenning og tilsyn i verkstedbransjen"@nb,
+        "Godkjenning og tilsyn i verkstadbransjen"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130077 a skos:Concept ;
+    xkos:inclusionNote "godkjenning av og tilsyn med trafikkskoler og kursarrangører som tilbyr trafikkopplæring."@nb,
+        "godkjenning av og tilsyn med trafikkskular og kursarrangørar som tilbyr trafikkopplæring."@nn ;
+    skos:broader los:130075 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Approval and supervision of driver training providers"@en,
+        "Godkjenning og tilsyn i trafikkopplæringen"@nb,
+        "Godkjenning og tilsyn i trafikkopplæringa"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130078 a skos:Concept ;
+    xkos:inclusionNote "personlig godkjenning av trafikklærere, kontrollører og faglige og tekniske ledere."@nb,
+        "personleg godkjenning av trafikklærarar, kontrollørar og faglege og tekniske leiarar."@nn ;
+    skos:broader los:130075 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Approval of road traffic professionals"@en,
+        "Godkjenning av fagpersoner i vegtrafikken"@nb,
+        "Godkjenning av fagpersonar i vegtrafikken"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130079 a skos:Concept ;
+    xkos:inclusionNote "tilsyn med at kjøretøy, deler og dekk som selges, oppfyller produktkravene, og med at nye biler og dekk er riktig merket."@nb,
+        "tilsyn med at køyretøy, delar og dekk som blir selde, oppfyller produktkrava, og med at nye bilar og dekk er rett merkte."@nn ;
+    skos:broader los:130075 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Market surveillance of vehicles and vehicle equipment"@en,
+        "Markedstilsyn med kjøretøy og kjøretøyutstyr"@nb,
+        "Marknadstilsyn med køyretøy og køyretøyutstyr"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130080 a skos:Concept ;
+    xkos:inclusionNote "tilsyn med hvordan offentlige og private parkeringsvirksomheter driver og håndhever vilkårsparkering på sine områder."@nb,
+        "tilsyn med korleis offentlege og private parkeringsverksemder driv og handhevar vilkårsparkering på områda sine."@nn ;
+    skos:broader los:130075 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Supervision of parking subject to terms and conditions"@en,
+        "Tilsyn med vilkårsparkering"@nb,
+        "Tilsyn med vilkårsparkering"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:140026 a skos:Concept ;
     xkos:inclusionNote "rutiner, ansvar, avvikshåndtering, dokumentasjon, risikovurdering og styringssystem"@nb,
         "rutinar, ansvar, avvikshandtering, dokumentasjon, risikovurdering og styringssystem"@nn ;
@@ -7052,6 +7102,19 @@ los:120006 a skos:Concept ;
         "Sosial inkludering og deltaking"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130075 a skos:Concept ;
+    skos:broader los:130002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130076,
+        los:130077,
+        los:130078,
+        los:130079,
+        los:130080 ;
+    skos:prefLabel "Approval and supervision in road traffic"@en,
+        "Godkjenning og tilsyn i vegtrafikken"@nb,
+        "Godkjenning og tilsyn i vegtrafikken"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:140006 a skos:Concept ;
     xkos:inclusionNote "anbud, konkurransegrunnlag, kunngjøring, kvalifikasjonskrav, tilbud, tildeling, kontrakt og leverandøroppfølging"@nb,
         "anbod, konkurransegrunnlag, kunngjering, kvalifikasjonskrav, tilbod, tildeling, kontrakt og leverandøroppfølging"@nn ;
@@ -7866,29 +7929,6 @@ los:040002 a skos:Concept ;
         "Helsefremming og førebygging"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:130002 a skos:Concept ;
-    xkos:exclusionNote "Fysisk vegnett hører til Vegnett. Annen fysisk infrastruktur for vegtrafikk hører til Veginfrastruktur."@nb,
-        "Fysisk vegnett høyrer til Vegnett. Annan fysisk infrastruktur for vegtrafikk høyrer til Veginfrastruktur."@nn ;
-    xkos:inclusionNote "trafikk på vei, førerkort, trafikkregulering, trafikksikkerhet og piggdekkgebyr"@nb,
-        "trafikk på veg, førarkort, trafikkregulering, trafikktryggleik og piggdekkgebyr"@nn ;
-    skos:altLabel "Veitrafikk"@nb ;
-    skos:broader los:130001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:130009,
-        los:130010,
-        los:130011,
-        los:130012,
-        los:130071,
-        los:130072,
-        los:130073,
-        los:130074 ;
-    skos:prefLabel "Road traffic"@en,
-        "Vegtrafikk"@nb,
-        "Vegtrafikk"@nn ;
-    skos:related los:130003,
-        los:150004 ;
-    euvoc:status concept-status:CURRENT .
-
 los:130003 a skos:Concept ;
     xkos:exclusionNote "Skinnegående kjøretøy hører til Jernbanetrafikk. Fartøy hører til Sjøfart. Luftfartøy hører til Luftfart."@nb,
         "Skinnegåande køyretøy høyrer til Jernbanetrafikk. Fartøy høyrer til Sjøfart. Luftfartøy høyrer til Luftfart."@nn ;
@@ -7931,6 +7971,30 @@ los:080012 a skos:Concept ;
     skos:prefLabel "School environment and pupil welfare"@en,
         "Skolemiljø og elevvelferd"@nb,
         "Skulemiljø og elevvelferd"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:130002 a skos:Concept ;
+    xkos:exclusionNote "Fysisk vegnett hører til Vegnett. Annen fysisk infrastruktur for vegtrafikk hører til Veginfrastruktur."@nb,
+        "Fysisk vegnett høyrer til Vegnett. Annan fysisk infrastruktur for vegtrafikk høyrer til Veginfrastruktur."@nn ;
+    xkos:inclusionNote "trafikk på vei, førerkort, trafikkregulering, trafikksikkerhet og piggdekkgebyr"@nb,
+        "trafikk på veg, førarkort, trafikkregulering, trafikktryggleik og piggdekkgebyr"@nn ;
+    skos:altLabel "Veitrafikk"@nb ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:130009,
+        los:130010,
+        los:130011,
+        los:130012,
+        los:130071,
+        los:130072,
+        los:130073,
+        los:130074,
+        los:130075 ;
+    skos:prefLabel "Road traffic"@en,
+        "Vegtrafikk"@nb,
+        "Vegtrafikk"@nn ;
+    skos:related los:130003,
+        los:150004 ;
     euvoc:status concept-status:CURRENT .
 
 los:140001 a skos:Concept ;

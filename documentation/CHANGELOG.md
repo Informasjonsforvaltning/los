@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 1
 
+- «Godkjenning og tilsyn i vegtrafikken» (`130075`) er nytt direkte under «Vegtrafikk». De fem undertemaene dekker verkstedbransjen (`130076`), trafikkopplæringen (`130077`), godkjenning av fagpersoner (`130078`), markedstilsyn med kjøretøy og kjøretøyutstyr (`130079`) og tilsyn med vilkårsparkering (`130080`). [#562](https://github.com/Informasjonsforvaltning/los/issues/562)
 - «Førerkort» (`130009`) dekker det fysiske og digitale dokumentet. «Førerett» (`130071`) dekker retten til å kjøre, førerkortklasser og prikkbelastning. En gjensidig «Se også»-kobling forbinder de to temaene. «Kjørekort» er søkeord for dokumentet og «Førerrett» for retten til å kjøre. Truckførerbevis er omtalt under «Arbeidsmiljø» som dokumentasjon på sikkerhetsopplæring. [#556](https://github.com/Informasjonsforvaltning/los/issues/556) · [#557](https://github.com/Informasjonsforvaltning/los/issues/557)
 - «Trafikkskole» (`130010`) er flyttet fra «Førerkort» til «Vegtrafikk». «Øvelseskjøring» (`130072`), «Førerprøve» (`130073`) og «Helse og kjørevurdering» (`130074`) er nye temaer direkte under «Vegtrafikk». Informasjon om en kombinert prøve kan klassifiseres med begge prøvetemaene. [#558](https://github.com/Informasjonsforvaltning/los/issues/558) · [#559](https://github.com/Informasjonsforvaltning/los/issues/559) · [#560](https://github.com/Informasjonsforvaltning/los/issues/560) · [#561](https://github.com/Informasjonsforvaltning/los/issues/561)
 
