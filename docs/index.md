@@ -1,18 +1,18 @@
 # Los 4 – arbeidsside
 
-> **Status 4. desember 2026.** Skosmos viser Los 4.0 RC1 (`4.0.0-rc.1`). Arbeidsutgave 1 (`4.0.0-rc.1.1`) er klargjort for manuell innlasting.
+> **Status 8. desember 2026.** [Los i Skosmos](https://skosmos.demo.fellesdatakatalog.digdir.no/los/nb/) viser **Los 4.0 – arbeidsutgave 2** (`4.0.0-rc.1.2`). Hele vokabularet er tilgjengelig. Vi ber nå om innspill til «Trafikk og transport».
 
 Los er et felles tematisk vokabular for offentlig sektor. Denne siden samler det gjeldende arbeidsgrunnlaget for Los 4 og lenker til utviklingsarbeidet i GitHub.
 
 ## Kvalitetssikring av «Trafikk og transport»
 
-Åpne [Los i Skosmos](https://skosmos.demo.fellesdatakatalog.digdir.no/los/nb/) og se under «Versjon». Når det står **Los 4.0 – arbeidsutgave 1**, kan du vurdere transportendringene. Utgaven inneholder hele Los.
+Velg gjerne et datasett eller en tjeneste du kjenner, og prøv å finne et tema du ville brukt. Fortell oss hva du søkte etter, hvor du forventet å finne temaet, og hva som eventuelt mangler.
 
-- **Plassering og «Se også».** Finner du «Transportinfrastruktur» under «Trafikk og transport»? Prøv også inngangen fra «Infrastruktur» via «Se også».
-- **Søk og avgrensning.** Prøv «Taxi» og «AIS». Finner du «Drosje» og «Sporing av fartøy»? Er det lett å skille ladestasjoner for kjøretøy fra ladeanlegg for fartøy?
-- **Klassifisering.** Prøv et eget datasett eller en tjeneste. Kan du for eksempel skille ruteplanlegging for bil fra ruteplanlegging for sykkel og gange? En planlegger som dekker begge, kan merkes med begge temaene.
+- **Vegtrafikk og kjøretøy.** Søk på «YSK» for å finne «Yrkessjåførkompetanse». Hvilke kjøretøytyper trenger dere å kunne hente ut hver for seg i Transportportalen? Hvilke kompetansebevis utover yrkessjåførkompetanse trenger dere å skille ut? [Gi eksempel på kjøretøytype (#554)](https://github.com/Informasjonsforvaltning/los/issues/554) · [Gi eksempel på kompetansebevis (#563)](https://github.com/Informasjonsforvaltning/los/issues/563)
+- **Persontransport og deling.** Finner du «Bildeling», «Deling av sykler og elsparkesykler», «Drosje» og «Turvogntransport» der du forventer? Alle fire ligger direkte under «Trafikk og transport».
+- **Sjøfart.** Prøv å finne et tema for sertifisering av et fartøy og et for et personlig sertifikat for sjøfolk. Gjør betegnelsene og merknadene det lett å velge riktig?
 
-Se [endringene siden RC1](https://github.com/Informasjonsforvaltning/los/blob/master/documentation/CHANGELOG.md) og [GitHub-sakene om transport](https://github.com/Informasjonsforvaltning/los/issues?q=is%3Aissue+label%3A%22Trafikk+og+transport%22+label%3A%22H%C3%B8ring+Los+4%22). Kommenter gjerne i en eksisterende sak eller [meld inn et nytt innspill](https://github.com/Informasjonsforvaltning/los/issues/new/choose). Oppgi **arbeidsutgave `4.0.0-rc.1.1` og navnet på Los-temaet**. Et eksempel fra egen tjeneste eller eget datasett gjør det lettere å vurdere innspillet.
+Se [endringene siden RC1](https://github.com/Informasjonsforvaltning/los/blob/v4.0.0-rc.1.2/documentation/CHANGELOG.md) og [GitHub-sakene om transport](https://github.com/Informasjonsforvaltning/los/issues?q=is%3Aissue+label%3A%22Trafikk+og+transport%22+label%3A%22H%C3%B8ring+Los+4%22). Kommenter gjerne i en eksisterende sak eller [meld inn et nytt innspill](https://github.com/Informasjonsforvaltning/los/issues/new/choose). Oppgi **arbeidsutgave `4.0.0-rc.1.2` og navnet på Los-temaet**.
 
 ## Utforsk Los 4
 
