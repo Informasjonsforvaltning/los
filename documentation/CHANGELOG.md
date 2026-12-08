@@ -1,5 +1,10 @@
 # Endringslogg
 
+## Endringer etter arbeidsutgave 2
+
+- «Digitalisering og IKT» (`160001`) er nytt hovedtema. «Universell utforming av IKT» (`160002`) ligger direkte under dette og kan finnes med søkeordet «Digital tilgjengelighet». [#582](https://github.com/Informasjonsforvaltning/los/issues/582)
+- Vi avventer tilsynets vurdering av forholdet mellom «universell utforming av IKT» og «digital inkludering». [#583](https://github.com/Informasjonsforvaltning/los/issues/583)
+
 ## Los 4.0 – arbeidsutgave 2 (4.0.0-rc.1.2), 2026-12-07
 
 Utgaven omfatter hele Los. Endringene siden arbeidsutgave 1 gjelder særlig kjøretøy, førerkort, tilsyn, trafikkontroll og turvogntransport. Detaljene er samlet i [#568](https://github.com/Informasjonsforvaltning/los/pull/568), [#569](https://github.com/Informasjonsforvaltning/los/pull/569), [#570](https://github.com/Informasjonsforvaltning/los/pull/570) og [#571](https://github.com/Informasjonsforvaltning/los/pull/571).
