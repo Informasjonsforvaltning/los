@@ -1620,6 +1620,26 @@ los:080107 a skos:Concept ;
         "Internasjonalt utdanningssamarbeid"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080108 a skos:Concept ;
+    xkos:inclusionNote "progresjon, gjennomstrømning, fullføring og frafall i utdanning, samt opptjente studiepoeng som mål på progresjon"@nb,
+        "progresjon, gjennomstrøyming, fullføring og fråfall i utdanning, og oppnådde studiepoeng som mål på progresjon"@nn ;
+    skos:broader los:080001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Completion rate in education"@en,
+        "Gjennomføring i utdanning"@nb,
+        "Gjennomføring i utdanning"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:080109 a skos:Concept ;
+    xkos:inclusionNote "fysiske, digitale, pedagogiske, psykososiale og organisatoriske forhold ved læringsmiljøet, inkludert universell utforming av læringsmiljøet"@nb,
+        "fysiske, digitale, pedagogiske, psykososiale og organisatoriske forhold ved læringsmiljøet, inkludert universell utforming av læringsmiljøet"@nn ;
+    skos:broader los:080001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Learning environment"@en,
+        "Læringsmiljø"@nb,
+        "Læringsmiljø"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:090007 a skos:Concept ;
     skos:altLabel "Boligkjøp"@nb,
         "boligsalg"@nb,
@@ -7136,6 +7156,8 @@ los:080006 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:080013 a skos:Concept ;
+    xkos:inclusionNote "tilpasset opplæring og individuell tilrettelegging, blant annet tilrettelegging av studiesituasjon, undervisning, praksis og eksamen i høyere utdanning og fagskole"@nb,
+        "tilpassa opplæring og individuell tilrettelegging, mellom anna tilrettelegging av studiesituasjon, undervisning, praksis og eksamen i høgare utdanning og fagskule"@nn ;
     skos:broader los:080001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:080066,
@@ -8208,28 +8230,6 @@ los:130001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:080001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:080002,
-        los:080003,
-        los:080004,
-        los:080005,
-        los:080006,
-        los:080007,
-        los:080008,
-        los:080009,
-        los:080010,
-        los:080011,
-        los:080012,
-        los:080013,
-        los:080014,
-        los:080104 ;
-    skos:prefLabel "Education and training"@en,
-        "Opplæring og utdanning"@nb,
-        "Opplæring og utdanning"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:130002 a skos:Concept ;
     xkos:exclusionNote "Fysisk vegnett hører til Vegnett. Annen fysisk infrastruktur for vegtrafikk hører til Veginfrastruktur."@nb,
         "Fysisk vegnett høyrer til Vegnett. Annan fysisk infrastruktur for vegtrafikk høyrer til Veginfrastruktur."@nn ;
@@ -8284,6 +8284,30 @@ los:130016 a skos:Concept ;
     skos:prefLabel "Maritime transport"@en,
         "Sjøfart"@nb,
         "Sjøfart"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:080001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:080002,
+        los:080003,
+        los:080004,
+        los:080005,
+        los:080006,
+        los:080007,
+        los:080008,
+        los:080009,
+        los:080010,
+        los:080011,
+        los:080012,
+        los:080013,
+        los:080014,
+        los:080104,
+        los:080108,
+        los:080109 ;
+    skos:prefLabel "Education and training"@en,
+        "Opplæring og utdanning"@nb,
+        "Opplæring og utdanning"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 <https://id.norge.no/los> a skos:ConceptScheme ;
