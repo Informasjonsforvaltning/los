@@ -3352,16 +3352,6 @@ los:010013 a skos:Concept ;
         "Arbeidsevne"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:010014 a skos:Concept ;
-    xkos:inclusionNote "oppfølging for å komme i arbeid, jobbrettet veiledning, bistand til å skaffe eller beholde arbeid, oppfølging av arbeidssøker"@nb,
-        "oppfølging for å kome i arbeid, jobbretta rettleiing, bistand til å skaffe eller behalde arbeid, oppfølging av arbeidssøkjar"@nn ;
-    skos:broader los:010007 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Employment support"@en,
-        "Arbeidsrettet oppfølging"@nb,
-        "Arbeidsretta oppfølging"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:020004 a skos:Concept ;
     xkos:inclusionNote "kommunestyrevalg, fylkestingsvalg, stortingsvalg, lokalvalg, valgresultat, stemmegivning"@nb,
         "kommunestyreval, fylkestingsval, stortingsval, lokalval, valresultat, røysting"@nn ;
@@ -4582,6 +4572,17 @@ los:080074 a skos:Concept ;
         "Tospråkleg opplæring i fag"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080110 a skos:Concept ;
+    xkos:inclusionNote "veiledning om valg av utdanning og yrke og om karriereskifte, karriereinformasjon, karrierelæring og utvikling av karrierekompetanse, blant annet gjennom tilbud ved karrieresentre"@nb,
+        "rettleiing om val av utdanning og yrke og om karriereskifte, karriereinformasjon, karrierelæring og utvikling av karrierekompetanse, mellom anna gjennom tilbod ved karrieresenter"@nn ;
+    skos:broader los:080001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Career guidance"@en,
+        "Karriereveiledning"@nb,
+        "Karriererettleiing"@nn ;
+    skos:related los:010014 ;
+    euvoc:status concept-status:CURRENT .
+
 los:090008 a skos:Concept ;
     skos:altLabel "Husleie"@nb,
         "leiebolig"@nb,
@@ -5675,6 +5676,17 @@ los:010010 a skos:Concept ;
     skos:prefLabel "Work permit"@en,
         "Arbeidstillatelse"@nb,
         "Arbeidsløyve"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:010014 a skos:Concept ;
+    xkos:inclusionNote "oppfølging for å komme i arbeid, jobbrettet veiledning, bistand til å skaffe eller beholde arbeid, oppfølging av arbeidssøker"@nb,
+        "oppfølging for å kome i arbeid, jobbretta rettleiing, bistand til å skaffe eller behalde arbeid, oppfølging av arbeidssøkjar"@nn ;
+    skos:broader los:010007 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Employment support"@en,
+        "Arbeidsrettet oppfølging"@nb,
+        "Arbeidsretta oppfølging"@nn ;
+    skos:related los:080110 ;
     euvoc:status concept-status:CURRENT .
 
 los:020005 a skos:Concept ;
@@ -8303,7 +8315,8 @@ los:080001 a skos:Concept ;
         los:080014,
         los:080104,
         los:080108,
-        los:080109 ;
+        los:080109,
+        los:080110 ;
     skos:prefLabel "Education and training"@en,
         "Opplæring og utdanning"@nb,
         "Opplæring og utdanning"@nn ;
