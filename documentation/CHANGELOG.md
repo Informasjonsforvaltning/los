@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 2
 
+- «Forskning» (`170001`) er nytt hovedtema uten undertemaer. En veileder om deling av forskningsdata hører under «Forskning». Trafikktellinger fra et forskningsprosjekt klassifiseres etter transporttemaet de belyser. [#581](https://github.com/Informasjonsforvaltning/los/issues/581)
 - «Karriereveiledning» (`080110`) er nytt tema direkte under «Opplæring og utdanning». «Se også» knytter temaet til «Arbeidsrettet oppfølging» i begge retninger. [#579](https://github.com/Informasjonsforvaltning/los/issues/579)
 - «Gjennomføring i utdanning» (`080108`) og «Læringsmiljø» (`080109`) er nye temaer direkte under «Opplæring og utdanning». «Tilpasset opplæring og individuell tilrettelegging» (`080013`) har fått en merknad som også dekker tilrettelegging av studiesituasjon, undervisning, praksis og eksamen i høyere utdanning og fagskole. [#576](https://github.com/Informasjonsforvaltning/los/issues/576) · [#577](https://github.com/Informasjonsforvaltning/los/issues/577) · [#578](https://github.com/Informasjonsforvaltning/los/issues/578)
 - «Opptak til høyere utdanning» (`080040`) nevner nå søknad i «Omfatter». «Opptak til fagskole» (`080038`) dekket allerede søknad på begge målformer. Under «Vitnemål og kompetansebevis» (`080054`) omfatter merknaden også dokumentasjon av oppnådde kvalifikasjoner. [#574](https://github.com/Informasjonsforvaltning/los/issues/574) · [#575](https://github.com/Informasjonsforvaltning/los/issues/575)
