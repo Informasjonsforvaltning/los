@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 2
 
+- «Opptak til høyere utdanning» (`080040`) nevner nå søknad i «Omfatter». «Opptak til fagskole» (`080038`) dekket allerede søknad på begge målformer. Under «Vitnemål og kompetansebevis» (`080054`) omfatter merknaden også dokumentasjon av oppnådde kvalifikasjoner. [#574](https://github.com/Informasjonsforvaltning/los/issues/574) · [#575](https://github.com/Informasjonsforvaltning/los/issues/575)
 - «Internasjonalisering av utdanning» (`080104`) er nytt tema under «Opplæring og utdanning». De tre undertemaene er «Studier i utlandet» (`080105`), «Læringsmobilitet» (`080106`) og «Internasjonalt utdanningssamarbeid» (`080107`). En utvekslingsavtale mellom to fagskoler hører under utdanningssamarbeid. En oversikt over praksisoppholdene som gjennomføres under avtalen, hører under læringsmobilitet. [#445](https://github.com/Informasjonsforvaltning/los/issues/445) · [#580](https://github.com/Informasjonsforvaltning/los/issues/580)
 - «Digitalisering og IKT» (`160001`) er nytt hovedtema. «Universell utforming av IKT» (`160002`) ligger direkte under dette og kan finnes med søkeordet «Digital tilgjengelighet». [#582](https://github.com/Informasjonsforvaltning/los/issues/582)
 - Vi avventer tilsynets vurdering av forholdet mellom «universell utforming av IKT» og «digital inkludering». [#583](https://github.com/Informasjonsforvaltning/los/issues/583)

@@ -1401,8 +1401,8 @@ los:080053 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:080054 a skos:Concept ;
-    xkos:inclusionNote "vitnemål, kompetansebevis, fagbrev, svennebrev, dokumentasjon av fullført opplæring"@nb,
-        "vitnemål, kompetansebevis, fagbrev, sveinebrev, dokumentasjon av fullført opplæring"@nn ;
+    xkos:inclusionNote "vitnemål, kompetansebevis, fagbrev, svennebrev, dokumentasjon av fullført opplæring og oppnådde kvalifikasjoner"@nb,
+        "vitnemål, kompetansebevis, fagbrev, sveinebrev, dokumentasjon av fullført opplæring og oppnådde kvalifikasjonar"@nn ;
     skos:broader los:080010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Diplomas and certificates of competence"@en,
@@ -4447,8 +4447,8 @@ los:080039 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:080040 a skos:Concept ;
-    xkos:inclusionNote "samordna opptak, opptakskrav, realkompetanse, poenggrenser"@nb,
-        "samordna opptak, opptakskrav, realkompetanse, poenggrenser"@nn ;
+    xkos:inclusionNote "søknad, samordna opptak, opptakskrav, realkompetanse, poenggrenser"@nb,
+        "søknad, samordna opptak, opptakskrav, realkompetanse, poenggrenser"@nn ;
     skos:broader los:080006 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Admission to higher education"@en,
