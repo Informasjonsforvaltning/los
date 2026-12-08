@@ -1586,6 +1586,40 @@ los:080103 a skos:Concept ;
         "Mobbing og krenkingar"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080105 a skos:Concept ;
+    xkos:exclusionNote "Skolegang på videregående nivå i utlandet hører under «Videregående opplæring i utlandet». Generell godkjenning av utenlandsk utdanning hører under «Godkjenning av utdanning»."@nb,
+        "Skulegang på vidaregåande nivå i utlandet høyrer under «Vidaregåande opplæring i utlandet». Generell godkjenning av utanlandsk utdanning høyrer under «Godkjenning av utdanning»."@nn ;
+    xkos:inclusionNote "hele utdanningsløp og delstudier i utlandet ved universitet, høyskole og fagskole, blant annet valg av studiested, søknad, opptak og praktiske forberedelser"@nb,
+        "heile utdanningsløp og delstudium i utlandet ved universitet, høgskule og fagskule, mellom anna val av studiestad, søknad, opptak og praktiske førebuingar"@nn ;
+    skos:broader los:080104 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Studying abroad"@en,
+        "Studier i utlandet"@nb,
+        "Studium i utlandet"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:080106 a skos:Concept ;
+    xkos:inclusionNote "opphold på tvers av landegrenser for å lære, få opplæring, ha praksis eller undervise, blant annet studieutveksling. Omfatter opphold både til og fra Norge for elever, lærlinger, studenter og ansatte."@nb,
+        "opphald på tvers av landegrenser for å lære, få opplæring, ha praksis eller undervise, mellom anna studieutveksling. Omfattar opphald både til og frå Noreg for elevar, lærlingar, studentar og tilsette."@nn ;
+    skos:broader los:080104 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Learning mobility"@en,
+        "Læringsmobilitet"@nb,
+        "Læringsmobilitet"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:080107 a skos:Concept ;
+    xkos:exclusionNote "Enkeltstående utvekslings- og praksisopphold hører under «Læringsmobilitet». Samarbeid som utelukkende gjelder forskning, faller utenfor temaet."@nb,
+        "Enkeltståande utvekslings- og praksisopphald høyrer under «Læringsmobilitet». Samarbeid som berre gjeld forsking, fell utanfor temaet."@nn ;
+    xkos:inclusionNote "samarbeid om utdanning på tvers av landegrenser, blant annet utvikling av felles utdanningstilbud og undervisningsmetoder, samt avtaler og felles ordninger for utveksling av elever, lærlinger, studenter og ansatte"@nb,
+        "samarbeid om utdanning på tvers av landegrenser, mellom anna utvikling av felles utdanningstilbod og undervisningsmetodar, og dessutan avtalar og felles ordningar for utveksling av elevar, lærlingar, studentar og tilsette"@nn ;
+    skos:broader los:080104 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "International cooperation in education"@en,
+        "Internasjonalt utdanningssamarbeid"@nb,
+        "Internasjonalt utdanningssamarbeid"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:090007 a skos:Concept ;
     skos:altLabel "Boligkjøp"@nb,
         "boligsalg"@nb,
@@ -6403,6 +6437,19 @@ los:080071 a skos:Concept ;
         "Morsmålsbasert opplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080104 a skos:Concept ;
+    xkos:inclusionNote "internasjonale og interkulturelle dimensjoner i opplæring og utdanning, blant annet internasjonalt utdanningssamarbeid, læringsmobilitet og internasjonalisering hjemme"@nb,
+        "internasjonale og interkulturelle dimensjonar i opplæring og utdanning, mellom anna internasjonalt utdanningssamarbeid, læringsmobilitet og internasjonalisering heime"@nn ;
+    skos:broader los:080001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:080105,
+        los:080106,
+        los:080107 ;
+    skos:prefLabel "Internationalisation of education and training"@en,
+        "Internasjonalisering av utdanning"@nb,
+        "Internasjonalisering av utdanning"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:100002 a skos:Concept ;
     xkos:exclusionNote "Utbygging, kapasitet og ordinær teknisk drift av strøm-, vann- og kommunikasjonsnett hører til Infrastruktur."@nb,
         "Utbygging, kapasitet og ordinær teknisk drift av straum-, vass- og kommunikasjonsnett høyrer til Infrastruktur."@nn ;
@@ -8140,27 +8187,6 @@ los:040001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:080001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:080002,
-        los:080003,
-        los:080004,
-        los:080005,
-        los:080006,
-        los:080007,
-        los:080008,
-        los:080009,
-        los:080010,
-        los:080011,
-        los:080012,
-        los:080013,
-        los:080014 ;
-    skos:prefLabel "Education and training"@en,
-        "Opplæring og utdanning"@nb,
-        "Opplæring og utdanning"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:130001 a skos:Concept ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:130002,
@@ -8179,6 +8205,28 @@ los:130001 a skos:Concept ;
     skos:prefLabel "Traffic and transport"@en,
         "Trafikk og transport"@nb,
         "Trafikk og transport"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:080001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:080002,
+        los:080003,
+        los:080004,
+        los:080005,
+        los:080006,
+        los:080007,
+        los:080008,
+        los:080009,
+        los:080010,
+        los:080011,
+        los:080012,
+        los:080013,
+        los:080014,
+        los:080104 ;
+    skos:prefLabel "Education and training"@en,
+        "Opplæring og utdanning"@nb,
+        "Opplæring og utdanning"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
