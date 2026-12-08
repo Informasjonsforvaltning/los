@@ -3292,6 +3292,16 @@ los:160002 a skos:Concept ;
         "Universell utforming av IKT"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:170001 a skos:Concept ;
+    xkos:inclusionNote "forskningsvirksomhet og forskningssamarbeid, blant annet forskningsprosjekter, forskningsfinansiering, forskningsinfrastruktur, forvaltning og deling av forskningsdata, forskningsetikk, vitenskapelig publisering og forskningsformidling"@nb,
+        "forskingsverksemd og forskingssamarbeid, mellom anna forskingsprosjekt, forskingsfinansiering, forskingsinfrastruktur, forvaltning og deling av forskingsdata, forskingsetikk, vitskapleg publisering og forskingsformidling"@nn ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Research"@en,
+        "Forskning"@nb,
+        "Forsking"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
 los:010003 a skos:Concept ;
     xkos:inclusionNote "feriepenger, lønn"@nb,
         "feriepengar, lønn"@nn ;
@@ -8352,7 +8362,8 @@ los:080001 a skos:Concept ;
         los:130001,
         los:140001,
         los:150001,
-        los:160001 ;
+        los:160001,
+        los:170001 ;
     skos:prefLabel "Los"@en,
         "Los"@nb,
         "Los"@nn .
