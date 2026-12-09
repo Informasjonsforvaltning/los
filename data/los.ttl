@@ -6936,16 +6936,16 @@ los:100006 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100007 a skos:Concept ;
-    xkos:inclusionNote "vern, evakuering, tilfluktsrom og tjeneste i Sivilforsvaret"@nb,
-        "vern, evakuering, tilfluktsrom og teneste i Sivilforsvaret"@nn ;
+    xkos:inclusionNote "Tiltak for å beskytte sivilbefolkningen, blant annet tilfluktsrom og krigsutflytting, samt tjeneste og innsats i Sivilforsvaret."@nb,
+        "Tiltak for å verne sivilbefolkninga, mellom anna tilfluktsrom og krigsutflytting, i tillegg til teneste og innsats i Sivilforsvaret."@nn ;
     skos:broader los:100001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:100034,
         los:100035,
         los:100036 ;
-    skos:prefLabel "Civil defence and population protection"@en,
-        "Sivilforsvar og befolkningsvern"@nb,
-        "Sivilforsvar og befolkningsvern"@nn ;
+    skos:prefLabel "Civil defence and civil protection"@en,
+        "Sivilforsvar og sivil beskyttelse"@nb,
+        "Sivilforsvar og sivilt vern"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100009 a skos:Concept ;
