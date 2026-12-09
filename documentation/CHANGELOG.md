@@ -2,6 +2,8 @@
 
 ## Endringer etter arbeidsutgave 2
 
+- «CBRNE-hendelser» (`100056`) er et nytt tema direkte under «Samfunnssikkerhet og beredskap». «CBRNE» er søkeord, og «Omfatter» forklarer bokstavene. [#597](https://github.com/Informasjonsforvaltning/los/issues/597)
+- «Fyrverkeri» (`100029`) heter nå «Fyrverkeri og pyroteknikk». «Brannforebygging» dekker tiltak for personer som er særlig utsatt ved brann. Eksemplene på fysisk utstyr er samlet under «Brannsikkerhet i bygninger». «Se også» knytter «Brann- og eksplosjonsvern» og «Redning og akutt beredskap» sammen i begge retninger. [#598](https://github.com/Informasjonsforvaltning/los/issues/598) · [#599](https://github.com/Informasjonsforvaltning/los/issues/599) · [#600](https://github.com/Informasjonsforvaltning/los/issues/600) · [#601](https://github.com/Informasjonsforvaltning/los/issues/601)
 - «Brann- og eksplosjonsvern», «Elsikkerhet» og «Sikkerhet ved produkter og forbrukertjenester» er sidestilte under «Samfunnssikkerhet og beredskap». Ved delingen av «Elsikkerhet og produktsikkerhet» videreføres `100028` for «Elsikkerhet». «Sikkerhet ved produkter og forbrukertjenester» får `100054`. [#595](https://github.com/Informasjonsforvaltning/los/issues/595)
 - «Brannberedskap» (`100055`) og «Skogbrann» (`070036`) ligger under «Brann- og eksplosjonsvern». «Skogbrann» kan også nås via «Se også» fra «Vær og naturfare». [#596](https://github.com/Informasjonsforvaltning/los/issues/596)
 - «Varsling og krisekommunikasjon» og «Krisekommunikasjon med befolkningen» dekker både myndighetenes meldinger og innbyggernes tilbakemeldinger. «Naturfarevarsel» nevner også høy vannstand langs kysten. [#593](https://github.com/Informasjonsforvaltning/los/issues/593)
