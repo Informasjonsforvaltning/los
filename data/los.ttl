@@ -1207,6 +1207,56 @@ los:070045 a skos:Concept ;
         "Tilskot til klimatiltak"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:070046 a skos:Concept ;
+    xkos:inclusionNote "Stormflo, områder utsatt for stormflo og oversvømmelse ved stormflo."@nb,
+        "Stormflod, område som er utsette for stormflod, og overfløyming ved stormflod."@nn ;
+    skos:broader los:070006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Storm surge"@en,
+        "Stormflo"@nb,
+        "Stormflod"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070047 a skos:Concept ;
+    xkos:inclusionNote "Flodbølger og områder som kan rammes av dem."@nb,
+        "Flodbølgjer og område som kan bli råka av dei."@nn ;
+    skos:broader los:070006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Tsunami"@en,
+        "Flodbølge"@nb,
+        "Flodbølgje"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070048 a skos:Concept ;
+    xkos:inclusionNote "Forekomst av jordskjelv og vurdering av jordskjelvfare."@nb,
+        "Førekomst av jordskjelv og vurdering av jordskjelvfare."@nn ;
+    skos:broader los:070006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Earthquake"@en,
+        "Jordskjelv"@nb,
+        "Jordskjelv"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070049 a skos:Concept ;
+    xkos:inclusionNote "Vulkanutbrudd, fare for utbrudd og følger av utbrudd, blant annet spredning av vulkansk aske."@nb,
+        "Vulkanutbrot, fare for utbrot og følgjer av utbrot, mellom anna spreiing av vulkansk oske."@nn ;
+    skos:broader los:070006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Volcanic eruption"@en,
+        "Vulkanutbrudd"@nb,
+        "Vulkanutbrot"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070050 a skos:Concept ;
+    xkos:inclusionNote "Nedslag av meteoritter, fare for nedslag og skader som følge av nedslag."@nb,
+        "Nedslag av meteorittar, fare for nedslag og skadar som følgje av nedslag."@nn ;
+    skos:broader los:070006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Meteorite impact"@en,
+        "Meteorittnedslag"@nb,
+        "Meteorittnedslag"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:080016 a skos:Concept ;
     xkos:inclusionNote "pedagogisk innhold, bemanning, kvalitet, rammeplan, lek og læring"@nb,
         "pedagogisk innhald, bemanning, kvalitet, rammeplan, leik og læring"@nn ;
@@ -6855,20 +6905,6 @@ los:070003 a skos:Concept ;
         "Energi og energibruk"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:070006 a skos:Concept ;
-    skos:altLabel "Vær og klima"@nb,
-        "Vêr og klima"@nn ;
-    skos:broader los:070001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:070033,
-        los:070034,
-        los:070035 ;
-    skos:prefLabel "Weather and natural hazards"@en,
-        "Vær og naturfare"@nb,
-        "Vêr og naturfare"@nn ;
-    skos:related los:070036 ;
-    euvoc:status concept-status:CURRENT .
-
 los:070012 a skos:Concept ;
     skos:broader los:070002 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -8034,6 +8070,25 @@ los:030017 a skos:Concept ;
     skos:prefLabel "Child welfare"@en,
         "Barnevern"@nb,
         "Barnevern"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070006 a skos:Concept ;
+    skos:altLabel "Vær og klima"@nb,
+        "Vêr og klima"@nn ;
+    skos:broader los:070001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:070033,
+        los:070034,
+        los:070035,
+        los:070046,
+        los:070047,
+        los:070048,
+        los:070049,
+        los:070050 ;
+    skos:prefLabel "Weather and natural hazards"@en,
+        "Vær og naturfare"@nb,
+        "Vêr og naturfare"@nn ;
+    skos:related los:070036 ;
     euvoc:status concept-status:CURRENT .
 
 los:080003 a skos:Concept ;
