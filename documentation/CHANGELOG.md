@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 2
 
+- «Skred» har fått tre undertemaer på nivå 4. «Skred i bratt terreng» omfatter snøskred, sørpeskred, flomskred, jordskred, steinsprang og steinskred. «Kvikkleireskred» og «Fjellskred» er de to andre undertemaene. [#605](https://github.com/Informasjonsforvaltning/los/issues/605)
 - «Vær og naturfare» har fått fem nye undertemaer på samme nivå. De er «Stormflo», «Flodbølge», «Jordskjelv», «Vulkanutbrudd» og «Meteorittnedslag». DSB bes prøve om «Meteorittnedslag» gir et nyttig eget uttrekk i Skosmos. [#604](https://github.com/Informasjonsforvaltning/los/issues/604)
 - «Sivilforsvar og befolkningsvern» har fått navnet «Sivilforsvar og sivil beskyttelse» (`100007`). «Omfatter» presiserer at temaet dekker tilfluktsrom, krigsutflytting og tjeneste og innsats i Sivilforsvaret. [#602](https://github.com/Informasjonsforvaltning/los/issues/602)
 - «CBRNE-hendelser» (`100056`) er et nytt tema direkte under «Samfunnssikkerhet og beredskap». «CBRNE» er søkeord, og «Omfatter» forklarer bokstavene. [#597](https://github.com/Informasjonsforvaltning/los/issues/597)

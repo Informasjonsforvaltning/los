@@ -1143,16 +1143,6 @@ los:070034 a skos:Concept ;
         "Flaum"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:070035 a skos:Concept ;
-    xkos:inclusionNote "jordskred, snøskred, steinsprang, kvikkleireskred"@nb,
-        "jordskred, snøskred, steinsprang, kvikkleireskred"@nn ;
-    skos:broader los:070006 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Landslide and avalanche"@en,
-        "Skred"@nb,
-        "Skred"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:070037 a skos:Concept ;
     xkos:inclusionNote "jordforurensning, grunnforurensning, miljøgifter i grunnen"@nb,
         "jordforureining, grunnforureining, miljøgifter i grunnen"@nn ;
@@ -1255,6 +1245,36 @@ los:070050 a skos:Concept ;
     skos:prefLabel "Meteorite impact"@en,
         "Meteorittnedslag"@nb,
         "Meteorittnedslag"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070051 a skos:Concept ;
+    xkos:inclusionNote "Snøskred, sørpeskred, flomskred, jordskred, steinsprang og steinskred."@nb,
+        "Snøskred, sørpeskred, flaumskred, jordskred, steinsprang og steinskred."@nn ;
+    skos:broader los:070035 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Landslides and avalanches in steep terrain"@en,
+        "Skred i bratt terreng"@nb,
+        "Skred i bratt terreng"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070052 a skos:Concept ;
+    xkos:inclusionNote "Fare for og forekomst av kvikkleireskred, kartlegging av kvikkleiresoner og vurdering av skredfare i slike områder."@nb,
+        "Fare for og førekomst av kvikkleireskred, kartlegging av kvikkleiresoner og vurdering av skredfare i slike område."@nn ;
+    skos:broader los:070035 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Quick-clay landslide"@en,
+        "Kvikkleireskred"@nb,
+        "Kvikkleireskred"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070053 a skos:Concept ;
+    xkos:inclusionNote "Fare for og forekomst av fjellskred, samt kartlegging og overvåking av ustabile fjellpartier."@nb,
+        "Fare for og førekomst av fjellskred, og kartlegging og overvaking av ustabile fjellparti."@nn ;
+    skos:broader los:070035 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Rock avalanche"@en,
+        "Fjellskred"@nb,
+        "Fjellskred"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080016 a skos:Concept ;
@@ -6533,6 +6553,19 @@ los:070009 a skos:Concept ;
     skos:prefLabel "Grants for nature, climate and environmental measures"@en,
         "Tilskudd til natur-, klima- og miljøtiltak"@nb,
         "Tilskot til natur-, klima- og miljøtiltak"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070035 a skos:Concept ;
+    xkos:inclusionNote "jordskred, snøskred, steinsprang, kvikkleireskred"@nb,
+        "jordskred, snøskred, steinsprang, kvikkleireskred"@nn ;
+    skos:broader los:070006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:070051,
+        los:070052,
+        los:070053 ;
+    skos:prefLabel "Landslide and avalanche"@en,
+        "Skred"@nb,
+        "Skred"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080005 a skos:Concept ;
