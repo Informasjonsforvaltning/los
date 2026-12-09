@@ -8574,11 +8574,11 @@ los:080001 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 <https://id.norge.no/los> a skos:ConceptScheme ;
-    dct:description "Los is a shared controlled vocabulary for classifying public services, information and resources in Norway. This is working draft 2 for review of road traffic, vehicles and coach transport. Give feedback at https://github.com/Informasjonsforvaltning/los/issues"@en,
-        "Los er et felles kontrollert vokabular for klassifisering av offentlige tjenester, informasjon og ressurser i Norge. Dette er arbeidsutgave 2 for kvalitetssikring av vegtrafikk, kjøretøy og turvogntransport. Gi tilbakemelding på https://github.com/Informasjonsforvaltning/los/issues"@nb,
-        "Los er eit felles kontrollert vokabular for klassifisering av offentlege tenester, informasjon og ressursar i Noreg. Dette er arbeidsutgåve 2 for kvalitetssikring av vegtrafikk, køyretøy og turvogntransport. Gi tilbakemelding på https://github.com/Informasjonsforvaltning/los/issues"@nn ;
-    dct:hasVersion "4.0.0-rc.1.2" ;
-    dct:issued "2026-12-07"^^xsd:date ;
+    dct:description "Los is a shared controlled vocabulary for classifying public services, information and resources in Norway. Working draft 3 includes changes in education, research, digitalisation, civil protection, natural hazards, watercourses and public administration. Give feedback at https://github.com/Informasjonsforvaltning/los/issues"@en,
+        "Los er et felles kontrollert vokabular for klassifisering av offentlige tjenester, informasjon og ressurser i Norge. Arbeidsutgave 3 omfatter blant annet endringer innen utdanning, forskning, digitalisering, samfunnssikkerhet, naturfare, vassdrag og offentlig forvaltning. Gi tilbakemelding på https://github.com/Informasjonsforvaltning/los/issues"@nb,
+        "Los er eit felles kontrollert vokabular for klassifisering av offentlege tenester, informasjon og ressursar i Noreg. Arbeidsutgåve 3 omfattar mellom anna endringar innan utdanning, forsking, digitalisering, samfunnstryggleik, naturfare, vassdrag og offentleg forvaltning. Gi tilbakemelding på https://github.com/Informasjonsforvaltning/los/issues"@nn ;
+    dct:hasVersion "4.0.0-rc.1.3" ;
+    dct:issued "2026-12-09"^^xsd:date ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:publisher "The Norwegian Digitalisation Agency"@en,
         "Digitaliseringsdirektoratet"@nb,
@@ -8586,7 +8586,7 @@ los:080001 a skos:Concept ;
     dct:title "Los"@en,
         "Los"@nb,
         "Los"@nn ;
-    owl:versionInfo "Los 4.0 – arbeidsutgave 2" ;
+    owl:versionInfo "Los 4.0 – arbeidsutgave 3" ;
     skos:hasTopConcept los:010001,
         los:020001,
         los:030001,

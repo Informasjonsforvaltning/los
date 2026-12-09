@@ -1,28 +1,29 @@
 # Los publiseringspakke
 
-Denne pakken inneholder Los 4.0 – arbeidsutgave 2 som SKOS-vokabular, med Excel-master og valideringsresultater. Utgaven omfatter hele Los. Denne runden med faglig kvalitetssikring gjelder særlig vegtrafikk, kjøretøy og turvogntransport.
+Denne pakken inneholder Los 4.0 – arbeidsutgave 3 som SKOS-vokabular, med Excel-master og valideringsresultater. Utgaven omfatter hele Los. Endringene siden arbeidsutgave 2 gjelder særlig utdanning, forskning, digitalisering, samfunnssikkerhet, naturfare, vassdrag og offentlig forvaltning. [Endringsloggen](documentation/CHANGELOG.md) viser hvilke temaer som er nye, flyttet eller presisert.
 
 ## Versjon
 
 Metadata i vokabularet angir:
 
-- `dct:hasVersion`: `4.0.0-rc.1.2`
-- `owl:versionInfo`: `Los 4.0 – arbeidsutgave 2`
-- `dct:issued`: `2026-12-07`
+- `dct:hasVersion`: `4.0.0-rc.1.3`
+- `owl:versionInfo`: `Los 4.0 – arbeidsutgave 3`
+- `dct:issued`: `2026-12-09`
 
 Høringspakken for RC1 ble satt sammen 6. august 2026 og oppdatert 24. august 2026. Oppdateringen omfattet revidert struktur for drikkevanns-, spillvanns- og overvannsinfrastruktur, utvidet medlemskap i samlingen «Kommune» og en samlet kvalitetssikring av etiketter og inklusjonsmerknader på bokmål, nynorsk og engelsk.
 
 ## Innlasting og kvalitetssikring i Skosmos
 
-Etter fletting og bestått validering på `master` merkes pakken med taggen `v4.0.0-rc.1.2`. Bruk `data/los.ttl` fra denne taggen ved manuell innlasting.
+Etter fletting og bestått validering på `master` merkes den flettede versjonen med taggen `v4.0.0-rc.1.3`. Videre høringsarbeid kan fortsette på hovedgrenen. Når det er tid for manuell innlasting i Skosmos, bruk `data/los.ttl` fra taggen.
 
-Kontroller følgende i Skosmos etter innlasting.
+Etter innlasting kontrolleres først at «Versjon» viser **Los 4.0 – arbeidsutgave 3**. Bruk deretter disse stikkprøvene på bokmål:
 
-- Kontroller at «Versjon» viser **Los 4.0 – arbeidsutgave 2**, og at søk på «YSK» finner «Yrkessjåførkompetanse» under «Vegtrafikk».
-- Åpne «Trafikkontroll». De to direkte undertemaene skal være «Trafikkontroll langs veg» og «Kontroll av transportforetak».
-- Følg «Se også» fra «Førerkort» til «Førerett» og tilbake. «Turvogntransport» skal ligge direkte under «Trafikk og transport».
+- **Utdanning og forskning.** Åpne «Internasjonalisering av utdanning» og finn «Læringsmobilitet». Kontroller at «Forskning» og «Digitalisering og IKT» vises som egne hovedtemaer.
+- **Samfunnssikkerhet.** Søk på «EPS» og «kriseteam» og kontroller treffene «Evakuering» og «Psykososial oppfølging ved kriser». Bruk sakene til å registrere resultatene. [#591](https://github.com/Informasjonsforvaltning/los/issues/591) · [#592](https://github.com/Informasjonsforvaltning/los/issues/592)
+- **Naturfare og vassdrag.** Finn «Meteorittnedslag» under «Vær og naturfare» og de tre skredtypene under «Skred». Søk på «Dam» og kontroller at «Demning» vises under «Vassdragsanlegg». [#604](https://github.com/Informasjonsforvaltning/los/issues/604) · [#605](https://github.com/Informasjonsforvaltning/los/issues/605) · [#607](https://github.com/Informasjonsforvaltning/los/issues/607)
+- **Offentlig forvaltning.** Søk på «Arkiv» og kontroller at «Dokumentasjonsforvaltning og arkiv» vises under «Demokrati og styresett».
 
-Oppdater [arbeidssiden](docs/index.md) når innlastingen er bekreftet. Ved faglig gjennomgang ønsker vi særlig eksempler på uttrekk av [bestemte kjøretøytyper i Transportportalen (#554)](https://github.com/Informasjonsforvaltning/los/issues/554) og på [kompetansebevis utover yrkessjåførkompetanse (#563)](https://github.com/Informasjonsforvaltning/los/issues/563). Oppgi utgave `4.0.0-rc.1.2` og Los-tema ved tilbakemelding.
+Oppdater [arbeidssiden](docs/index.md) når innlastingen er bekreftet. Oppgi utgave `4.0.0-rc.1.3` og Los-tema ved tilbakemelding på denne pakken.
 
 ## Innhold
 
@@ -75,13 +76,13 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 
 ## Nøkkeltall
 
-- 684 `skos:Concept`
+- 714 `skos:Concept`
 - 10 `skos:Collection`
-- 15 toppbegreper
-- 669 `skos:broader`
-- 669 inverse `skos:narrower`
-- 10 «Se også»-koblinger, publisert som 20 `skos:related`-tripler
-- 7 543 RDF-tripler
+- 17 toppbegreper
+- 697 `skos:broader`
+- 697 inverse `skos:narrower`
+- 14 «Se også»-koblinger, publisert som 28 `skos:related`-tripler
+- 7 873 RDF-tripler
 
 `xkos:belongsTo` er ikke tatt med i denne utgaven.
 
@@ -97,7 +98,7 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 - Samsvar med Excel-kilden og statisk RDF: identisk graf
 - `skos:prefLabel`/`skos:altLabel`-kollisjoner: ingen
 - Inklusjons- og eksklusjonsmerknader uten parallelltekst på bokmål og nynorsk: ingen
-- Skosify fullførte med 7 543 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
+- Skosify fullførte med 7 873 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
 
 Skosify-loggen inneholder informative meldinger om at verktøyet ikke transformerer enkelte XKOS- og EUVoc-egenskaper. Egenskapene er beholdt.
 

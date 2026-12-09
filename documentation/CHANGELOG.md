@@ -1,6 +1,8 @@
 # Endringslogg
 
-## Endringer etter arbeidsutgave 2
+## Los 4.0 – arbeidsutgave 3 (4.0.0-rc.1.3), 2026-12-09
+
+Pakken samler endringene til og med [#621](https://github.com/Informasjonsforvaltning/los/pull/621). Siden arbeidsutgave 2 har Los fått 30 nye temaer, blant dem de nye hovedtemaene «Forskning» og «Digitalisering og IKT». Utgaven inneholder hele vokabularet. [Arbeidssiden](../docs/index.md) viser hvilken utgave som er lastet inn i Skosmos.
 
 - «Innsynsrett» kan finnes med søkeordet «Innsyn». «Offentlig saksbehandling» og «Dokumentasjonsforvaltning og arkiv» er nye temaer direkte under «Demokrati og styresett». «Taushetsplikt i offentlig forvaltning» ligger under «Offentlig saksbehandling». [#609](https://github.com/Informasjonsforvaltning/los/issues/609) · [#610](https://github.com/Informasjonsforvaltning/los/issues/610) · [#611](https://github.com/Informasjonsforvaltning/los/issues/611) · [#612](https://github.com/Informasjonsforvaltning/los/issues/612)
 - «Vassdrag» er et eget tema under «Vann- og vassdragsforvaltning». Under «Infrastruktur» ligger nå «Vassdragsanlegg», med undertemaene «Demning» (søkeord «Dam») og «Vannvei i vassdragsanlegg» (søkeord «Vannvei»). [#606](https://github.com/Informasjonsforvaltning/los/issues/606) · [#607](https://github.com/Informasjonsforvaltning/los/issues/607) · [#608](https://github.com/Informasjonsforvaltning/los/issues/608)
