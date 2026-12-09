@@ -2,6 +2,8 @@
 
 ## Endringer etter arbeidsutgave 2
 
+- «Varsling og krisekommunikasjon» og «Krisekommunikasjon med befolkningen» dekker både myndighetenes meldinger og innbyggernes tilbakemeldinger. «Naturfarevarsel» nevner også høy vannstand langs kysten. [#593](https://github.com/Informasjonsforvaltning/los/issues/593)
+- «Egenberedskap ved bortfall av kritiske tjenester» dekker husholdningenes forberedelser. «Bortfall av kritiske samfunnsfunksjoner og -tjenester» dekker selve svikten og følgene for samfunnet. [#594](https://github.com/Informasjonsforvaltning/los/issues/594)
 - «Beredskapsplanlegging og øving» og «Krisehåndtering» er to sidestilte temaer i samlingen «Kommune». «Beredskapsanalyse» er nytt undertema for vurdering av oppgaver, ressursbehov og tiltak. Under «Krisehåndtering» ligger blant annet «Psykososial oppfølging ved kriser» og «Evakuering». «Se også» knytter «Evakuering» til «Krigsutflytting» i begge retninger. [#590](https://github.com/Informasjonsforvaltning/los/issues/590) · [#591](https://github.com/Informasjonsforvaltning/los/issues/591) · [#592](https://github.com/Informasjonsforvaltning/los/issues/592)
 - «Forskning» (`170001`) er nytt hovedtema uten undertemaer. En veileder om deling av forskningsdata hører under «Forskning». Trafikktellinger fra et forskningsprosjekt klassifiseres etter transporttemaet de belyser. [#581](https://github.com/Informasjonsforvaltning/los/issues/581)
 - «Karriereveiledning» (`080110`) er nytt tema direkte under «Opplæring og utdanning». «Se også» knytter temaet til «Arbeidsrettet oppfølging» i begge retninger. [#579](https://github.com/Informasjonsforvaltning/los/issues/579)

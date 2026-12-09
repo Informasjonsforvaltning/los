@@ -1,6 +1,6 @@
 Los custom quality report
 =========================
-Source SHA-256: e60e5de6526f1b0b473f915d923a1db0aeb5303b6822afc348a353dac9eac2d9
+Source SHA-256: 24e7f5eae9dc315b51c0d39c648dbc3da2415de21634d45238eb281c52ee12e4
 Published graph exactly matches Excel source plus static RDF: yes
 Triples: 7676
 Concepts: 696

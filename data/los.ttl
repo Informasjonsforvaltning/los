@@ -1810,13 +1810,13 @@ los:100011 a skos:Concept ;
 los:100012 a skos:Concept ;
     xkos:exclusionNote "Feilretting, drift og utbygging av de aktuelle infrastruktursystemene hører til Transportinfrastruktur for transportanlegg og til Infrastruktur for øvrige anlegg."@nb,
         "Feilretting, drift og utbygging av dei aktuelle infrastruktursystema høyrer til Transportinfrastruktur for transportanlegg og til Infrastruktur for andre anlegg."@nn ;
-    xkos:inclusionNote "strømbrudd, bortfall av vann, mobilnett, internett, betalingsløsninger og transport"@nb,
-        "straumbrot, bortfall av vatn, mobilnett, internett, betalingsløysingar og transport"@nn ;
+    xkos:inclusionNote "Husholdningenes forberedelser for å klare seg ved bortfall av kritiske samfunnsfunksjoner og -tjenester, for eksempel strøm, drikkevann, mobilnett, betaling eller transport."@nb,
+        "Førebuingane hushalda gjer for å klare seg ved bortfall av kritiske samfunnsfunksjonar og -tenester, til dømes straum, drikkevatn, mobilnett, betaling eller transport."@nn ;
     skos:broader los:100002 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Preparation for loss of critical services"@en,
-        "Forberedelse på bortfall av kritiske tjenester"@nb,
-        "Førebuing på bortfall av kritiske tenester"@nn ;
+    skos:prefLabel "Household preparedness for disruptions to critical services"@en,
+        "Egenberedskap ved bortfall av kritiske tjenester"@nb,
+        "Eigenberedskap ved bortfall av kritiske tenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100013 a skos:Concept ;
@@ -1902,8 +1902,8 @@ los:100020 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100021 a skos:Concept ;
-    xkos:inclusionNote "flomvarsel, skredvarsel, skogbrannvarsel, lynvarsel, ekstremværvarsel, farevarsel"@nb,
-        "flaumvarsel, skredvarsel, skogbrannvarsel, lynvarsel, ekstremvêrvarsel, farevarsel"@nn ;
+    xkos:inclusionNote "Farevarsler om naturhendelser, blant annet flom, skred, skogbrann, lyn, ekstremvær og høy vannstand langs kysten."@nb,
+        "Farevarsel om naturhendingar, mellom anna flaum, skred, skogbrann, lyn, ekstremvêr og høg vasstand langs kysten."@nn ;
     skos:broader los:100004 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Natural hazard alerts"@en,
@@ -1928,13 +1928,13 @@ los:100022 a skos:Concept ;
 los:100023 a skos:Concept ;
     xkos:exclusionNote "Ordinær offentlig informasjon og innsyn hører ikke til dette begrepet."@nb,
         "Ordinær offentleg informasjon og innsyn høyrer ikkje til dette begrepet."@nn ;
-    xkos:inclusionNote "situasjonsinformasjon, råd til befolkningen, presseinformasjon, informasjonskanaler under krise"@nb,
-        "situasjonsinformasjon, råd til befolkninga, presseinformasjon, informasjonskanalar under krise"@nn ;
+    xkos:inclusionNote "Kriseinformasjon, råd og situasjonsoppdateringer til befolkningen, samt spørsmål, observasjoner og tilbakemeldinger fra innbyggerne."@nb,
+        "Kriseinformasjon, råd og situasjonsoppdateringar til befolkninga, og spørsmål, observasjonar og tilbakemeldingar frå innbyggjarane."@nn ;
     skos:broader los:100004 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Crisis information to the public"@en,
-        "Kriseinformasjon til befolkningen"@nb,
-        "Kriseinformasjon til befolkninga"@nn ;
+    skos:prefLabel "Crisis communication with the public"@en,
+        "Krisekommunikasjon med befolkningen"@nb,
+        "Krisekommunikasjon med befolkninga"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100024 a skos:Concept ;
@@ -2132,13 +2132,13 @@ los:100043 a skos:Concept ;
 los:100044 a skos:Concept ;
     xkos:exclusionNote "Feilretting og teknisk drift av infrastrukturen hører til Transportinfrastruktur for transportanlegg og til Infrastruktur for øvrige anlegg. Praktiske råd til husholdninger hører til Egenberedskap."@nb,
         "Feilretting og teknisk drift av infrastrukturen høyrer til Transportinfrastruktur for transportanlegg og til Infrastruktur for andre anlegg. Praktiske råd til hushald høyrer til Eigenberedskap."@nn ;
-    xkos:inclusionNote "langvarig strømbrudd, bortfall av vannforsyning, transport, kommunikasjon, betaling og andre samfunnskritiske tjenester"@nb,
-        "langvarig straumbrot, bortfall av vassforsyning, transport, kommunikasjon, betaling og andre samfunnskritiske tenester"@nn ;
+    xkos:inclusionNote "Svikt eller avbrudd i kritiske samfunnsfunksjoner og -tjenester, hvilke deler av samfunnet som rammes, og hvilke følger bortfallet får for andre funksjoner og tjenester."@nb,
+        "Svikt eller avbrot i kritiske samfunnsfunksjonar og -tenester, kva delar av samfunnet som blir råka, og kva følgjer bortfallet får for andre funksjonar og tenester."@nn ;
     skos:broader los:100009 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Loss of critical services"@en,
-        "Bortfall av kritiske tjenester"@nb,
-        "Bortfall av kritiske tenester"@nn ;
+    skos:prefLabel "Disruption of critical societal functions and services"@en,
+        "Bortfall av kritiske samfunnsfunksjoner og -tjenester"@nb,
+        "Bortfall av kritiske samfunnsfunksjonar og -tenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100045 a skos:Concept ;
@@ -6885,17 +6885,17 @@ los:080030 a skos:Concept ;
 los:100004 a skos:Concept ;
     xkos:exclusionNote "Utbygging og ordinær teknisk drift av varslingsnett og kommunikasjonsinfrastruktur hører til Infrastruktur."@nb,
         "Utbygging og ordinær teknisk drift av varslingsnett og kommunikasjonsinfrastruktur høyrer til Infrastruktur."@nn ;
-    xkos:inclusionNote "offentlig varsling, farevarsler, alarmsignaler og informasjon til befolkningen under kriser"@nb,
-        "offentleg varsling, farevarsel, alarmsignal og informasjon til befolkninga under kriser"@nn ;
+    xkos:inclusionNote "Offentlig varsling om fare, alarmsignaler og kommunikasjon mellom myndighetene og befolkningen før, under og etter alvorlige hendelser."@nb,
+        "Offentleg varsling om fare, alarmsignal og kommunikasjon mellom styresmaktene og befolkninga før, under og etter alvorlege hendingar."@nn ;
     skos:broader los:100001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:100020,
         los:100021,
         los:100022,
         los:100023 ;
-    skos:prefLabel "Alerting and crisis information"@en,
-        "Varsling og kriseinformasjon"@nb,
-        "Varsling og kriseinformasjon"@nn ;
+    skos:prefLabel "Public warning and crisis communication"@en,
+        "Varsling og krisekommunikasjon"@nb,
+        "Varsling og krisekommunikasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100007 a skos:Concept ;
