@@ -2,6 +2,8 @@
 
 ## Endringer etter arbeidsutgave 2
 
+- «Brann- og eksplosjonsvern», «Elsikkerhet» og «Sikkerhet ved produkter og forbrukertjenester» er sidestilte under «Samfunnssikkerhet og beredskap». Ved delingen av «Elsikkerhet og produktsikkerhet» videreføres `100028` for «Elsikkerhet». «Sikkerhet ved produkter og forbrukertjenester» får `100054`. [#595](https://github.com/Informasjonsforvaltning/los/issues/595)
+- «Brannberedskap» (`100055`) og «Skogbrann» (`070036`) ligger under «Brann- og eksplosjonsvern». «Skogbrann» kan også nås via «Se også» fra «Vær og naturfare». [#596](https://github.com/Informasjonsforvaltning/los/issues/596)
 - «Varsling og krisekommunikasjon» og «Krisekommunikasjon med befolkningen» dekker både myndighetenes meldinger og innbyggernes tilbakemeldinger. «Naturfarevarsel» nevner også høy vannstand langs kysten. [#593](https://github.com/Informasjonsforvaltning/los/issues/593)
 - «Egenberedskap ved bortfall av kritiske tjenester» dekker husholdningenes forberedelser. «Bortfall av kritiske samfunnsfunksjoner og -tjenester» dekker selve svikten og følgene for samfunnet. [#594](https://github.com/Informasjonsforvaltning/los/issues/594)
 - «Beredskapsplanlegging og øving» og «Krisehåndtering» er to sidestilte temaer i samlingen «Kommune». «Beredskapsanalyse» er nytt undertema for vurdering av oppgaver, ressursbehov og tiltak. Under «Krisehåndtering» ligger blant annet «Psykososial oppfølging ved kriser» og «Evakuering». «Se også» knytter «Evakuering» til «Krigsutflytting» i begge retninger. [#590](https://github.com/Informasjonsforvaltning/los/issues/590) · [#591](https://github.com/Informasjonsforvaltning/los/issues/591) · [#592](https://github.com/Informasjonsforvaltning/los/issues/592)
