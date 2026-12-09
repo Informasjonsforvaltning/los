@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 2
 
+- «Vær og naturfare» har fått fem nye undertemaer på samme nivå. De er «Stormflo», «Flodbølge», «Jordskjelv», «Vulkanutbrudd» og «Meteorittnedslag». DSB bes prøve om «Meteorittnedslag» gir et nyttig eget uttrekk i Skosmos. [#604](https://github.com/Informasjonsforvaltning/los/issues/604)
 - «Sivilforsvar og befolkningsvern» har fått navnet «Sivilforsvar og sivil beskyttelse» (`100007`). «Omfatter» presiserer at temaet dekker tilfluktsrom, krigsutflytting og tjeneste og innsats i Sivilforsvaret. [#602](https://github.com/Informasjonsforvaltning/los/issues/602)
 - «CBRNE-hendelser» (`100056`) er et nytt tema direkte under «Samfunnssikkerhet og beredskap». «CBRNE» er søkeord, og «Omfatter» forklarer bokstavene. [#597](https://github.com/Informasjonsforvaltning/los/issues/597)
 - «Fyrverkeri» (`100029`) heter nå «Fyrverkeri og pyroteknikk». «Brannforebygging» dekker tiltak for personer som er særlig utsatt ved brann. Eksemplene på fysisk utstyr er samlet under «Brannsikkerhet i bygninger». «Se også» knytter «Brann- og eksplosjonsvern» og «Redning og akutt beredskap» sammen i begge retninger. [#598](https://github.com/Informasjonsforvaltning/los/issues/598) · [#599](https://github.com/Informasjonsforvaltning/los/issues/599) · [#600](https://github.com/Informasjonsforvaltning/los/issues/600) · [#601](https://github.com/Informasjonsforvaltning/los/issues/601)
