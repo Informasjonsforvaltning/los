@@ -983,18 +983,6 @@ los:060044 a skos:Concept ;
         "Pengespel"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:070013 a skos:Concept ;
-    xkos:inclusionNote "vassdrag, innsjø, grunnvann, vannmiljø, tiltak i vassdrag"@nb,
-        "vassdrag, innsjø, grunnvatn, vassmiljø, tiltak i vassdrag"@nn ;
-    skos:altLabel "Vassdrag"@nb,
-        "Vassdrag"@nn ;
-    skos:broader los:070002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Water and watercourse management"@en,
-        "Vann- og vassdragsforvaltning"@nb,
-        "Vatn- og vassdragsforvaltning"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:070014 a skos:Concept ;
     xkos:inclusionNote "ferdselsrett, opphold i utmark, høsting i naturen"@nb,
         "ferdselsrett, opphald i utmark, hausting i naturen"@nn ;
@@ -1275,6 +1263,16 @@ los:070053 a skos:Concept ;
     skos:prefLabel "Rock avalanche"@en,
         "Fjellskred"@nb,
         "Fjellskred"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070054 a skos:Concept ;
+    xkos:inclusionNote "Elver, bekker og innsjøer som danner et vassdrag, og hvordan de henger sammen fra kilde til utløp."@nb,
+        "Elvar, bekkar og innsjøar som dannar eit vassdrag, og korleis dei heng saman frå kjelde til utløp."@nn ;
+    skos:broader los:070013 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "River system"@en,
+        "Vassdrag"@nb,
+        "Vassdrag"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080016 a skos:Concept ;
@@ -3360,6 +3358,28 @@ los:150053 a skos:Concept ;
         "Turløype"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:150073 a skos:Concept ;
+    xkos:inclusionNote "Demninger som holder tilbake eller regulerer vann i elver og innsjøer, blant annet for vannkraft og vannforsyning. Omfatter også vedlikehold, tilsyn og sikkerhet ved demninger."@nb,
+        "Demningar som held tilbake eller regulerer vatn i elvar og innsjøar, mellom anna for vasskraft og vassforsyning. Omfattar òg vedlikehald, tilsyn og tryggleik ved demningar."@nn ;
+    skos:altLabel "Dam"@nb ;
+    skos:broader los:150072 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Dam"@en,
+        "Demning"@nb,
+        "Demning"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:150074 a skos:Concept ;
+    xkos:inclusionNote "Bygde løp som leder vann i et vassdragsanlegg, blant annet kanaler, tunneler og rørgater med tilhørende inntak."@nb,
+        "Bygde løp som leier vatn i eit vassdragsanlegg, mellom anna kanalar, tunnelar og røyrgater med tilhøyrande inntak."@nn ;
+    skos:altLabel "Vannvei"@nb ;
+    skos:broader los:150072 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Waterway in a watercourse structure"@en,
+        "Vannvei i vassdragsanlegg"@nb,
+        "Vassveg i vassdragsanlegg"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:160002 a skos:Concept ;
     xkos:inclusionNote "universell utforming av nettsteder, apper, automater, digitale dokumenter og e-bøker"@nb,
         "universell utforming av nettstader, appar, automatar, digitale dokument og e-bøker"@nn ;
@@ -4310,6 +4330,17 @@ los:070011 a skos:Concept ;
     skos:prefLabel "Nature conservation"@en,
         "Naturvern"@nb,
         "Naturvern"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070013 a skos:Concept ;
+    xkos:inclusionNote "vassdrag, innsjø, grunnvann, vannmiljø, tiltak i vassdrag"@nb,
+        "vassdrag, innsjø, grunnvatn, vassmiljø, tiltak i vassdrag"@nn ;
+    skos:broader los:070002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:070054 ;
+    skos:prefLabel "Water and watercourse management"@en,
+        "Vann- og vassdragsforvaltning"@nb,
+        "Vatn- og vassdragsforvaltning"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:070024 a skos:Concept ;
@@ -6356,6 +6387,18 @@ los:140034 a skos:Concept ;
         "Tilskot til frivillige og ideelle organisasjonar"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:150072 a skos:Concept ;
+    xkos:inclusionNote "Byggverk og tekniske anlegg for å holde tilbake, regulere eller lede vann i tilknytning til et vassdrag, blant annet demninger, inntak og vannveier."@nb,
+        "Byggverk og tekniske anlegg for å halde tilbake, regulere eller leie vatn i tilknyting til eit vassdrag, mellom anna demningar, inntak og vassvegar."@nn ;
+    skos:broader los:150001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:150073,
+        los:150074 ;
+    skos:prefLabel "Watercourse structure"@en,
+        "Vassdragsanlegg"@nb,
+        "Vassdragsanlegg"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:010002 a skos:Concept ;
     xkos:inclusionNote "arbeidsavtale, arbeidsgiver, arbeidstaker, frilanser, fagorganisering, ansettelse, oppsigelse"@nb,
         "arbeidsavtale, arbeidsgivar, arbeidstakar, frilansar, fagorganisering, tilsetjing, oppseiing"@nn ;
@@ -8160,23 +8203,6 @@ los:120002 a skos:Concept ;
         "Økonomiske ytingar og inntektssikring"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:150001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:150017,
-        los:150022,
-        los:150029,
-        los:150033,
-        los:150041,
-        los:150048,
-        los:150056,
-        los:150065 ;
-    skos:prefLabel "Infrastructure"@en,
-        "Infrastruktur"@nb,
-        "Infrastruktur"@nn ;
-    skos:related los:150002 ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:150022 a skos:Concept ;
     xkos:exclusionNote "Infrastruktur som primært håndterer overvann, hører til Overvannsinfrastruktur."@nb,
         "Infrastruktur som primært handterer overvatn, høyrer til Overvassinfrastruktur."@nn ;
@@ -8236,6 +8262,24 @@ los:130003 a skos:Concept ;
         "Køyretøy"@nn ;
     skos:related los:130002,
         los:130038 ;
+    euvoc:status concept-status:CURRENT .
+
+los:150001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:150017,
+        los:150022,
+        los:150029,
+        los:150033,
+        los:150041,
+        los:150048,
+        los:150056,
+        los:150065,
+        los:150072 ;
+    skos:prefLabel "Infrastructure"@en,
+        "Infrastruktur"@nb,
+        "Infrastruktur"@nn ;
+    skos:related los:150002 ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;
