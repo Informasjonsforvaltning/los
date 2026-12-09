@@ -513,6 +513,30 @@ los:020010 a skos:Concept ;
         "Folkerøysting"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:020021 a skos:Concept ;
+    xkos:inclusionNote "Hvordan offentlige virksomheter dokumenterer arbeidet sitt og forvalter arkivene sine, blant annet journalføring, arkivering, bevaring, kassasjon og avlevering."@nb,
+        "Korleis offentlege verksemder dokumenterer arbeidet sitt og forvaltar arkiva sine, mellom anna journalføring, arkivering, bevaring, kassasjon og avlevering."@nn ;
+    skos:altLabel "Arkiv"@nb,
+        "Arkiv"@nn ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Records management and archives"@en,
+        "Dokumentasjonsforvaltning og arkiv"@nb,
+        "Dokumentasjonsforvaltning og arkiv"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020022 a skos:Concept ;
+    xkos:inclusionNote "Forvaltningens plikt til å beskytte taushetsbelagte opplysninger, blant annet om personlige forhold og forretningshemmeligheter. Omfatter også vurdering av hvilke opplysninger som kan deles med andre."@nb,
+        "Plikta forvaltninga har til å verne opplysningar som er omfatta av teieplikt, mellom anna opplysningar om personlege forhold og forretningsløyndomar. Omfattar òg vurdering av kva opplysningar som kan delast med andre."@nn ;
+    skos:altLabel "Taushetsplikt"@nb,
+        "Teieplikt"@nn ;
+    skos:broader los:020020 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Duty of confidentiality in public administration"@en,
+        "Taushetsplikt i offentlig forvaltning"@nb,
+        "Teieplikt i offentleg forvaltning"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:030016 a skos:Concept ;
     xkos:inclusionNote "familierådgivning, parterapi, foreldreveiledning, mekling ved samlivsbrudd, hjelp ved konflikter i familien"@nb,
         "familierådgiving, parterapi, foreldrerettleiing, mekling ved samlivsbrot, hjelp ved konfliktar i familien"@nn ;
@@ -3537,6 +3561,10 @@ los:020015 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:020016 a skos:Concept ;
+    xkos:inclusionNote "Retten til innsyn i offentlige saksdokumenter og journaler, og hvordan man ber om innsyn."@nb,
+        "Retten til innsyn i offentlege saksdokument og journalar, og korleis ein ber om innsyn."@nn ;
+    skos:altLabel "Innsyn"@nb,
+        "Innsyn"@nn ;
     skos:broader los:020005 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Right of access"@en,
@@ -3572,6 +3600,17 @@ los:020019 a skos:Concept ;
     skos:prefLabel "Judiciary"@en,
         "Rettsvesen"@nb,
         "Rettsvesen"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020020 a skos:Concept ;
+    xkos:inclusionNote "Behandling av saker og søknader i offentlig forvaltning, blant annet utredning, vedtak om innvilgelse eller avslag, begrunnelse og klagebehandling."@nb,
+        "Behandling av saker og søknader i offentleg forvaltning, mellom anna utgreiing, vedtak om innvilging eller avslag, grunngiving og klagebehandling."@nn ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:020022 ;
+    skos:prefLabel "Case processing in public administration"@en,
+        "Offentlig saksbehandling"@nb,
+        "Offentleg saksbehandling"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030009 a skos:Concept ;
@@ -7214,19 +7253,6 @@ los:150034 a skos:Concept ;
         "Elektrisitetsnett"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:020001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:020002,
-        los:020003,
-        los:020004,
-        los:020005,
-        los:020006 ;
-    skos:prefLabel "Democracy and governance"@en,
-        "Demokrati og styresett"@nb,
-        "Demokrati og styresett"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:020003 a skos:Concept ;
     skos:broader los:020001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7717,6 +7743,21 @@ los:150048 a skos:Concept ;
     skos:prefLabel "Culture, sports and leisure infrastructure"@en,
         "Kultur-, idretts- og fritidsinfrastruktur"@nb,
         "Kultur-, idretts- og fritidsinfrastruktur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:020002,
+        los:020003,
+        los:020004,
+        los:020005,
+        los:020006,
+        los:020020,
+        los:020021 ;
+    skos:prefLabel "Democracy and governance"@en,
+        "Demokrati og styresett"@nb,
+        "Demokrati og styresett"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:040004 a skos:Concept ;
