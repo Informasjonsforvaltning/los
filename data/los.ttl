@@ -1153,14 +1153,6 @@ los:070035 a skos:Concept ;
         "Skred"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:070036 a skos:Concept ;
-    skos:broader los:070006 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Forest fire"@en,
-        "Skogbrann"@nb,
-        "Skogbrann"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:070037 a skos:Concept ;
     xkos:inclusionNote "jordforurensning, grunnforurensning, miljøgifter i grunnen"@nb,
         "jordforureining, grunnforureining, miljøgifter i grunnen"@nn ;
@@ -1970,13 +1962,13 @@ los:100026 a skos:Concept ;
 los:100028 a skos:Concept ;
     xkos:exclusionNote "Elektrisitetsnett, nettstasjoner og annen energiinfrastruktur hører til Infrastruktur."@nb,
         "Elektrisitetsnett, nettstasjonar og annan energiinfrastruktur høyrer til Infrastruktur."@nn ;
-    xkos:inclusionNote "elektriske anlegg, elektriske produkter, produktsikkerhet, CE-merkede produkter og tilsyn"@nb,
-        "elektriske anlegg, elektriske produkt, produktsikkerheit, CE-merkte produkt og tilsyn"@nn ;
-    skos:broader los:100005 ;
+    xkos:inclusionNote "Sikkerhet ved elektriske anlegg og elektrisk utstyr, sikkerhet ved arbeid på anleggene, krav til elvirksomheter og kvalifikasjonskrav for dem som utfører arbeidet, eltilsyn og meldinger om elektriske uhell og bekymring for elsikkerheten."@nb,
+        "Tryggleik ved elektriske anlegg og elektrisk utstyr, tryggleik ved arbeid på anlegga, krav til elverksemder og kvalifikasjonskrav for dei som utfører arbeidet, eltilsyn og meldingar om elektriske uhell og uro for eltryggleiken."@nn ;
+    skos:broader los:100001 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Electrical safety and product safety"@en,
-        "Elsikkerhet og produktsikkerhet"@nb,
-        "Eltryggleik og produktsikkerheit"@nn ;
+    skos:prefLabel "Electrical safety"@en,
+        "Elsikkerhet"@nb,
+        "Eltryggleik"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100029 a skos:Concept ;
@@ -2231,6 +2223,26 @@ los:100053 a skos:Concept ;
     skos:prefLabel "Emergency preparedness assessment"@en,
         "Beredskapsanalyse"@nb,
         "Beredskapsanalyse"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100054 a skos:Concept ;
+    xkos:inclusionNote "Sikkerhet ved produkter som leketøy, maskiner og personlig verneutstyr, og ved tjenester som tilbys forbrukere, blant annet tilsyn, tilbakekalling og meldinger om uhell og bekymringer knyttet til sikkerheten ved produkter og forbrukertjenester."@nb,
+        "Tryggleik ved produkt som leiker, maskiner og personleg verneutstyr, og ved tenester som blir tilbodne forbrukarar, mellom anna tilsyn, tilbakekalling og meldingar om uhell og uro knytt til tryggleiken ved produkt og forbrukartenester."@nn ;
+    skos:broader los:100001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Safety of products and consumer services"@en,
+        "Sikkerhet ved produkter og forbrukertjenester"@nb,
+        "Tryggleik ved produkt og forbrukartenester"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100055 a skos:Concept ;
+    xkos:inclusionNote "Brann- og redningsvesenets beredskap og innsats ved branner og andre akutte hendelser, blant annet tunnelberedskap, utrykning og bistand ved akutt forurensning."@nb,
+        "Beredskapen og innsatsen til brann- og redningsvesenet ved brannar og andre akutte hendingar, mellom anna tunnelberedskap, utrykking og bistand ved akutt forureining."@nn ;
+    skos:broader los:100005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Fire and rescue preparedness"@en,
+        "Brannberedskap"@nb,
+        "Brannberedskap"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:110010 a skos:Concept ;
@@ -4277,6 +4289,17 @@ los:070032 a skos:Concept ;
     skos:prefLabel "Carbon allowances"@en,
         "Klimakvoter"@nb,
         "Klimakvotar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070036 a skos:Concept ;
+    xkos:inclusionNote "Fare for og forekomst av skogbrann, forebygging og håndtering av skogbranner og oversikter over brent skogareal."@nb,
+        "Fare for og førekomst av skogbrann, førebygging og handtering av skogbrannar og oversikter over brent skogareal."@nn ;
+    skos:broader los:100005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Forest fire"@en,
+        "Skogbrann"@nb,
+        "Skogbrann"@nn ;
+    skos:related los:070006 ;
     euvoc:status concept-status:CURRENT .
 
 los:070038 a skos:Concept ;
@@ -6806,8 +6829,8 @@ los:040042 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040050 a skos:Concept ;
-    xkos:exclusionNote "Omfatter ikke Brann- og eksplosjonssikkerhet."@nb,
-        "Omfatter ikkje Brann- og eksplosjonssikkerheit."@nn ;
+    xkos:exclusionNote "Omfatter ikke Brann- og eksplosjonsvern."@nb,
+        "Omfattar ikkje Brann- og eksplosjonsvern."@nn ;
     skos:broader los:040008 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:040078,
@@ -6841,11 +6864,11 @@ los:070006 a skos:Concept ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:070033,
         los:070034,
-        los:070035,
-        los:070036 ;
+        los:070035 ;
     skos:prefLabel "Weather and natural hazards"@en,
         "Vær og naturfare"@nb,
         "Vêr og naturfare"@nn ;
+    skos:related los:070036 ;
     euvoc:status concept-status:CURRENT .
 
 los:070012 a skos:Concept ;
@@ -8015,28 +8038,6 @@ los:080003 a skos:Concept ;
         "Grunnskuleopplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:100005 a skos:Concept ;
-    xkos:exclusionNote "Utbygging og ordinær teknisk drift av energi- og strøminfrastruktur hører til Infrastruktur."@nb,
-        "Utbygging og ordinær teknisk drift av energi- og strauminfrastruktur høyrer til Infrastruktur."@nn ;
-    xkos:inclusionNote "brannforebygging, brannsikkerhet i bygninger, røykvarsler, seriekoblede røykvarslere, brannalarm, komfyrvakt, slokkeutstyr, feiing, fyringsanlegg, tilsyn og sikkerhetstiltak knyttet til brann og eksplosjon"@nb,
-        "brannførebygging, branntryggleik i bygningar, røykvarslar, seriekopla røykvarslarar, brannalarm, komfyrvakt, sløkkjeutstyr, feiing, fyringsanlegg, tilsyn og tryggleikstiltak knytte til brann og eksplosjon"@nn ;
-    skos:altLabel "Brannsikkerhet"@nb,
-        "Branntryggleik"@nn ;
-    skos:broader los:100001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:100024,
-        los:100025,
-        los:100026,
-        los:100027,
-        los:100028,
-        los:100029,
-        los:100030,
-        los:100051 ;
-    skos:prefLabel "Fire and explosion safety"@en,
-        "Brann- og eksplosjonssikkerhet"@nb,
-        "Brann- og eksplosjonstryggleik"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120002 a skos:Concept ;
     xkos:inclusionNote "ytelser ved arbeidsledighet, sykdom, skade, omsorg, svangerskap, fødsel, adopsjon, dødsfall, alder og utdanning"@nb,
         "ytingar ved arbeidsløyse, sjukdom, skade, omsorg, svangerskap, fødsel, adopsjon, dødsfall, alder og utdanning"@nn ;
@@ -8111,24 +8112,27 @@ los:040002 a skos:Concept ;
         "Helsefremming og førebygging"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:100001 a skos:Concept ;
-    xkos:exclusionNote "Utbygging, egenskaper og ordinær teknisk drift av fysiske og digitale infrastruktursystem hører til Transportinfrastruktur for transportanlegg og til Infrastruktur for øvrige anlegg."@nb,
-        "Utbygging, eigenskapar og ordinær teknisk drift av fysiske og digitale infrastruktursystem høyrer til Transportinfrastruktur for transportanlegg og til Infrastruktur for andre anlegg."@nn ;
+los:100005 a skos:Concept ;
+    xkos:exclusionNote "Utbygging og ordinær teknisk drift av energi- og strøminfrastruktur hører til Infrastruktur."@nb,
+        "Utbygging og ordinær teknisk drift av energi- og strauminfrastruktur høyrer til Infrastruktur."@nn ;
+    xkos:inclusionNote "Forebygging av brann og eksplosjon, brannberedskap, sikkerhet ved håndtering av farlige stoffer og pyroteknikk samt forebygging av brann og eksplosjon ved transport av farlig gods på veg og jernbane. Omfatter også tilsyn, blant annet med eksplosiver og farlige stoffer, og meldinger om uhell og bekymringer på området. Omfatter også forebygging av misbruk av utgangsstoffer for eksplosiver, forebygging av storulykker med farlige kjemikalier og informasjon til befolkningen om sikkerhetstiltak ved storulykkevirksomheter. Omfatter også forebygging av brann og eksplosjon ved gassanlegg og ved bruk av gassapparater, trykkpåkjent utstyr og aerosoler."@nb,
+        "Førebygging av brann og eksplosjon, brannberedskap, tryggleik ved handtering av farlege stoff og pyroteknikk og førebygging av brann og eksplosjon ved transport av farleg gods på veg og jernbane. Omfattar òg tilsyn, mellom anna med eksplosiv og farlege stoff, og meldingar om uhell og uro på området. Omfattar òg førebygging av misbruk av utgangsstoff for eksplosiv, førebygging av storulykker med farlege kjemikaliar og informasjon til befolkninga om tryggingstiltak ved storulykkeverksemder. Omfattar òg førebygging av brann og eksplosjon ved gassanlegg og ved bruk av gassapparat, trykkpåkjent utstyr og aerosolar."@nn ;
+    skos:altLabel "Brannsikkerhet"@nb,
+        "Branntryggleik"@nn ;
+    skos:broader los:100001 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:100002,
-        los:100003,
-        los:100004,
-        los:100005,
-        los:100006,
-        los:100007,
-        los:100008,
-        los:100009,
-        los:100010,
-        los:100052 ;
-    skos:prefLabel "Civil protection and emergency preparedness"@en,
-        "Samfunnssikkerhet og beredskap"@nb,
-        "Samfunnstryggleik og beredskap"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
+    skos:narrower los:070036,
+        los:100024,
+        los:100025,
+        los:100026,
+        los:100027,
+        los:100029,
+        los:100030,
+        los:100051,
+        los:100055 ;
+    skos:prefLabel "Fire and explosion protection"@en,
+        "Brann- og eksplosjonsvern"@nb,
+        "Brann- og eksplosjonsvern"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130003 a skos:Concept ;
@@ -8234,6 +8238,28 @@ los:050002 a skos:Concept ;
     skos:prefLabel "Identity and population registration"@en,
         "Identitet og folkeregistrering"@nb,
         "Identitet og folkeregistrering"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100001 a skos:Concept ;
+    xkos:exclusionNote "Utbygging, egenskaper og ordinær teknisk drift av fysiske og digitale infrastruktursystem hører til Transportinfrastruktur for transportanlegg og til Infrastruktur for øvrige anlegg."@nb,
+        "Utbygging, eigenskapar og ordinær teknisk drift av fysiske og digitale infrastruktursystem høyrer til Transportinfrastruktur for transportanlegg og til Infrastruktur for andre anlegg."@nn ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:100002,
+        los:100003,
+        los:100004,
+        los:100005,
+        los:100006,
+        los:100007,
+        los:100008,
+        los:100009,
+        los:100010,
+        los:100028,
+        los:100052,
+        los:100054 ;
+    skos:prefLabel "Civil protection and emergency preparedness"@en,
+        "Samfunnssikkerhet og beredskap"@nb,
+        "Samfunnstryggleik og beredskap"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:040001 a skos:Concept ;
