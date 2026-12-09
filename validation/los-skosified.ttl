@@ -102,6 +102,7 @@ los:001 a skos:Collection ;
         los:100003,
         los:100005,
         los:100027,
+        los:100052,
         los:110004,
         los:120003,
         los:120004,
@@ -1819,8 +1820,8 @@ los:100012 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100013 a skos:Concept ;
-    xkos:inclusionNote "helhetlig ROS, risikoanalyse, sårbarhetsanalyse, scenario og risikovurdering"@nb,
-        "heilskapleg ROS, risikoanalyse, sårbarheitsanalyse, scenario og risikovurdering"@nn ;
+    xkos:inclusionNote "Helhetlig ROS, risikoanalyse, sårbarhetsanalyse, scenarioer, risikovurdering og farekartlegging som inngår i en risiko- og sårbarhetsanalyse."@nb,
+        "Heilskapleg ROS, risikoanalyse, sårbarheitsanalyse, scenario, risikovurdering og farekartlegging som inngår i ein risiko- og sårbarheitsanalyse."@nn ;
     skos:altLabel "ROS-analyse"@nb,
         "ROS-analyse"@nn ;
     skos:broader los:100003 ;
@@ -1833,8 +1834,8 @@ los:100013 a skos:Concept ;
 los:100014 a skos:Concept ;
     xkos:exclusionNote "Planer særskilt for digitale systemer hører til Digital beredskap og kontinuitet."@nb,
         "Planar særskilt for digitale system høyrer til Digital beredskap og kontinuitet."@nn ;
-    xkos:inclusionNote "kriseplan, beredskapsplan, kontinuitetsplan, plan for krisehåndtering"@nb,
-        "kriseplan, beredskapsplan, kontinuitetsplan, plan for krisehandtering"@nn ;
+    xkos:inclusionNote "Kriseplaner og kontinuitetsplaner. Omfatter prosedyrer og tiltak, fordeling av roller og ansvar, hvilke ressurser planen avhenger av, og hvordan ressursene skal brukes."@nb,
+        "Kriseplanar og kontinuitetsplanar. Omfattar prosedyrar og tiltak, fordeling av roller og ansvar, kva ressursar planen er avhengig av, og korleis ressursane skal brukast."@nn ;
     skos:altLabel "Kriseplan"@nb,
         "Kriseplan"@nn ;
     skos:broader los:100003 ;
@@ -1845,8 +1846,8 @@ los:100014 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100015 a skos:Concept ;
-    xkos:inclusionNote "kriseøvelse, skrivebordsøvelse, fullskalaøvelse, evaluering av øvelse"@nb,
-        "kriseøving, skrivebordsøving, fullskalaøving, evaluering av øving"@nn ;
+    xkos:inclusionNote "Planlegging, gjennomføring og evaluering av beredskaps- og kriseøvelser, blant annet skrivebordsøvelser, diskusjonsøvelser, spilløvelser og fullskalaøvelser."@nb,
+        "Planlegging, gjennomføring og evaluering av beredskaps- og kriseøvingar, mellom anna skrivebordsøvingar, diskusjonsøvingar, speløvingar og fullskalaøvingar."@nn ;
     skos:broader los:100003 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Emergency preparedness exercise"@en,
@@ -1857,7 +1858,7 @@ los:100015 a skos:Concept ;
 los:100016 a skos:Concept ;
     xkos:inclusionNote "kommunal kriseledelse, krisestab, samordning, situasjonsbilde og beslutninger under krise"@nb,
         "kommunal kriseleiing, krisestab, samordning, situasjonsbilete og avgjerder under krise"@nn ;
-    skos:broader los:100003 ;
+    skos:broader los:100052 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Crisis management"@en,
         "Kriseledelse"@nb,
@@ -1865,29 +1866,15 @@ los:100016 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100017 a skos:Concept ;
-    xkos:inclusionNote "kommunalt kriseteam, psykososialt kriseteam, oppfølging av berørte og pårørende etter alvorlig hendelse"@nb,
-        "kommunalt kriseteam, psykososialt kriseteam, oppfølging av råka og pårørande etter alvorleg hending"@nn ;
+    xkos:inclusionNote "Praktisk, sosial og følelsesmessig støtte til rammede, pårørende og etterlatte under og etter alvorlige hendelser, ulykker og katastrofer, blant annet oppfølging fra kommunale kriseteam."@nb,
+        "Praktisk, sosial og kjenslemessig støtte til råka, pårørande og etterlatne under og etter alvorlege hendingar, ulykker og katastrofar, mellom anna oppfølging frå kommunale kriseteam."@nn ;
     skos:altLabel "Kriseteam"@nb,
         "Kriseteam"@nn ;
-    skos:broader los:100003 ;
+    skos:broader los:100052 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Crisis team and psychosocial support"@en,
-        "Kriseteam og psykososial oppfølging"@nb,
-        "Kriseteam og psykososial oppfølging"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:100018 a skos:Concept ;
-    xkos:exclusionNote "Landsdekkende befolkningsvern og evakuering i krig hører til Evakuering av befolkningen."@nb,
-        "Landsdekkjande befolkningsvern og evakuering i krig høyrer til Evakuering av befolkninga."@nn ;
-    xkos:inclusionNote "lokal evakuering, evakueringssenter, evakuerte- og pårørendesenter, registrering og mottak"@nb,
-        "lokal evakuering, evakueringssenter, evakuerte- og pårørandesenter, registrering og mottak"@nn ;
-    skos:altLabel "EPS"@nb,
-        "EPS"@nn ;
-    skos:broader los:100003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Evacuation and centres for evacuees and relatives"@en,
-        "Evakuering og evakuerte- og pårørendesenter"@nb,
-        "Evakuering og evakuerte- og pårørandesenter"@nn ;
+    skos:prefLabel "Psychosocial support during and after crises"@en,
+        "Psykososial oppfølging ved kriser"@nb,
+        "Psykososial oppfølging ved kriser"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100019 a skos:Concept ;
@@ -1895,7 +1882,7 @@ los:100019 a skos:Concept ;
         "Teknisk reparasjon og fornying av infrastrukturanlegg høyrer til Transportinfrastruktur for transportanlegg og til Infrastruktur for andre anlegg."@nn ;
     xkos:inclusionNote "normalisering, gjenoppbygging, evaluering, læring og tilbakeføring av tjenester etter krise"@nb,
         "normalisering, gjenoppbygging, evaluering, læring og tilbakeføring av tenester etter krise"@nn ;
-    skos:broader los:100003 ;
+    skos:broader los:100052 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Recovery after an incident"@en,
         "Gjenoppretting etter hendelse"@nb,
@@ -2068,18 +2055,6 @@ los:100035 a skos:Concept ;
         "Tilfluktsrom"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:100036 a skos:Concept ;
-    xkos:exclusionNote "Lokal evakuering og evakuerte- og pårørendesenter ved enkelthendelser hører til Kriseberedskap og krisehåndtering."@nb,
-        "Lokal evakuering og evakuerte- og pårørandesenter ved enkelthendingar høyrer til Kriseberedskap og krisehandtering."@nn ;
-    xkos:inclusionNote "forberedelse og gjennomføring av større evakuering, mottaksområde, befolkningsvern ved krise eller krig"@nb,
-        "førebuing og gjennomføring av større evakuering, mottaksområde, befolkningsvern ved krise eller krig"@nn ;
-    skos:broader los:100007 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Population evacuation"@en,
-        "Evakuering av befolkningen"@nb,
-        "Evakuering av befolkninga"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:100037 a skos:Concept ;
     xkos:inclusionNote "sesjon del 1, sesjon del 2, egenerklæring, helse og vurdering for tjeneste"@nb,
         "sesjon del 1, sesjon del 2, eigenerklæring, helse og vurdering for teneste"@nn ;
@@ -2246,6 +2221,16 @@ los:100051 a skos:Concept ;
     skos:prefLabel "Fire safety in buildings"@en,
         "Brannsikkerhet i bygninger"@nb,
         "Branntryggleik i bygningar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100053 a skos:Concept ;
+    xkos:inclusionNote "Vurdering av hvilke oppgaver som må løses ved en uønsket hendelse, hvilke ressurser og hvilken kapasitet som trengs, og hvilke tiltak som bør inngå i beredskapsplanen."@nb,
+        "Vurdering av kva oppgåver som må løysast ved ei uønskt hending, kva ressursar og kor stor kapasitet som trengst, og kva tiltak som bør inngå i beredskapsplanen."@nn ;
+    skos:broader los:100003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Emergency preparedness assessment"@en,
+        "Beredskapsanalyse"@nb,
+        "Beredskapsanalyse"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:110010 a skos:Concept ;
@@ -4711,6 +4696,21 @@ los:090031 a skos:Concept ;
         "Oppmåling"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:100018 a skos:Concept ;
+    xkos:exclusionNote "Myndighetsbesluttet flytting av sivilbefolkningen fordi krig truer eller pågår, hører til Krigsutflytting."@nb,
+        "Flytting av sivilbefolkninga som styresmaktene har vedteke fordi krig trugar eller går føre seg, høyrer til Krigsutflytting."@nn ;
+    xkos:inclusionNote "Planlegging og gjennomføring av evakuering ved uønskede hendelser, mottak og registrering av evakuerte, evakuerte- og pårørendesenter (EPS) og innkvartering."@nb,
+        "Planlegging og gjennomføring av evakuering ved uønskte hendingar, mottak og registrering av evakuerte, evakuerte- og pårørandesenter (EPS) og innkvartering."@nn ;
+    skos:altLabel "EPS"@nb,
+        "EPS"@nn ;
+    skos:broader los:100052 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Evacuation"@en,
+        "Evakuering"@nb,
+        "Evakuering"@nn ;
+    skos:related los:100036 ;
+    euvoc:status concept-status:CURRENT .
+
 los:100027 a skos:Concept ;
     xkos:inclusionNote "feiing, tilsyn med skorstein, ildsted, fyringsanlegg og fyringsforbud, feiegebyr og gebyr for tilsyn med fyringsanlegg"@nb,
         "feiing, tilsyn med skorstein, eldstad, fyringsanlegg og fyringsforbod, feiegebyr og gebyr for tilsyn med fyringsanlegg"@nn ;
@@ -4721,6 +4721,19 @@ los:100027 a skos:Concept ;
     skos:prefLabel "Chimney sweeping and inspection of heating systems"@en,
         "Feiing og tilsyn med fyringsanlegg"@nb,
         "Feiing og tilsyn med fyringsanlegg"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100036 a skos:Concept ;
+    xkos:exclusionNote "Evakuering på grunn av for eksempel brann eller flom hører til Evakuering, også når hendelsen skjer under en krig."@nb,
+        "Evakuering på grunn av til dømes brann eller flaum høyrer til Evakuering, også når hendinga skjer under ein krig."@nn ;
+    xkos:inclusionNote "Planlegging og gjennomføring av myndighetsbesluttet flytting av sivilbefolkningen til tryggere områder når krig truer eller pågår, samt mottak og oppfølging av dem som flyttes."@nb,
+        "Planlegging og gjennomføring av flytting av sivilbefolkninga til tryggare område når krig trugar eller går føre seg, etter vedtak frå styresmaktene, og mottak og oppfølging av dei som blir flytta."@nn ;
+    skos:broader los:100007 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Wartime population relocation"@en,
+        "Krigsutflytting"@nb,
+        "Krigsutflytting"@nn ;
+    skos:related los:100018 ;
     euvoc:status concept-status:CURRENT .
 
 los:110004 a skos:Concept ;
@@ -7234,6 +7247,34 @@ los:090006 a skos:Concept ;
         "Kart og eigedomsinformasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:100003 a skos:Concept ;
+    xkos:inclusionNote "Analyser, planer og øvelser som forbereder virksomheter og samfunn på å håndtere uønskede hendelser og begrense konsekvensene."@nb,
+        "Analysar, planar og øvingar som førebur verksemder og samfunn på å handtere uønskte hendingar og avgrense konsekvensane."@nn ;
+    skos:broader los:100001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:100013,
+        los:100014,
+        los:100015,
+        los:100053 ;
+    skos:prefLabel "Emergency preparedness planning and exercises"@en,
+        "Beredskapsplanlegging og øving"@nb,
+        "Beredskapsplanlegging og øving"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100052 a skos:Concept ;
+    xkos:inclusionNote "Organisering, ledelse, samordning og ressursinnsats ved alvorlige hendelser, oppfølging av berørte og gjenoppretting etter hendelsen."@nb,
+        "Organisering, leiing, samordning og ressursinnsats ved alvorlege hendingar, oppfølging av dei som er råka, og gjenoppretting etter hendinga."@nn ;
+    skos:broader los:100001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:100016,
+        los:100017,
+        los:100018,
+        los:100019 ;
+    skos:prefLabel "Crisis response and recovery"@en,
+        "Krisehåndtering"@nb,
+        "Krisehandtering"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:110002 a skos:Concept ;
     xkos:inclusionNote "skatt på inntekt og formue, fradrag, skattekort, frikort, forskuddsskatt, skattetrekk, skattemelding, skatteoppgjør, kapitalinntekt og skattefradrag"@nb,
         "skatt på inntekt og formue, frådrag, skattekort, frikort, forskotsskatt, skattetrekk, skattemelding, skatteoppgjer, kapitalinntekt og skattefrådrag"@nn ;
@@ -7836,23 +7877,6 @@ los:070001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:100003 a skos:Concept ;
-    xkos:inclusionNote "forebygging, planlegging, øving, ledelse, håndtering og gjenoppretting ved alvorlige hendelser"@nb,
-        "førebygging, planlegging, øving, leiing, handtering og gjenoppretting ved alvorlege hendingar"@nn ;
-    skos:broader los:100001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:100013,
-        los:100014,
-        los:100015,
-        los:100016,
-        los:100017,
-        los:100018,
-        los:100019 ;
-    skos:prefLabel "Crisis preparedness and management"@en,
-        "Kriseberedskap og krisehåndtering"@nb,
-        "Kriseberedskap og krisehandtering"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:100010 a skos:Concept ;
     xkos:exclusionNote "Utbygging, kapasitet og ordinær teknisk drift av elektroniske kommunikasjonsnett, mobilnett, bredbåndsnett, datasenter og annen digital infrastruktur hører til Infrastruktur."@nb,
         "Utbygging, kapasitet og ordinær teknisk drift av elektroniske kommunikasjonsnett, mobilnett, breibandsnett, datasenter og annan digital infrastruktur høyrer til Infrastruktur."@nn ;
@@ -7991,25 +8015,6 @@ los:080003 a skos:Concept ;
         "Grunnskuleopplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:100001 a skos:Concept ;
-    xkos:exclusionNote "Utbygging, egenskaper og ordinær teknisk drift av fysiske og digitale infrastruktursystem hører til Transportinfrastruktur for transportanlegg og til Infrastruktur for øvrige anlegg."@nb,
-        "Utbygging, eigenskapar og ordinær teknisk drift av fysiske og digitale infrastruktursystem høyrer til Transportinfrastruktur for transportanlegg og til Infrastruktur for andre anlegg."@nn ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:100002,
-        los:100003,
-        los:100004,
-        los:100005,
-        los:100006,
-        los:100007,
-        los:100008,
-        los:100009,
-        los:100010 ;
-    skos:prefLabel "Civil protection and emergency preparedness"@en,
-        "Samfunnssikkerhet og beredskap"@nb,
-        "Samfunnstryggleik og beredskap"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:100005 a skos:Concept ;
     xkos:exclusionNote "Utbygging og ordinær teknisk drift av energi- og strøminfrastruktur hører til Infrastruktur."@nb,
         "Utbygging og ordinær teknisk drift av energi- og strauminfrastruktur høyrer til Infrastruktur."@nn ;
@@ -8104,6 +8109,26 @@ los:040002 a skos:Concept ;
     skos:prefLabel "Health promotion and prevention"@en,
         "Helsefremming og forebygging"@nb,
         "Helsefremming og førebygging"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100001 a skos:Concept ;
+    xkos:exclusionNote "Utbygging, egenskaper og ordinær teknisk drift av fysiske og digitale infrastruktursystem hører til Transportinfrastruktur for transportanlegg og til Infrastruktur for øvrige anlegg."@nb,
+        "Utbygging, eigenskapar og ordinær teknisk drift av fysiske og digitale infrastruktursystem høyrer til Transportinfrastruktur for transportanlegg og til Infrastruktur for andre anlegg."@nn ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:100002,
+        los:100003,
+        los:100004,
+        los:100005,
+        los:100006,
+        los:100007,
+        los:100008,
+        los:100009,
+        los:100010,
+        los:100052 ;
+    skos:prefLabel "Civil protection and emergency preparedness"@en,
+        "Samfunnssikkerhet og beredskap"@nb,
+        "Samfunnstryggleik og beredskap"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:130003 a skos:Concept ;
