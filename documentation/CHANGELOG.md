@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Formuesskatt» (`110029`), «Inntektsskatt» (`110030`) og «Trygdeavgift» (`110031`) er nye temaer direkte under «Skatt og avgift». Oppslagstabellen foreslår «Økonomi og finans» (`ECON`) for hvert av dem. [#670](https://github.com/Informasjonsforvaltning/los/issues/670)
 - Tolv Los-temaer har fått direkte koblinger til EUs datatemaer. Den nye [oppslagstabellen](../data/los-data-theme.csv) viser forslag per lokal ID og hvilket tema forslaget kommer fra. [#474](https://github.com/Informasjonsforvaltning/los/issues/474)
 - «Skattemelding» (`110022`) heter nå «Skattemelding for formues- og inntektsskatt». Det tidligere navnet er beholdt som søkeord. Ved migrering beholder ressurser om denne skattemeldingen ID-en. Ressurser om bare mva-meldingen bruker `110025`, og ressurser om særavgiftsmeldinger krever en ny faglig vurdering. [#669](https://github.com/Informasjonsforvaltning/los/issues/669)
 - «Personbeskatning» (`110002`) og «Næringsbeskatning» (`110003`) er avviklet. «Inntekt, formue og fradrag», «Skattekort og frikort», «Skattemelding for formues- og inntektsskatt», «Skatteoppgjør» og «Skatteattest» ligger nå direkte under «Skatt og avgift» og beholder sine ID-er. «Kapitalinntekt» ligger fremdeles under «Inntekt, formue og fradrag». «Omfatter» for «Skatt og avgift» nevner forskuddsskatt og skatt for selskap. [#669](https://github.com/Informasjonsforvaltning/los/issues/669)
