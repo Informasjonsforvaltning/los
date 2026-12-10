@@ -8035,8 +8035,8 @@ los:080004 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:090002 a skos:Concept ;
-    xkos:inclusionNote "kjøp, salg, leie, borettslag, eierseksjonssameie og boligstandard"@nb,
-        "kjøp, sal, leige, burettslag, eigarseksjonssameige og bustadstandard"@nn ;
+    xkos:inclusionNote "Kjøp, salg og leie av bolig, boligstandard og ulike måter å eie og organisere boliger på, blant annet boligselskaper (borettslag og boligaksjeselskaper) og eierseksjonssameier."@nb,
+        "Kjøp, sal og leige av bustad, bustadstandard og ulike måtar å eige og organisere bustader på, mellom anna bustadselskap (burettslag og bustadaksjeselskap) og eigarseksjonssameige."@nn ;
     skos:broader los:090001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:090007,
