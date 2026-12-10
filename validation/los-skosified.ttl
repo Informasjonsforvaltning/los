@@ -45,6 +45,7 @@ los:001 a skos:Collection ;
         los:030033,
         los:030034,
         los:030035,
+        los:040001,
         los:040014,
         los:040022,
         los:040039,
@@ -200,6 +201,7 @@ los:003 a skos:Collection ;
         los:020018,
         los:020019,
         los:020023,
+        los:040001,
         los:040003,
         los:040008,
         los:040009,
@@ -8644,27 +8646,6 @@ los:130001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:040001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040002,
-        los:040003,
-        los:040004,
-        los:040005,
-        los:040006,
-        los:040007,
-        los:040008,
-        los:040009,
-        los:040010,
-        los:040011,
-        los:040012,
-        los:040013,
-        los:040084 ;
-    skos:prefLabel "Health and care"@en,
-        "Helse og omsorg"@nb,
-        "Helse og omsorg"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:110001 a skos:Concept ;
     xkos:inclusionNote "Forskuddsskatt og skatt for selskap."@nb,
         "Forskotsskatt og skatt for selskap."@nn ;
@@ -8743,6 +8724,27 @@ los:130016 a skos:Concept ;
     skos:prefLabel "Maritime transport"@en,
         "Sjøfart"@nb,
         "Sjøfart"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040002,
+        los:040003,
+        los:040004,
+        los:040005,
+        los:040006,
+        los:040007,
+        los:040008,
+        los:040009,
+        los:040010,
+        los:040011,
+        los:040012,
+        los:040013,
+        los:040084 ;
+    skos:prefLabel "Health and care"@en,
+        "Helse og omsorg"@nb,
+        "Helse og omsorg"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:080001 a skos:Concept ;
