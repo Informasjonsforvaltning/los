@@ -492,6 +492,9 @@ los:010 a skos:Collection ;
         los:030022,
         los:030023,
         los:030024,
+        los:030025,
+        los:030026,
+        los:030027,
         los:040002,
         los:040011,
         los:040016,
@@ -556,30 +559,6 @@ los:030016 a skos:Concept ;
     skos:prefLabel "Family counselling services"@en,
         "Familievern"@nb,
         "Familievern"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:030025 a skos:Concept ;
-    skos:broader los:030013 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Domestic adoption"@en,
-        "Innenlandsadopsjon"@nb,
-        "Innanlandsadopsjon"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:030026 a skos:Concept ;
-    skos:broader los:030013 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Intercountry adoption"@en,
-        "Utenlandsadopsjon"@nb,
-        "Utanlandsadopsjon"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:030027 a skos:Concept ;
-    skos:broader los:030013 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Stepchild adoption"@en,
-        "Stebarnsadopsjon"@nb,
-        "Stebarnsadopsjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030028 a skos:Concept ;
@@ -3784,6 +3763,30 @@ los:030024 a skos:Concept ;
     skos:prefLabel "Maternity"@en,
         "Morskap"@nb,
         "Morskap"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:030025 a skos:Concept ;
+    skos:broader los:030013 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Domestic adoption"@en,
+        "Innenlandsadopsjon"@nb,
+        "Innanlandsadopsjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:030026 a skos:Concept ;
+    skos:broader los:030013 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Intercountry adoption"@en,
+        "Utenlandsadopsjon"@nb,
+        "Utanlandsadopsjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:030027 a skos:Concept ;
+    skos:broader los:030013 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Stepchild adoption"@en,
+        "Stebarnsadopsjon"@nb,
+        "Stebarnsadopsjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030029 a skos:Concept ;
