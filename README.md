@@ -112,6 +112,7 @@ Hele byggingen og valideringen kjøres slik:
 python3 scripts/generate_turtle.py
 python3 scripts/finalize_turtle.py
 python3 scripts/validate_release.py
+python3 -m unittest discover -s tests
 ```
 
 Faglige endringer gjøres i `source/los-source.xlsx`. Deretter regenereres `data/los.ttl`, statisk RDF flettes inn og hele pakken valideres. Pull requests skal inneholde både kildeendringen og de regenererte artefaktene.
@@ -119,6 +120,14 @@ Faglige endringer gjøres i `source/los-source.xlsx`. Deretter regenereres `data
 Registrer en «Se også»-kobling én gang i kolonnen `skos:related` i Excel. Bruk temaets referanse, for eksempel `los:150004` for «Vegnett». Flere referanser i én celle kan skilles med semikolon. Generatoren legger inn begge retningene. Valideringen kontrollerer at koblingen går mellom to ulike Los-temaer på hver sin gren i hierarkiet.
 
 Før en kobling til et bredere tema i et eksternt vokabular i kolonnen `skos:broadMatch`. Bruk måltemaets fulle URI. For «Sjøkart» er verdien `http://publications.europa.eu/resource/authority/data-theme/TRAN`. Plasseringen i Los angis fortsatt i `skos:broader`.
+
+### Oppslag i EUs datatemaer
+
+[Oppslagstabellen](data/los-data-theme.csv) genereres fra Excel sammen med Turtle. Slå opp temaets lokale ID i `los_id` (tekst med innledende nuller). `data_theme_uri` er et forslag til datasettets `dcat:theme`. `kilde_los_id` viser hvilket Los-tema som har den direkte koblingen i Turtle. Mangler en ID i tabellen, har utgaven ingen forslag for den.
+
+Skriv `ja` i Excel-kolonnen «Foreslå datatema for undertemaer» når oppslagstabellen også skal foreslå det tilknyttede EU-temaet for etterkommerne. Et eget treff har forrang. Ellers brukes nærmeste overordnede tema med en slik regel langs `skos:broader`. «Se også» og samlingsmedlemskap gir ingen forslag. Bare de direkte koblingene publiseres som `skos:broadMatch` i Turtle.
+
+Eksempel: Oppslag på «Dagaktivitetstilbud» gir `HEAL` via «Omsorg». For et datasett om kommunens tid fra søknad til vedtak kan utgiveren velge `GOVE` alene. Et datasett som måler tiden fra vedtak til mottatt omsorgstjeneste, passer under `HEAL`. Tilsvarende kan utgiveren velge `GOVE` alene for saksbehandlingstid ved skatteoppgjør eller utstedelse av prøvingsattester. Tabellen endrer ingen datasettbeskrivelser.
 
 ## Arbeidsflyt i GitHub
 
