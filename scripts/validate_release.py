@@ -280,6 +280,8 @@ def main():
 
     command = [
         "skosify",
+        # Keep external mappings separate from the internal Los hierarchy.
+        "--no-enrich-mappings",
         "-o",
         str(SKOSIFIED),
         "-O",

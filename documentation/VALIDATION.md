@@ -30,7 +30,7 @@ pyshacl -s validation/los-shapes.ttl -f human data/los.ttl
 Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 7 873 tripler.
 
 ```bash
-skosify -o validation/los-skosified.ttl \
+skosify --no-enrich-mappings -o validation/los-skosified.ttl \
   -O validation/skosify.log data/los.ttl
 ```
 

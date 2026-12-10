@@ -912,8 +912,8 @@ los:060011 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060012 a skos:Concept ;
-    xkos:inclusionNote "jakt som fritidsaktivitet, sportsfiske, fiskekort"@nb,
-        "jakt som fritidsaktivitet, sportsfiske, fiskekort"@nn ;
+    xkos:inclusionNote "jakt som fritidsaktivitet, sportsfiske, fiskekort, fritidsfiske i sjø og ferskvann"@nb,
+        "jakt som fritidsaktivitet, sportsfiske, fiskekort, fritidsfiske i sjø og ferskvatn"@nn ;
     skos:broader los:060002 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Hunting and fishing"@en,
@@ -1138,8 +1138,8 @@ los:070031 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:070033 a skos:Concept ;
-    xkos:inclusionNote "storm, tørke, styrtregn, hetebølge, kulde"@nb,
-        "storm, tørke, styrtregn, hetebølgje, kulde"@nn ;
+    xkos:inclusionNote "kraftig vind og nedbør, storm, tørke, styrtregn, hetebølge, kulde"@nb,
+        "kraftig vind og nedbør, storm, tørke, styrtregn, hetebølgje, kulde"@nn ;
     skos:broader los:070006 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Weather and extreme weather"@en,
@@ -1853,16 +1853,6 @@ los:090028 a skos:Concept ;
         "Medverknad i planlegging"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090030 a skos:Concept ;
-    xkos:exclusionNote "Omfatter ikke Matrikkel."@nb,
-        "Omfatter ikkje Matrikkel."@nn ;
-    skos:broader los:090006 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Maps"@en,
-        "Kart"@nb,
-        "Kart"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:090032 a skos:Concept ;
     skos:altLabel "Matrikkelopplysninger"@nb,
         "Matrikkelopplysningar"@nn ;
@@ -1879,6 +1869,43 @@ los:090033 a skos:Concept ;
     skos:prefLabel "Place names"@en,
         "Stedsnavn"@nb,
         "Stadnamn"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090034 a skos:Concept ;
+    xkos:inclusionNote "Geografiske referansedata og grunnlaget for stedfesting, blant annet fastmerker, koordinatsystemer, datum, referansenivåer og kartprojeksjoner. Omfatter også formater og metadata for geodata og Det offentlige kartgrunnlaget (DOK)."@nb,
+        "Geografiske referansedata og grunnlaget for stadfesting, mellom anna fastmerke, koordinatsystem, datum, referansenivå og kartprojeksjonar. Omfattar òg format og metadata for geodata og det offentlege kartgrunnlaget (DOK)."@nn ;
+    skos:altLabel "Geografiske data"@nb,
+        "Geografiske data"@nn ;
+    skos:broader los:090006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Geospatial data"@en,
+        "Geodata"@nb,
+        "Geodata"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090035 a skos:Concept ;
+    xkos:inclusionNote "Måling av dybder og kartlegging av sjøbunnen, samt dybdedata fra slike målinger."@nb,
+        "Måling av djupner og kartlegging av sjøbotnen, og djupnedata frå slike målingar."@nn ;
+    skos:altLabel "Hydrografisk oppmåling"@nb,
+        "Hydrografisk oppmåling"@nn ;
+    skos:broader los:090031 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Hydrographic surveying"@en,
+        "Sjømåling"@nb,
+        "Sjømåling"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090036 a skos:Concept ;
+    xkos:inclusionNote "Nautiske kart til navigasjon, både på papir og som elektroniske sjøkart."@nb,
+        "Nautiske kart til navigasjon, både på papir og som elektroniske sjøkart."@nn ;
+    skos:altLabel "Nautiske kart"@nb,
+        "Nautiske kart"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/TRAN> ;
+    skos:broader los:090030 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Nautical charts"@en,
+        "Sjøkart"@nb,
+        "Sjøkart"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100011 a skos:Concept ;
@@ -4121,8 +4148,8 @@ los:050028 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060010 a skos:Concept ;
-    xkos:inclusionNote "tur, padling, klatring, skitur, bading, naturbruk"@nb,
-        "tur, padling, klatring, skitur, bading, naturbruk"@nn ;
+    xkos:inclusionNote "tur, padling, klatring, skitur, bading, naturbruk, båtturer som fritidsaktivitet"@nb,
+        "tur, padling, klatring, skitur, bading, naturbruk, båtturar som fritidsaktivitet"@nn ;
     skos:broader los:060002 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Outdoor activities"@en,
@@ -4360,8 +4387,8 @@ los:070010 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:070011 a skos:Concept ;
-    xkos:inclusionNote "verneområde, naturreservat, nasjonalpark, landskapsvernområde, marint verneområde, områdevern"@nb,
-        "verneområde, naturreservat, nasjonalpark, landskapsvernområde, marint verneområde, områdevern"@nn ;
+    xkos:inclusionNote "verneområde, naturreservat, nasjonalpark, landskapsvernområde, marint verneområde, områdevern, ferdselsrestriksjoner for å verne hekkende fugl, blant annet ilandstigningsforbud"@nb,
+        "verneområde, naturreservat, nasjonalpark, landskapsvernområde, marint verneområde, områdevern, ferdselsrestriksjonar for å verne hekkande fugl, mellom anna ilandstigingsforbod"@nn ;
     skos:altLabel "Natur- og miljøvern"@nb,
         "Natur- og miljøvern"@nn ;
     skos:broader los:070002 ;
@@ -4860,16 +4887,17 @@ los:090029 a skos:Concept ;
         "Adresse og adressetildeling"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090031 a skos:Concept ;
-    xkos:exclusionNote "Omfatter ikke Tinglysing."@nb,
-        "Omfatter ikkje Tinglysing."@nn ;
-    xkos:inclusionNote "oppmålingsforretning, grensepåvisning, klarlegging av grense og grensejustering, oppmålingsgebyr"@nb,
-        "oppmålingsforretning, grensepåvising, klarlegging av grense og grensejustering, oppmålingsgebyr"@nn ;
+los:090030 a skos:Concept ;
+    xkos:exclusionNote "Omfatter ikke Matrikkel."@nb,
+        "Omfatter ikkje Matrikkel."@nn ;
+    xkos:inclusionNote "landkart, topografiske kart og turkart"@nb,
+        "landkart, topografiske kart og turkart"@nn ;
     skos:broader los:090006 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Surveying"@en,
-        "Oppmåling"@nb,
-        "Oppmåling"@nn ;
+    skos:narrower los:090036 ;
+    skos:prefLabel "Maps"@en,
+        "Kart"@nb,
+        "Kart"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100018 a skos:Concept ;
@@ -6154,6 +6182,19 @@ los:080064 a skos:Concept ;
         "Skuleskyss"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:090031 a skos:Concept ;
+    xkos:exclusionNote "Omfatter ikke Tinglysing."@nb,
+        "Omfatter ikkje Tinglysing."@nn ;
+    xkos:inclusionNote "oppmålingsforretning, grensepåvisning, klarlegging av grense og grensejustering, oppmålingsgebyr"@nb,
+        "oppmålingsforretning, grensepåvising, klarlegging av grense og grensejustering, oppmålingsgebyr"@nn ;
+    skos:broader los:090006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:090035 ;
+    skos:prefLabel "Surveying"@en,
+        "Oppmåling"@nb,
+        "Oppmåling"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:120008 a skos:Concept ;
     xkos:exclusionNote "Dette begrepet gjelder økonomiske ytelser."@nb,
         "Dette begrepet gjeld økonomiske ytingar."@nn ;
@@ -7407,21 +7448,6 @@ los:090004 a skos:Concept ;
         "Bygg"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090006 a skos:Concept ;
-    xkos:inclusionNote "adresse, kart, oppmåling, eiendomsopplysninger og stedsnavn"@nb,
-        "adresse, kart, oppmåling, eigedomsopplysningar og stadnamn"@nn ;
-    skos:broader los:090001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:090029,
-        los:090030,
-        los:090031,
-        los:090032,
-        los:090033 ;
-    skos:prefLabel "Maps and property information"@en,
-        "Kart og eiendomsinformasjon"@nb,
-        "Kart og eigedomsinformasjon"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:100003 a skos:Concept ;
     xkos:inclusionNote "Analyser, planer og øvelser som forbereder virksomheter og samfunn på å håndtere uønskede hendelser og begrense konsekvensene."@nb,
         "Analysar, planar og øvingar som førebur verksemder og samfunn på å handtere uønskte hendingar og avgrense konsekvensane."@nn ;
@@ -7658,6 +7684,22 @@ los:090005 a skos:Concept ;
     skos:prefLabel "Planning"@en,
         "Planlegging"@nb,
         "Planlegging"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090006 a skos:Concept ;
+    xkos:inclusionNote "adresse, kart, geodata, oppmåling, eiendomsopplysninger og stedsnavn"@nb,
+        "adresse, kart, geodata, oppmåling, eigedomsopplysningar og stadnamn"@nn ;
+    skos:broader los:090001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:090029,
+        los:090030,
+        los:090031,
+        los:090032,
+        los:090033,
+        los:090034 ;
+    skos:prefLabel "Maps, geospatial data and property information"@en,
+        "Kart, geodata og eiendomsinformasjon"@nb,
+        "Kart, geodata og eigedomsinformasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100008 a skos:Concept ;

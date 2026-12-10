@@ -118,6 +118,8 @@ Faglige endringer gjøres i `source/los-source.xlsx`. Deretter regenereres `data
 
 Registrer en «Se også»-kobling én gang i kolonnen `skos:related` i Excel. Bruk temaets referanse, for eksempel `los:150004` for «Vegnett». Flere referanser i én celle kan skilles med semikolon. Generatoren legger inn begge retningene. Valideringen kontrollerer at koblingen går mellom to ulike Los-temaer på hver sin gren i hierarkiet.
 
+Før en kobling til et bredere tema i et eksternt vokabular i kolonnen `skos:broadMatch`. Bruk måltemaets fulle URI. For «Sjøkart» er verdien `http://publications.europa.eu/resource/authority/data-theme/TRAN`. Plasseringen i Los angis fortsatt i `skos:broader`.
+
 ## Arbeidsflyt i GitHub
 
 1. Opprett eller bruk et issue som beskriver behovet og ønsket resultat.
