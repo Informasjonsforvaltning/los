@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Omfatter» for «Bolig» (`090002`) presiserer at temaet dekker boligselskaper (borettslag og boligaksjeselskaper) og eierseksjonssameier. «Borettslag» (`090009`) og «Eierseksjonssameie» (`090010`) er fortsatt egne temaer direkte under «Bolig». [#675](https://github.com/Informasjonsforvaltning/los/issues/675)
 - «Attest om sivilstand» (`050026`) heter nå «Dokumentasjon av sivilstand». Det tidligere navnet er beholdt som søkeord. «Prøvingsattest for ekteskap» (`030036`) ligger under «Ekteskap». [Migrering av tidligere merking](#migrering-av-attest-om-sivilstand) · [#674](https://github.com/Informasjonsforvaltning/los/issues/674)
 - «Arbeidsinntekt» (`010003`) er flyttet fra «Arbeidsforhold» til nivå 2 direkte under «Arbeid». Eksisterende merking beholder samme ID. «Omfatter» inkluderer honorar for frilansoppdrag som utbetales som lønn. Oppslagstabellen foreslår EUs «Befolkning og samfunn» (`SOCI`). [#673](https://github.com/Informasjonsforvaltning/los/issues/673)
 - «Arbeidsgiverrapportering» (`110028`) erstatter «Lønnsrapportering» (`110014`) under «Arbeidsgiverplikter». «Lønnsrapportering» og «a-melding» er søkeord på bokmål og nynorsk. Merknadene for arbeidsgiverplikter, forskuddstrekk og arbeidsgiveravgift er oppdatert. [Migrering av eksisterende merking](#migrering-av-lønnsrapportering) · [#672](https://github.com/Informasjonsforvaltning/los/issues/672)
