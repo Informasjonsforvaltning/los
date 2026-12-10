@@ -285,6 +285,7 @@ los:004 a skos:Collection ;
         los:010006,
         los:010011,
         los:050018,
+        los:050029,
         los:100010,
         los:110005,
         los:110007,
@@ -6198,16 +6199,6 @@ los:050021 a skos:Concept ;
         "Registrerte personopplysningar"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050029 a skos:Concept ;
-    xkos:inclusionNote "kontonummer for utbetaling, registrering av konto, endring av kontonummer, utenlandsk bankkonto, IBAN, BIC, SWIFT"@nb,
-        "kontonummer for utbetaling, registrering av konto, endring av kontonummer, utanlandsk bankkonto, IBAN, BIC, SWIFT"@nn ;
-    skos:broader los:050002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Account number"@en,
-        "Kontonummer"@nb,
-        "Kontonummer"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:060009 a skos:Concept ;
     skos:broader los:060001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -6747,6 +6738,20 @@ los:050018 a skos:Concept ;
     skos:prefLabel "Electronic identification"@en,
         "Elektronisk identifikasjon"@nb,
         "Elektronisk identifikasjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050029 a skos:Concept ;
+    xkos:inclusionNote "Registrering og endring av bankkonto for utbetalinger fra offentlige virksomheter til personer, dødsbo og virksomheter. Omfatter også opplysninger om utenlandsk konto, som IBAN og BIC/SWIFT, når utbetaleren trenger dem."@nb,
+        "Registrering og endring av bankkonto for utbetalingar frå offentlege verksemder til personar, dødsbu og verksemder. Omfattar òg opplysningar om utanlandsk konto, som IBAN og BIC/SWIFT, når utbetalaren treng dei."@nn ;
+    skos:altLabel "Account number"@en,
+        "Kontonummer"@nb,
+        "Kontonummer"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Bank account for payments from public authorities"@en,
+        "Konto for offentlige utbetalinger"@nb,
+        "Konto for offentlege utbetalingar"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060002 a skos:Concept ;
@@ -7945,22 +7950,6 @@ los:040010 a skos:Concept ;
         "Hjelpemiddel"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050002,
-        los:050003,
-        los:050004,
-        los:050005,
-        los:050006,
-        los:050007,
-        los:050008 ;
-    skos:prefLabel "Personal status and citizenship"@en,
-        "Innbygger"@nb,
-        "Innbyggjar"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
-    euvoc:status concept-status:CURRENT .
-
 los:050022 a skos:Concept ;
     xkos:inclusionNote "attester og utskrifter fra Folkeregisteret"@nb,
         "attestar og utskrifter frå Folkeregisteret"@nn ;
@@ -8205,6 +8194,23 @@ los:040008 a skos:Concept ;
     skos:prefLabel "Patient rights"@en,
         "Pasientrettigheter"@nb,
         "Pasientrettar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050002,
+        los:050003,
+        los:050004,
+        los:050005,
+        los:050006,
+        los:050007,
+        los:050008,
+        los:050029 ;
+    skos:prefLabel "Personal status and citizenship"@en,
+        "Innbygger"@nb,
+        "Innbyggjar"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
     euvoc:status concept-status:CURRENT .
 
 los:060001 a skos:Concept ;
@@ -8479,6 +8485,28 @@ los:150001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
+los:050002 a skos:Concept ;
+    xkos:inclusionNote "folkeregister, personopplysninger, registrert adresse, identitetsopplysninger, navn og navneendring, sivilstand"@nb,
+        "folkeregister, personopplysningar, registrert adresse, identitetsopplysningar, namn og namneendring, sivilstand"@nn ;
+    skos:altLabel "Folkeregistrering"@nb,
+        "Folkeregistrering"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050009,
+        los:050010,
+        los:050011,
+        los:050018,
+        los:050019,
+        los:050020,
+        los:050021,
+        los:050022,
+        los:050030 ;
+    skos:prefLabel "Identity and population registration"@en,
+        "Identitet og folkeregistrering"@nb,
+        "Identitet og folkeregistrering"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:080012 a skos:Concept ;
     skos:altLabel "Skolemiljø"@nb,
         "Skulemiljø"@nn ;
@@ -8580,29 +8608,6 @@ los:040002 a skos:Concept ;
     skos:prefLabel "Health promotion and prevention"@en,
         "Helsefremming og forebygging"@nb,
         "Helsefremming og førebygging"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:050002 a skos:Concept ;
-    xkos:inclusionNote "folkeregister, personopplysninger, registrert adresse, identitetsopplysninger, navn og navneendring, sivilstand"@nb,
-        "folkeregister, personopplysningar, registrert adresse, identitetsopplysningar, namn og namneendring, sivilstand"@nn ;
-    skos:altLabel "Folkeregistrering"@nb,
-        "Folkeregistrering"@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
-    skos:broader los:050001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050009,
-        los:050010,
-        los:050011,
-        los:050018,
-        los:050019,
-        los:050020,
-        los:050021,
-        los:050022,
-        los:050029,
-        los:050030 ;
-    skos:prefLabel "Identity and population registration"@en,
-        "Identitet og folkeregistrering"@nb,
-        "Identitet og folkeregistrering"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100001 a skos:Concept ;

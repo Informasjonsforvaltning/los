@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Kontonummer» (`050029`) heter nå «Konto for offentlige utbetalinger» og ligger direkte under «Innbygger». Det gamle navnet er søkeord. Temaet er direkte medlem i «Ny i Norge», «Dødsfall og arv» og «Starte og drive en bedrift». Oppslagstabellen foreslår EUs «Forvaltning og offentlig sektor» (`GOVE`). [#679](https://github.com/Informasjonsforvaltning/los/issues/679)
 - «Innenlandsadopsjon» (`030025`), «Utenlandsadopsjon» (`030026`) og «Stebarnsadopsjon» (`030027`) er lagt direkte i samlingen «Få barn». «Adopsjon» (`030013`) er fortsatt inngangen til generelle ressurser. «Voksenadopsjon» (`030028`) finnes under «Adopsjon» i hovedhierarkiet og står utenfor samlingen. [#678](https://github.com/Informasjonsforvaltning/los/issues/678)
 - «Helse og omsorg» (`040001`) er lagt direkte i samlingene «Stat» og «Kommune». Medlemskap for undertemaene vurderes enkeltvis. [#677](https://github.com/Informasjonsforvaltning/los/issues/677)
 - «Omfatter» for «Bolig» (`090002`) presiserer at temaet dekker boligselskaper (borettslag og boligaksjeselskaper) og eierseksjonssameier. «Borettslag» (`090009`) og «Eierseksjonssameie» (`090010`) er fortsatt egne temaer direkte under «Bolig». [#675](https://github.com/Informasjonsforvaltning/los/issues/675)
