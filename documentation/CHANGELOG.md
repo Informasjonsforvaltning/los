@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Arbeidsinntekt» (`010003`) er flyttet fra «Arbeidsforhold» til nivå 2 direkte under «Arbeid». Eksisterende merking beholder samme ID. «Omfatter» inkluderer honorar for frilansoppdrag som utbetales som lønn. Oppslagstabellen foreslår EUs «Befolkning og samfunn» (`SOCI`). [#673](https://github.com/Informasjonsforvaltning/los/issues/673)
 - «Arbeidsgiverrapportering» (`110028`) erstatter «Lønnsrapportering» (`110014`) under «Arbeidsgiverplikter». «Lønnsrapportering» og «a-melding» er søkeord på bokmål og nynorsk. Merknadene for arbeidsgiverplikter, forskuddstrekk og arbeidsgiveravgift er oppdatert. [Migrering av eksisterende merking](#migrering-av-lønnsrapportering) · [#672](https://github.com/Informasjonsforvaltning/los/issues/672)
 - «Innkreving av offentlige krav» (`020023`) er et nytt tema direkte under «Demokrati og styresett». Temaet er med i «Stat» og «Kommune». Oppslagstabellen foreslår EUs «Forvaltning og offentlig sektor» (`GOVE`). [#671](https://github.com/Informasjonsforvaltning/los/issues/671)
 - «Formuesskatt» (`110029`), «Inntektsskatt» (`110030`) og «Trygdeavgift» (`110031`) er nye temaer direkte under «Skatt og avgift». Oppslagstabellen foreslår «Økonomi og finans» (`ECON`) for hvert av dem. [#670](https://github.com/Informasjonsforvaltning/los/issues/670)
