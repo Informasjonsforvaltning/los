@@ -26,7 +26,7 @@ class DataThemeLookupTest(unittest.TestCase):
     def test_direct_mappings(self):
         groups = {
             "GOVE": ("020023", "050002", "110011", "110022", "110015"),
-            "SOCI": ("030003",),
+            "SOCI": ("010003", "030003"),
             "JUST": ("050008",),
             "ECON": ("110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),

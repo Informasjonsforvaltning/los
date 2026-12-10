@@ -3518,9 +3518,10 @@ los:170001 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:010003 a skos:Concept ;
-    xkos:inclusionNote "feriepenger, lønn"@nb,
-        "feriepengar, lønn"@nn ;
-    skos:broader los:010002 ;
+    xkos:inclusionNote "Lønn, feriepenger og annen godtgjørelse for eget arbeid, blant annet provisjon og honorar for frilansoppdrag som utbetales som lønn."@nb,
+        "Løn, feriepengar og anna godtgjersle for eige arbeid, mellom anna provisjon og honorar for frilansoppdrag som oppdragsgjevaren betaler ut som løn."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    skos:broader los:010001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Employment income"@en,
         "Arbeidsinntekt"@nb,
@@ -5919,6 +5920,17 @@ los:160001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
+los:010002 a skos:Concept ;
+    xkos:inclusionNote "arbeidsavtale, arbeidsgiver, arbeidstaker, frilanser, fagorganisering, ansettelse, oppsigelse"@nb,
+        "arbeidsavtale, arbeidsgivar, arbeidstakar, frilansar, fagorganisering, tilsetjing, oppseiing"@nn ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:010004 ;
+    skos:prefLabel "Employment relationship"@en,
+        "Arbeidsforhold"@nb,
+        "Arbeidsforhold"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:010004 a skos:Concept ;
     xkos:inclusionNote "ferierettigheter, inkluderende arbeidsliv, lønnsfastsetting, sosial dumping, permisjon, permittering, sykefravær"@nb,
         "ferierettar, inkluderande arbeidsliv, lønnsfastsetjing, sosial dumping, permisjon, permittering, sjukefråvær"@nn ;
@@ -6605,18 +6617,6 @@ los:150072 a skos:Concept ;
     skos:prefLabel "Watercourse structure"@en,
         "Vassdragsanlegg"@nb,
         "Vassdragsanlegg"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:010002 a skos:Concept ;
-    xkos:inclusionNote "arbeidsavtale, arbeidsgiver, arbeidstaker, frilanser, fagorganisering, ansettelse, oppsigelse"@nb,
-        "arbeidsavtale, arbeidsgivar, arbeidstakar, frilansar, fagorganisering, tilsetjing, oppseiing"@nn ;
-    skos:broader los:010001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:010003,
-        los:010004 ;
-    skos:prefLabel "Employment relationship"@en,
-        "Arbeidsforhold"@nb,
-        "Arbeidsforhold"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:010006 a skos:Concept ;
@@ -8318,23 +8318,6 @@ los:150065 a skos:Concept ;
         "Overvassinfrastruktur"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:010001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:010002,
-        los:010005,
-        los:010006,
-        los:010007,
-        los:010009,
-        los:010010,
-        los:010011,
-        los:010012,
-        los:010013 ;
-    skos:prefLabel "Work and employment"@en,
-        "Arbeid"@nb,
-        "Arbeid"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:030017 a skos:Concept ;
     skos:broader los:030001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -8424,6 +8407,24 @@ los:150022 a skos:Concept ;
     skos:prefLabel "Wastewater infrastructure"@en,
         "Spillvannsinfrastruktur"@nb,
         "Spillvassinfrastruktur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:010001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:010002,
+        los:010003,
+        los:010005,
+        los:010006,
+        los:010007,
+        los:010009,
+        los:010010,
+        los:010011,
+        los:010012,
+        los:010013 ;
+    skos:prefLabel "Work and employment"@en,
+        "Arbeid"@nb,
+        "Arbeid"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:130003 a skos:Concept ;
