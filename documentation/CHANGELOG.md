@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Arbeidsgiverrapportering» (`110028`) erstatter «Lønnsrapportering» (`110014`) under «Arbeidsgiverplikter». «Lønnsrapportering» og «a-melding» er søkeord på bokmål og nynorsk. Merknadene for arbeidsgiverplikter, forskuddstrekk og arbeidsgiveravgift er oppdatert. [Migrering av eksisterende merking](#migrering-av-lønnsrapportering) · [#672](https://github.com/Informasjonsforvaltning/los/issues/672)
 - «Innkreving av offentlige krav» (`020023`) er et nytt tema direkte under «Demokrati og styresett». Temaet er med i «Stat» og «Kommune». Oppslagstabellen foreslår EUs «Forvaltning og offentlig sektor» (`GOVE`). [#671](https://github.com/Informasjonsforvaltning/los/issues/671)
 - «Formuesskatt» (`110029`), «Inntektsskatt» (`110030`) og «Trygdeavgift» (`110031`) er nye temaer direkte under «Skatt og avgift». Oppslagstabellen foreslår «Økonomi og finans» (`ECON`) for hvert av dem. [#670](https://github.com/Informasjonsforvaltning/los/issues/670)
 - Tolv Los-temaer har fått direkte koblinger til EUs datatemaer. Den nye [oppslagstabellen](../data/los-data-theme.csv) viser forslag per lokal ID og hvilket tema forslaget kommer fra. [#474](https://github.com/Informasjonsforvaltning/los/issues/474)
@@ -12,6 +13,10 @@
 - «Prøvingsattest for ekteskap», «Medisinsk bioteknologi», «Bioteknologi i jordbruket», «Yrkesfiske», «Havbruk», «Dagaktivitetstilbud», «Støttekontakt», «Frisklivssentral» og «Helsestasjons- og skolehelsetjeneste» er lagt til for å kunne bruke og kontrollere oppslagene. [#674](https://github.com/Informasjonsforvaltning/los/issues/674) · [#657](https://github.com/Informasjonsforvaltning/los/issues/657) · [#676](https://github.com/Informasjonsforvaltning/los/issues/676) · [#660](https://github.com/Informasjonsforvaltning/los/issues/660)
 
 - «Kart, geodata og eiendomsinformasjon» har fått nytt navn. «Geodata», «Sjømåling» og «Sjøkart» er nye temaer. «Sjøkart» har en kobling til EUs datatema «Transport». Merknadene for kart, vær, båtturer, fritidsfiske og fuglevern er presisert. [#659](https://github.com/Informasjonsforvaltning/los/issues/659)
+
+### Migrering av lønnsrapportering
+
+Bytt `110014` («Lønnsrapportering») til `110028` («Arbeidsgiverrapportering») på alle tidligere merkede ressurser. Hvis en ressurs hadde begge ID-ene, behold én forekomst av `110028`. ID-en `110014` er avviklet.
 
 ## Los 4.0 – arbeidsutgave 3 (4.0.0-rc.1.3), 2026-12-09
 
