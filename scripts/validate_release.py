@@ -172,7 +172,7 @@ def _validate_quality(graph):
         _require((concept, SKOS.topConceptOf, scheme) in graph, f"Mangler invers topConceptOf for {concept}", errors)
 
     _require(not any(graph.triples((None, XKOS.belongsTo, None))), "xkos:belongsTo skal være utelatt", errors)
-    superseded = {LOS["110002"], LOS["110003"], LOS["150023"], LOS["150059"], LOS["150060"]}
+    superseded = {LOS["110002"], LOS["110003"], LOS["110014"], LOS["150023"], LOS["150059"], LOS["150060"]}
     superseded_references = [triple for triple in graph if any(value in superseded for value in triple)]
     _require(not superseded_references, f"Fant {len(superseded_references)} referanser til erstattede RC-URI-er", errors)
 
