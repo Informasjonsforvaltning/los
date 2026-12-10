@@ -923,11 +923,16 @@ los:050025 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:050026 a skos:Concept ;
-    skos:broader los:050022 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Certificate of marital status"@en,
+    xkos:inclusionNote "Dokumentasjon som viser hvilken sivilstand en person er registrert med i Folkeregisteret."@nb,
+        "Dokumentasjon som viser kva sivilstand ein person er registrert med i Folkeregisteret."@nn ;
+    skos:altLabel "Certificate of marital status"@en,
         "Attest om sivilstand"@nb,
         "Attest om sivilstand"@nn ;
+    skos:broader los:050022 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Proof of marital status"@en,
+        "Dokumentasjon av sivilstand"@nb,
+        "Dokumentasjon av sivilstand"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050030 a skos:Concept ;

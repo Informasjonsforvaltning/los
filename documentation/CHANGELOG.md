@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Attest om sivilstand» (`050026`) heter nå «Dokumentasjon av sivilstand». Det tidligere navnet er beholdt som søkeord. «Prøvingsattest for ekteskap» (`030036`) ligger under «Ekteskap». [Migrering av tidligere merking](#migrering-av-attest-om-sivilstand) · [#674](https://github.com/Informasjonsforvaltning/los/issues/674)
 - «Arbeidsinntekt» (`010003`) er flyttet fra «Arbeidsforhold» til nivå 2 direkte under «Arbeid». Eksisterende merking beholder samme ID. «Omfatter» inkluderer honorar for frilansoppdrag som utbetales som lønn. Oppslagstabellen foreslår EUs «Befolkning og samfunn» (`SOCI`). [#673](https://github.com/Informasjonsforvaltning/los/issues/673)
 - «Arbeidsgiverrapportering» (`110028`) erstatter «Lønnsrapportering» (`110014`) under «Arbeidsgiverplikter». «Lønnsrapportering» og «a-melding» er søkeord på bokmål og nynorsk. Merknadene for arbeidsgiverplikter, forskuddstrekk og arbeidsgiveravgift er oppdatert. [Migrering av eksisterende merking](#migrering-av-lønnsrapportering) · [#672](https://github.com/Informasjonsforvaltning/los/issues/672)
 - «Innkreving av offentlige krav» (`020023`) er et nytt tema direkte under «Demokrati og styresett». Temaet er med i «Stat» og «Kommune». Oppslagstabellen foreslår EUs «Forvaltning og offentlig sektor» (`GOVE`). [#671](https://github.com/Informasjonsforvaltning/los/issues/671)
@@ -14,6 +15,13 @@
 - «Prøvingsattest for ekteskap», «Medisinsk bioteknologi», «Bioteknologi i jordbruket», «Yrkesfiske», «Havbruk», «Dagaktivitetstilbud», «Støttekontakt», «Frisklivssentral» og «Helsestasjons- og skolehelsetjeneste» er lagt til for å kunne bruke og kontrollere oppslagene. [#674](https://github.com/Informasjonsforvaltning/los/issues/674) · [#657](https://github.com/Informasjonsforvaltning/los/issues/657) · [#676](https://github.com/Informasjonsforvaltning/los/issues/676) · [#660](https://github.com/Informasjonsforvaltning/los/issues/660)
 
 - «Kart, geodata og eiendomsinformasjon» har fått nytt navn. «Geodata», «Sjømåling» og «Sjøkart» er nye temaer. «Sjøkart» har en kobling til EUs datatema «Transport». Merknadene for kart, vær, båtturer, fritidsfiske og fuglevern er presisert. [#659](https://github.com/Informasjonsforvaltning/los/issues/659)
+
+### Migrering av attest om sivilstand
+
+Tidligere merking med `050026` krever en manuell vurdering av hver ressurs.
+
+- Behold `050026` når ressursen gjelder dokumentasjon av sivilstanden som er registrert i Folkeregisteret, for eksempel en utskrift som viser at en person er registrert som ugift.
+- Bytt til `030036` («Prøvingsattest for ekteskap») når ressursen gjelder prøving av ekteskapsvilkårene før vielsen, for eksempel en tjeneste for å søke om prøvingsattest.
 
 ### Migrering av lønnsrapportering
 
