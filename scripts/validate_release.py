@@ -172,7 +172,7 @@ def _validate_quality(graph):
         _require((concept, SKOS.topConceptOf, scheme) in graph, f"Mangler invers topConceptOf for {concept}", errors)
 
     _require(not any(graph.triples((None, XKOS.belongsTo, None))), "xkos:belongsTo skal være utelatt", errors)
-    superseded = {LOS["150023"], LOS["150059"], LOS["150060"]}
+    superseded = {LOS["110002"], LOS["110003"], LOS["150023"], LOS["150059"], LOS["150060"]}
     superseded_references = [triple for triple in graph if any(value in superseded for value in triple)]
     _require(not superseded_references, f"Fant {len(superseded_references)} referanser til erstattede RC-URI-er", errors)
 
@@ -190,6 +190,18 @@ def _validate_quality(graph):
 
     _require((LOS["010008"], SKOS.broader, LOS["010007"]) in graph, "Kvalifiseringsprogram er ikke direkte under Arbeidsmarkedstiltak", errors)
     _require((LOS["010014"], SKOS.broader, LOS["010007"]) in graph, "Arbeidsrettet oppfølging er ikke direkte under Arbeidsmarkedstiltak", errors)
+
+    for code in ("110009", "110011", "110022", "110023", "110015"):
+        _require(
+            set(graph.objects(LOS[code], SKOS.broader)) == {LOS["110001"]},
+            f"{code} skal ha Skatt og avgift som eneste direkte forelder",
+            errors,
+        )
+    _require(
+        set(graph.objects(LOS["110010"], SKOS.broader)) == {LOS["110009"]},
+        "Kapitalinntekt skal ha Inntekt, formue og fradrag som eneste direkte forelder",
+        errors,
+    )
 
     counts = {
         "triples": len(graph),
