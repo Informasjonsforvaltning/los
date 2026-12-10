@@ -24,6 +24,7 @@ jobs:
           python3 scripts/generate_turtle.py
           python3 scripts/finalize_turtle.py
           python3 scripts/validate_release.py
+          python3 -m unittest discover -s tests
 
       - name: Check generated artifacts
         run: |

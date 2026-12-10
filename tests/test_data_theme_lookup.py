@@ -1,0 +1,57 @@
+"""Check the published lookup against the decisions in issue 474."""
+
+import csv
+from pathlib import Path
+import unittest
+
+from rdflib import Graph, Namespace
+from rdflib.namespace import SKOS
+
+
+DATA = Path(__file__).resolve().parents[1] / "data"
+LOS = Namespace("https://id.norge.no/los/")
+EU = Namespace("http://publications.europa.eu/resource/authority/data-theme/")
+
+
+class DataThemeLookupTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.graph = Graph().parse(DATA / "los.ttl", format="turtle")
+        with (DATA / "los-data-theme.csv").open(encoding="utf-8", newline="") as table:
+            cls.rows = list(csv.DictReader(table))
+
+    def suggestions(self, code):
+        return {(r["data_theme_uri"], r["kilde_los_id"]) for r in self.rows if r["los_id"] == code}
+
+    def test_direct_mappings(self):
+        groups = {
+            "GOVE": ("050002", "110011", "110022", "110015"),
+            "SOCI": ("030003",),
+            "JUST": ("050008",),
+            "ECON": ("110009", "110023"),
+            "AGRI": ("140011",),
+            "HEAL": ("040084", "040007", "040002"),
+        }
+        for theme, codes in groups.items():
+            for code in codes:
+                with self.subTest(code=code):
+                    self.assertIn((LOS[code], SKOS.broadMatch, EU[theme]), self.graph)
+                    self.assertEqual(self.suggestions(code), {(str(EU[theme]), code)})
+
+    def test_suggestions_through_the_hierarchy(self):
+        groups = (
+            ("140011", "AGRI", ("140012", "140037", "140038", "140039")),
+            ("040007", "HEAL", ("040085", "040086")),
+            ("040002", "HEAL", ("040087", "040088")),
+        )
+        for source, theme, codes in groups:
+            for code in codes:
+                with self.subTest(code=code):
+                    self.assertEqual(self.suggestions(code), {(str(EU[theme]), source)})
+                    self.assertNotIn((LOS[code], SKOS.broadMatch, EU[theme]), self.graph)
+
+    def test_no_automatic_suggestion_via_samliv_or_se_ogsaa(self):
+        self.assertIn((LOS["030036"], SKOS.broader, LOS["030009"]), self.graph)
+        self.assertEqual(self.suggestions("030036"), set())  # Prøvingsattest for ekteskap
+        self.assertIn((LOS["040064"], SKOS.related, LOS["040084"]), self.graph)
+        self.assertEqual(self.suggestions("040064"), set())  # Assistert befruktning

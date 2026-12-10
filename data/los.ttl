@@ -55,6 +55,8 @@ los:001 a skos:Collection ;
         los:040074,
         los:040075,
         los:040077,
+        los:040087,
+        los:040088,
         los:050006,
         los:050007,
         los:050016,
@@ -579,6 +581,16 @@ los:030028 a skos:Concept ;
         "Vaksenadopsjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:030036 a skos:Concept ;
+    xkos:inclusionNote "Søknad om og utstedelse av attest som viser at vilkårene for å inngå ekteskap er oppfylt."@nb,
+        "Søknad om og utferding av attest som viser at vilkåra for å inngå ekteskap er oppfylte."@nn ;
+    skos:broader los:030009 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Certificate of no impediment to marriage"@en,
+        "Prøvingsattest for ekteskap"@nb,
+        "Prøvingsattest for ekteskap"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:040015 a skos:Concept ;
     skos:broader los:040002 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -853,6 +865,28 @@ los:040082 a skos:Concept ;
     skos:prefLabel "Reimbursement prescription"@en,
         "Blå resept"@nb,
         "Blå resept"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040085 a skos:Concept ;
+    xkos:inclusionNote "Tilrettelagte tilbud på dagtid for personer med omsorgsbehov, med aktiviteter som gir sosialt fellesskap, støtte til å mestre hverdagen eller hjelp til å opprettholde ferdigheter."@nb,
+        "Tilrettelagde tilbod på dagtid for personar med omsorgsbehov, med aktivitetar som gir sosialt fellesskap, støtte til å meistre kvardagen eller hjelp til å halde ved lag ferdigheiter."@nn ;
+    skos:broader los:040007 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Day activity services"@en,
+        "Dagaktivitetstilbud"@nb,
+        "Dagaktivitetstilbod"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040086 a skos:Concept ;
+    xkos:inclusionNote "Personlig støtte til å delta i fritidsaktiviteter og sosialt samvær. Støtten kan gis individuelt, i gruppe eller i samarbeid med en frivillig organisasjon."@nb,
+        "Personleg støtte til å delta i fritidsaktivitetar og sosialt samvær. Støtta kan givast individuelt, i gruppe eller i samarbeid med ein frivillig organisasjon."@nn ;
+    skos:altLabel "Fritidskontakt"@nb,
+        "Fritidskontakt"@nn ;
+    skos:broader los:040007 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Support contact"@en,
+        "Støttekontakt"@nb,
+        "Støttekontakt"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050020 a skos:Concept ;
@@ -2404,6 +2438,7 @@ los:110015 a skos:Concept ;
         "Omfatter ikkje Rapportering frå verksemder."@nn ;
     xkos:inclusionNote "attest for skatt og merverdiavgift, dokumentasjon på skatte- og avgiftsforhold"@nb,
         "attest for skatt og meirverdiavgift, dokumentasjon på skatte- og avgiftsforhold"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
     skos:broader los:110003 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Tax certificate"@en,
@@ -2414,6 +2449,7 @@ los:110015 a skos:Concept ;
 los:110023 a skos:Concept ;
     xkos:inclusionNote "beregnet skatt, skatt til gode, restskatt, betalingsfrist og endring av skatteoppgjør"@nb,
         "utrekna skatt, skatt til gode, restskatt, betalingsfrist og endring av skatteoppgjer"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
     skos:broader los:110002 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Tax settlement"@en,
@@ -3156,6 +3192,30 @@ los:140032 a skos:Concept ;
         "Kontrakt og leverandøroppfølging"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:140038 a skos:Concept ;
+    xkos:inclusionNote "Høsting av viltlevende fisk og andre akvatiske organismer i næring, blant annet fisketillatelser, kvoter og rapportering av fangst og landinger."@nb,
+        "Hausting av viltlevande fisk og andre akvatiske organismar i næring, mellom anna fiskeløyve, kvotar og rapportering av fangst og landingar."@nn ;
+    skos:altLabel "Fiskeri"@nb,
+        "Fiskeri"@nn ;
+    skos:broader los:140016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Commercial fishing"@en,
+        "Yrkesfiske"@nb,
+        "Yrkesfiske"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:140039 a skos:Concept ;
+    xkos:inclusionNote "Oppdrett av fisk og andre akvatiske dyr og dyrking av alger, blant annet akvakulturtillatelser og lokaliteter for produksjon i vann eller på land."@nb,
+        "Oppdrett av fisk og andre akvatiske dyr og dyrking av algar, mellom anna akvakulturløyve og lokalitetar for produksjon i vatn eller på land."@nn ;
+    skos:altLabel "Akvakultur"@nb,
+        "Akvakultur"@nn ;
+    skos:broader los:140016 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Aquaculture"@en,
+        "Havbruk"@nb,
+        "Havbruk"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:150005 a skos:Concept ;
     xkos:exclusionNote "Jernbanebroer hører til Jernbaneinfrastruktur."@nb,
         "Jernbanebruer høyrer til Jernbaneinfrastruktur."@nn ;
@@ -3640,14 +3700,6 @@ los:020020 a skos:Concept ;
         "Offentleg saksbehandling"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:030009 a skos:Concept ;
-    skos:broader los:030003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Marriage"@en,
-        "Ekteskap"@nb,
-        "Ekteskap"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:030010 a skos:Concept ;
     skos:broader los:030003 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -3973,14 +4025,6 @@ los:040061 a skos:Concept ;
         "Fødsel"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040064 a skos:Concept ;
-    skos:broader los:040011 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Assisted reproduction"@en,
-        "Assistert befruktning"@nb,
-        "Assistert befruktning"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040065 a skos:Concept ;
     skos:altLabel "Breast milk feeding"@en,
         "Morsmelkgiving"@nb,
@@ -4077,9 +4121,30 @@ los:040083 a skos:Concept ;
         "Varslingshjelpemiddel"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040087 a skos:Concept ;
+    xkos:inclusionNote "Kommunens helsefremmende og forebyggende tilbud til gravide, barn, unge og foreldre gjennom svangerskaps- og barselomsorg ved helsestasjon, helsestasjon 0–5 år, skolehelsetjeneste og helsestasjon for ungdom (HFU)."@nb,
+        "Det helsefremjande og førebyggjande tilbodet kommunen gir gravide, barn, unge og foreldre gjennom svangerskaps- og barselomsorg ved helsestasjon, helsestasjon 0–5 år, skulehelseteneste og helsestasjon for ungdom (HFU)."@nn ;
+    skos:broader los:040002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Child health centre and school health services"@en,
+        "Helsestasjons- og skolehelsetjeneste"@nb,
+        "Helsestasjons- og skulehelseteneste"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040088 a skos:Concept ;
+    xkos:inclusionNote "Tilgang til og oppfølging ved kommunale frisklivssentraler, blant annet helsesamtaler, kurs og grupper som støtter endring av levevaner og mestring av helseutfordringer."@nb,
+        "Tilgang til og oppfølging ved kommunale frisklivssentralar, mellom anna helsesamtalar, kurs og grupper som støttar endring av levevanar og meistring av helseutfordringar."@nn ;
+    skos:broader los:040002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Healthy Life Centre"@en,
+        "Frisklivssentral"@nb,
+        "Frisklivssentral"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:050008 a skos:Concept ;
     skos:altLabel "Arv og skifte ved dødsfall"@nb,
         "Arv og skifte ved dødsfall"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
     skos:broader los:050001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Inheritance and estate settlement"@en,
@@ -4967,6 +5032,7 @@ los:110009 a skos:Concept ;
         "Dette begrepet gjeld skattemessig behandling."@nn ;
     xkos:inclusionNote "arbeidsinntekt, næringsinntekt, pensjonsinntekt, kapitalinntekt, formue, gjeld og skattefradrag"@nb,
         "arbeidsinntekt, næringsinntekt, pensjonsinntekt, kapitalinntekt, formue, gjeld og skattefrådrag"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
     skos:broader los:110002 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:110010 ;
@@ -4978,6 +5044,7 @@ los:110009 a skos:Concept ;
 los:110011 a skos:Concept ;
     xkos:inclusionNote "bestilling og endring av skattekort, frikort, trekkgrunnlag og inntektsgrense"@nb,
         "bestilling og endring av skattekort, frikort, trekkgrunnlag og inntektsgrense"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
     skos:broader los:110002 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Tax deduction card and exemption card"@en,
@@ -5008,13 +5075,17 @@ los:110017 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:110022 a skos:Concept ;
-    xkos:inclusionNote "levering og endring av skattemelding, forhåndsutfylte opplysninger, vedlegg, skattemelding for person og virksomhet"@nb,
-        "levering og endring av skattemelding, førehandsutfylte opplysningar, vedlegg, skattemelding for person og verksemd"@nn ;
-    skos:broader los:110002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Tax return"@en,
+    xkos:inclusionNote "Utfylling, levering og endring av skattemelding for formues- og inntektsskatt, blant annet kontroll av forhåndsutfylte opplysninger, næringsopplysninger og vedlegg."@nb,
+        "Utfylling, levering og endring av skattemelding for formues- og inntektsskatt, mellom anna kontroll av førehandsutfylte opplysningar, næringsopplysningar og vedlegg."@nn ;
+    skos:altLabel "Tax return"@en,
         "Skattemelding"@nb,
         "Skattemelding"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:110002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Tax return for wealth and income tax"@en,
+        "Skattemelding for formues- og inntektsskatt"@nb,
+        "Skattemelding for formues- og inntektsskatt"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:110024 a skos:Concept ;
@@ -5432,24 +5503,6 @@ los:140009 a skos:Concept ;
         "Tilsyn og kontroll med verksemder"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:140012 a skos:Concept ;
-    xkos:exclusionNote "Skogbruk hører til Skogbruk. Reindrift hører til Reindrift."@nb,
-        "Skogbruk høyrer til Skogbruk. Reindrift høyrer til Reindrift."@nn ;
-    xkos:inclusionNote "planteproduksjon, husdyrhold og offentlige virkemidler rettet mot jordbruket"@nb,
-        "planteproduksjon, husdyrhald og offentlege verkemiddel retta mot jordbruket"@nn ;
-    skos:altLabel "Agricultural production"@en,
-        "Agriculture"@en,
-        "Jordbruksproduksjon"@nb,
-        "Landbruk"@nb,
-        "Jordbruksproduksjon"@nn,
-        "Landbruk"@nn ;
-    skos:broader los:140011 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Farming"@en,
-        "Jordbruk"@nb,
-        "Jordbruk"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:140013 a skos:Concept ;
     xkos:inclusionNote "skogproduksjon, skogfond, tømmerdrift og offentlige virkemidler rettet mot skogbruket"@nb,
         "skogproduksjon, skogfond, tømmerdrift og offentlege verkemiddel retta mot skogbruket"@nn ;
@@ -5530,6 +5583,17 @@ los:140036 a skos:Concept ;
     skos:prefLabel "Running a voluntary organisation"@en,
         "Drift av frivillig organisasjon"@nb,
         "Drift av frivillig organisasjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:140037 a skos:Concept ;
+    xkos:inclusionNote "Bruk og regulering av bioteknologi i planteforedling og husdyravl, blant annet genredigering og genmodifiserte organismer (GMO) i jordbruket."@nb,
+        "Bruk og regulering av bioteknologi i planteforedling og husdyravl, mellom anna genredigering og genmodifiserte organismar (GMO) i jordbruket."@nn ;
+    skos:broader los:140012 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Agricultural biotechnology"@en,
+        "Bioteknologi i jordbruket"@nb,
+        "Bioteknologi i jordbruket"@nn ;
+    skos:related los:040084 ;
     euvoc:status concept-status:CURRENT .
 
 los:150007 a skos:Concept ;
@@ -5972,6 +6036,15 @@ los:030008 a skos:Concept ;
         "Foreldra si omsorg"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:030009 a skos:Concept ;
+    skos:broader los:030003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:030036 ;
+    skos:prefLabel "Marriage"@en,
+        "Ekteskap"@nb,
+        "Ekteskap"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:030015 a skos:Concept ;
     skos:altLabel "Samvær og bosted"@nb,
         "Samvær og bustad"@nn ;
@@ -6002,6 +6075,15 @@ los:040062 a skos:Concept ;
         "Barsel"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040064 a skos:Concept ;
+    skos:broader los:040011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Assisted reproduction"@en,
+        "Assistert befruktning"@nb,
+        "Assistert befruktning"@nn ;
+    skos:related los:040084 ;
+    euvoc:status concept-status:CURRENT .
+
 los:040077 a skos:Concept ;
     skos:altLabel "Care allowance"@en,
         "Omsorgslønn"@nb,
@@ -6011,6 +6093,19 @@ los:040077 a skos:Concept ;
     skos:prefLabel "Caregiver allowance"@en,
         "Omsorgsstønad"@nb,
         "Omsorgsstønad"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040084 a skos:Concept ;
+    xkos:inclusionNote "Bruk og regulering av bioteknologi for menneskers helse, blant annet genetiske undersøkelser (gentesting), fosterdiagnostikk og behandling."@nb,
+        "Bruk og regulering av bioteknologi for helsa til menneske, mellom anna genetiske undersøkingar (gentesting), fosterdiagnostikk og behandling."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Medical biotechnology"@en,
+        "Medisinsk bioteknologi"@nb,
+        "Medisinsk bioteknologi"@nn ;
+    skos:related los:040064,
+        los:140037 ;
     euvoc:status concept-status:CURRENT .
 
 los:050004 a skos:Concept ;
@@ -6367,18 +6462,23 @@ los:140010 a skos:Concept ;
         "Patent, varemerke og design"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:140016 a skos:Concept ;
-    xkos:inclusionNote "yrkesfiske, fiskeriforvaltning, akvakultur, oppdrett og offentlige virkemidler rettet mot fiskeri og havbruk"@nb,
-        "yrkesfiske, fiskeriforvaltning, akvakultur, oppdrett og offentlege verkemiddel retta mot fiskeri og havbruk"@nn ;
-    skos:altLabel "Seafood industry"@en,
-        "Sjømatnæring"@nb,
-        "Sjømatnæring"@nn ;
+los:140012 a skos:Concept ;
+    xkos:exclusionNote "Skogbruk hører til Skogbruk. Reindrift hører til Reindrift."@nb,
+        "Skogbruk høyrer til Skogbruk. Reindrift høyrer til Reindrift."@nn ;
+    xkos:inclusionNote "planteproduksjon, husdyrhold og offentlige virkemidler rettet mot jordbruket"@nb,
+        "planteproduksjon, husdyrhald og offentlege verkemiddel retta mot jordbruket"@nn ;
+    skos:altLabel "Agricultural production"@en,
+        "Agriculture"@en,
+        "Jordbruksproduksjon"@nb,
+        "Landbruk"@nb,
+        "Jordbruksproduksjon"@nn,
+        "Landbruk"@nn ;
     skos:broader los:140011 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Fisheries and aquaculture"@en,
-        "Fiskeri og havbruk"@nb,
-        "Fiskeri og havbruk"@nn ;
-    skos:related los:130042 ;
+    skos:narrower los:140037 ;
+    skos:prefLabel "Farming"@en,
+        "Jordbruk"@nb,
+        "Jordbruk"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:140018 a skos:Concept ;
@@ -6536,6 +6636,7 @@ los:030002 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:030003 a skos:Concept ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
     skos:broader los:030001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:030009,
@@ -7248,6 +7349,22 @@ los:130031 a skos:Concept ;
         "Godstransport og logistikk"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:140016 a skos:Concept ;
+    xkos:inclusionNote "yrkesfiske, fiskeriforvaltning, akvakultur, oppdrett og offentlige virkemidler rettet mot fiskeri og havbruk"@nb,
+        "yrkesfiske, fiskeriforvaltning, akvakultur, oppdrett og offentlege verkemiddel retta mot fiskeri og havbruk"@nn ;
+    skos:altLabel "Seafood industry"@en,
+        "Sjømatnæring"@nb,
+        "Sjømatnæring"@nn ;
+    skos:broader los:140011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:140038,
+        los:140039 ;
+    skos:prefLabel "Fisheries and aquaculture"@en,
+        "Fiskeri og havbruk"@nb,
+        "Fiskeri og havbruk"@nn ;
+    skos:related los:130042 ;
+    euvoc:status concept-status:CURRENT .
+
 los:150029 a skos:Concept ;
     xkos:inclusionNote "gjenvinningsstasjon , miljøstasjon , deponi , forbrenningsanlegg , sorteringsanlegg , omlastingsstasjon"@nb,
         "gjenvinningsstasjon , miljøstasjon , deponi , forbrenningsanlegg , sorteringsanlegg , omlastingsstasjon"@nn ;
@@ -7561,20 +7678,6 @@ los:030001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:040007 a skos:Concept ;
-    skos:broader los:040001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040039,
-        los:040040,
-        los:040041,
-        los:040042,
-        los:040043,
-        los:040044 ;
-    skos:prefLabel "Care"@en,
-        "Omsorg"@nb,
-        "Omsorg"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040011 a skos:Concept ;
     skos:broader los:040001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7760,6 +7863,7 @@ los:140011 a skos:Concept ;
         "Landbruk og havbruk"@nn,
         "Mat, fiske og landbruk"@nn,
         "Primærnæringar"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/AGRI> ;
     skos:broader los:140001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:140012,
@@ -8047,6 +8151,23 @@ los:040003 a skos:Concept ;
         "Somatisk helse"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040007 a skos:Concept ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040039,
+        los:040040,
+        los:040041,
+        los:040042,
+        los:040043,
+        los:040044,
+        los:040085,
+        los:040086 ;
+    skos:prefLabel "Care"@en,
+        "Omsorg"@nb,
+        "Omsorg"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:040008 a skos:Concept ;
     skos:broader los:040001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -8306,23 +8427,6 @@ los:150022 a skos:Concept ;
         "Spillvassinfrastruktur"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040002 a skos:Concept ;
-    skos:broader los:040001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040014,
-        los:040015,
-        los:040016,
-        los:040017,
-        los:040018,
-        los:040019,
-        los:040020,
-        los:040021,
-        los:040022 ;
-    skos:prefLabel "Health promotion and prevention"@en,
-        "Helsefremming og forebygging"@nb,
-        "Helsefremming og førebygging"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:130003 a skos:Concept ;
     xkos:exclusionNote "Skinnegående kjøretøy hører til Jernbanetrafikk. Fartøy hører til Sjøfart. Luftfartøy hører til Luftfart."@nb,
         "Skinnegåande køyretøy høyrer til Jernbanetrafikk. Fartøy høyrer til Sjøfart. Luftfartøy høyrer til Luftfart."@nn ;
@@ -8448,11 +8552,32 @@ los:150003 a skos:Concept ;
         "Veginfrastruktur"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040002 a skos:Concept ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040014,
+        los:040015,
+        los:040016,
+        los:040017,
+        los:040018,
+        los:040019,
+        los:040020,
+        los:040021,
+        los:040022,
+        los:040087,
+        los:040088 ;
+    skos:prefLabel "Health promotion and prevention"@en,
+        "Helsefremming og forebygging"@nb,
+        "Helsefremming og førebygging"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:050002 a skos:Concept ;
     xkos:inclusionNote "folkeregister, personopplysninger, registrert adresse, identitetsopplysninger, navn og navneendring, sivilstand"@nb,
         "folkeregister, personopplysningar, registrert adresse, identitetsopplysningar, namn og namneendring, sivilstand"@nn ;
     skos:altLabel "Folkeregistrering"@nb,
         "Folkeregistrering"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
     skos:broader los:050001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:050009,
@@ -8468,26 +8593,6 @@ los:050002 a skos:Concept ;
     skos:prefLabel "Identity and population registration"@en,
         "Identitet og folkeregistrering"@nb,
         "Identitet og folkeregistrering"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:040001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040002,
-        los:040003,
-        los:040004,
-        los:040005,
-        los:040006,
-        los:040007,
-        los:040008,
-        los:040009,
-        los:040010,
-        los:040011,
-        los:040012,
-        los:040013 ;
-    skos:prefLabel "Health and care"@en,
-        "Helse og omsorg"@nb,
-        "Helse og omsorg"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:100001 a skos:Concept ;
@@ -8531,6 +8636,27 @@ los:130001 a skos:Concept ;
     skos:prefLabel "Traffic and transport"@en,
         "Trafikk og transport"@nb,
         "Trafikk og transport"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:040001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040002,
+        los:040003,
+        los:040004,
+        los:040005,
+        los:040006,
+        los:040007,
+        los:040008,
+        los:040009,
+        los:040010,
+        los:040011,
+        los:040012,
+        los:040013,
+        los:040084 ;
+    skos:prefLabel "Health and care"@en,
+        "Helse og omsorg"@nb,
+        "Helse og omsorg"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 

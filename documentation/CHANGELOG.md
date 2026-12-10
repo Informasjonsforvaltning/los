@@ -2,6 +2,10 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- Tolv Los-temaer har fått direkte koblinger til EUs datatemaer. Den nye [oppslagstabellen](../data/los-data-theme.csv) viser forslag per lokal ID og hvilket tema forslaget kommer fra. [#474](https://github.com/Informasjonsforvaltning/los/issues/474)
+- «Skattemelding» (`110022`) heter nå «Skattemelding for formues- og inntektsskatt». Det tidligere navnet er beholdt som søkeord. Ved migrering beholder ressurser om denne skattemeldingen ID-en. Ressurser om bare mva-meldingen bruker `110025`, og ressurser om særavgiftsmeldinger krever en ny faglig vurdering. Flyttingene i skattehierarkiet følges opp i [#669](https://github.com/Informasjonsforvaltning/los/issues/669).
+- «Prøvingsattest for ekteskap», «Medisinsk bioteknologi», «Bioteknologi i jordbruket», «Yrkesfiske», «Havbruk», «Dagaktivitetstilbud», «Støttekontakt», «Frisklivssentral» og «Helsestasjons- og skolehelsetjeneste» er lagt til for å kunne bruke og kontrollere oppslagene. [#674](https://github.com/Informasjonsforvaltning/los/issues/674) · [#657](https://github.com/Informasjonsforvaltning/los/issues/657) · [#676](https://github.com/Informasjonsforvaltning/los/issues/676) · [#660](https://github.com/Informasjonsforvaltning/los/issues/660)
+
 - «Kart, geodata og eiendomsinformasjon» har fått nytt navn. «Geodata», «Sjømåling» og «Sjøkart» er nye temaer. «Sjøkart» har en kobling til EUs datatema «Transport». Merknadene for kart, vær, båtturer, fritidsfiske og fuglevern er presisert. [#659](https://github.com/Informasjonsforvaltning/los/issues/659)
 
 ## Los 4.0 – arbeidsutgave 3 (4.0.0-rc.1.3), 2026-12-09

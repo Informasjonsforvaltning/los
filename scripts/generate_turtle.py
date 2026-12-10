@@ -10,11 +10,13 @@ from rdflib import Graph, Literal, Namespace, RDF, URIRef
 from rdflib.namespace import DCTERMS, OWL, SKOS, XSD
 
 from finalize_turtle import _worksheet_rows
+from data_theme_lookup import INHERIT_COLUMN, data_theme_csv
 
 
 PACKAGE = Path(__file__).resolve().parents[1]
 SOURCE_XLSX = PACKAGE / "source" / "los-source.xlsx"
 DATA = PACKAGE / "data" / "los.ttl"
+LOOKUP = DATA.with_name("los-data-theme.csv")
 
 DEFAULT_PREFIXES = {
     "los": "https://id.norge.no/los/",
@@ -128,6 +130,7 @@ def _add_source_rows(graph, sheets, scheme, prefixes):
     collection_members = defaultdict(set)
     concepts = set()
     collections = set()
+    inheritable = set()
 
     for sheet_name, rows in sheets:
         if not rows:
@@ -154,6 +157,11 @@ def _add_source_rows(graph, sheets, scheme, prefixes):
             for column, header_name in headers.items():
                 raw_value = str(values.get(column, "")).strip()
                 if not raw_value or header_name in {"URI", "xkos:belongsTo"}:
+                    continue
+                if header_name == INHERIT_COLUMN:
+                    if raw_value.casefold() != "ja":
+                        raise ValueError(f"{sheet_name}!rad {row_number}: bruk «ja» eller tom celle for datatemaforslag")
+                    inheritable.add(subject)
                     continue
                 if header_name == "rdf:type":
                     row_type = _resource(raw_value, prefixes)
@@ -235,25 +243,33 @@ def _add_source_rows(graph, sheets, scheme, prefixes):
             details.append("ukjente samlingsmedlemmer: " + ", ".join(map(str, invalid_members)))
         raise SystemExit("Ugyldige referanser i Excel-kilden: " + "; ".join(details))
 
-    return concepts, collections
+    return concepts, collections, inheritable
 
 
-def generate_graph(source_xlsx=SOURCE_XLSX):
+def generate_release(source_xlsx=SOURCE_XLSX):
     header, sheets = _header_and_sheets(source_xlsx)
     prefixes = _prefixes(header)
     graph = Graph()
     for prefix, namespace in prefixes.items():
         graph.bind(prefix, Namespace(namespace), replace=True)
     scheme = _add_scheme_metadata(graph, header, prefixes)
-    concepts, collections = _add_source_rows(graph, sheets, scheme, prefixes)
-    return graph, scheme, concepts, collections
+    concepts, collections, inheritable = _add_source_rows(graph, sheets, scheme, prefixes)
+    lookup = data_theme_csv(graph, concepts, inheritable, prefixes["los"])
+    return graph, scheme, concepts, collections, lookup
+
+
+def generate_graph(source_xlsx=SOURCE_XLSX):
+    return generate_release(source_xlsx)[:4]
 
 
 def main():
-    graph, _, concepts, collections = generate_graph()
+    graph, _, concepts, collections, lookup = generate_release()
     temporary = DATA.with_suffix(".ttl.generated.tmp")
     temporary.write_bytes(graph.serialize(format="turtle", encoding="utf-8"))
     temporary.replace(DATA)
+    lookup_temp = LOOKUP.with_suffix(".csv.generated.tmp")
+    lookup_temp.write_bytes(lookup.encode("utf-8"))
+    lookup_temp.replace(LOOKUP)
     print(
         f"Genererte {DATA} fra {SOURCE_XLSX}: {len(concepts)} begreper, "
         f"{len(collections)} samlinger og {len(graph)} RDF-tripler før sluttføring."

@@ -11,7 +11,7 @@ from rdflib.compare import isomorphic
 from rdflib.namespace import DCTERMS, OWL, RDFS, SKOS
 
 from finalize_turtle import REQUIRED, STATIC_RDF
-from generate_turtle import DATA, SOURCE_XLSX, generate_graph
+from generate_turtle import DATA, LOOKUP, SOURCE_XLSX, generate_release
 
 
 PACKAGE = Path(__file__).resolve().parents[1]
@@ -269,7 +269,12 @@ def main():
         _write_reports([f"RDF-syntaksfeil: {error}"])
         raise SystemExit(f"RDF-syntaksfeil: {error}") from error
 
-    expected, _, _, _ = generate_graph()
+    expected, _, _, _, expected_lookup = generate_release()
+    _require(
+        LOOKUP.is_file() and LOOKUP.read_bytes() == expected_lookup.encode("utf-8"),
+        "Oppslagstabellen for EUs datatema samsvarer ikke med Excel-kilden og Los-hierarkiet",
+        errors,
+    )
     expected.parse(STATIC_RDF, format="turtle")
     source_matches = isomorphic(graph, expected)
     _require(source_matches, "Publisert graf samsvarer ikke nøyaktig med Excel-kilden og statisk RDF", errors)
