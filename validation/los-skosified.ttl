@@ -28,6 +28,7 @@ los:001 a skos:Collection ;
         los:020013,
         los:020016,
         los:020017,
+        los:020023,
         los:030009,
         los:030010,
         los:030011,
@@ -198,6 +199,7 @@ los:003 a skos:Collection ;
         los:020015,
         los:020018,
         los:020019,
+        los:020023,
         los:040003,
         los:040008,
         los:040009,
@@ -5979,6 +5981,17 @@ los:020006 a skos:Concept ;
         "Justis og rettsvesen"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:020023 a skos:Concept ;
+    xkos:inclusionNote "innkreving av penger som skyldes det offentlige, blant annet oppfølging av ubetalte skatter, avgifter, gebyrer og tilbakebetalingskrav, betalingsavtaler og tvangsinnkreving."@nb,
+        "innkrevjing av pengar som nokon skuldar det offentlege, mellom anna oppfølging av ubetalte skattar, avgifter, gebyr og tilbakebetalingskrav, betalingsavtalar og tvangsinnkrevjing."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Collection of debts owed to public authorities"@en,
+        "Innkreving av offentlige krav"@nb,
+        "Innkrevjing av offentlege krav"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:030006 a skos:Concept ;
     skos:broader los:030002 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7900,21 +7913,6 @@ los:150048 a skos:Concept ;
         "Kultur-, idretts- og fritidsinfrastruktur"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:020001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:020002,
-        los:020003,
-        los:020004,
-        los:020005,
-        los:020006,
-        los:020020,
-        los:020021 ;
-    skos:prefLabel "Democracy and governance"@en,
-        "Demokrati og styresett"@nb,
-        "Demokrati og styresett"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:040004 a skos:Concept ;
     xkos:exclusionNote "Omfatter ikke Rehabilitering."@nb,
         "Omfatter ikkje Rehabilitering."@nn ;
@@ -8144,6 +8142,22 @@ los:150017 a skos:Concept ;
     skos:prefLabel "Drinking water infrastructure"@en,
         "Drikkevannsinfrastruktur"@nb,
         "Drikkevassinfrastruktur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:020002,
+        los:020003,
+        los:020004,
+        los:020005,
+        los:020006,
+        los:020020,
+        los:020021,
+        los:020023 ;
+    skos:prefLabel "Democracy and governance"@en,
+        "Demokrati og styresett"@nb,
+        "Demokrati og styresett"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:040003 a skos:Concept ;
