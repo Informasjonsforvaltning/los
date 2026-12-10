@@ -1,5 +1,9 @@
 # Endringslogg
 
+## Endringer etter arbeidsutgave 3
+
+- «Kart, geodata og eiendomsinformasjon» har fått nytt navn. «Geodata», «Sjømåling» og «Sjøkart» er nye temaer. «Sjøkart» har en kobling til EUs datatema «Transport». Merknadene for kart, vær, båtturer, fritidsfiske og fuglevern er presisert. [#659](https://github.com/Informasjonsforvaltning/los/issues/659)
+
 ## Los 4.0 – arbeidsutgave 3 (4.0.0-rc.1.3), 2026-12-09
 
 Pakken samler endringene til og med [#621](https://github.com/Informasjonsforvaltning/los/pull/621). Siden arbeidsutgave 2 har Los fått 30 nye temaer, blant dem de nye hovedtemaene «Forskning» og «Digitalisering og IKT». Utgaven inneholder hele vokabularet. [Arbeidssiden](../docs/index.md) viser hvilken utgave som er lastet inn i Skosmos.

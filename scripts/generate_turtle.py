@@ -170,6 +170,9 @@ def _add_source_rows(graph, sheets, scheme, prefixes):
                         target = _resource(reference, prefixes)
                         graph.add((subject, SKOS.related, target))
                         graph.add((target, SKOS.related, subject))
+                elif header_name == "skos:broadMatch":
+                    for reference in _split_references(raw_value):
+                        graph.add((subject, SKOS.broadMatch, _resource(reference, prefixes)))
                 elif header_name == "^skos:member":
                     for reference in _split_references(raw_value):
                         collection = _resource(reference, prefixes)
