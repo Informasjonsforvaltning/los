@@ -1872,8 +1872,8 @@ los:090033 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:090034 a skos:Concept ;
-    xkos:inclusionNote "Stedfestede data, posisjoner, koordinatsystemer, datum, referansenivåer, kartprojeksjoner, formater og metadata for geodata, blant annet Det offentlige kartgrunnlaget (DOK)."@nb,
-        "Stadfesta data, posisjonar, koordinatsystem, datum, referansenivå, kartprojeksjonar, format og metadata for geodata, mellom anna det offentlege kartgrunnlaget (DOK)."@nn ;
+    xkos:inclusionNote "Geografiske referansedata og grunnlaget for stedfesting, blant annet fastmerker, koordinatsystemer, datum, referansenivåer og kartprojeksjoner. Omfatter også formater og metadata for geodata og Det offentlige kartgrunnlaget (DOK)."@nb,
+        "Geografiske referansedata og grunnlaget for stadfesting, mellom anna fastmerke, koordinatsystem, datum, referansenivå og kartprojeksjonar. Omfattar òg format og metadata for geodata og det offentlege kartgrunnlaget (DOK)."@nn ;
     skos:altLabel "Geografiske data"@nb,
         "Geografiske data"@nn ;
     skos:broader los:090006 ;
