@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Folkeregisterattester» (`050022`) heter nå «Attester og utskrifter fra Folkeregisteret». «Utskrift fra Folkeregisteret» (`050027`) heter «Utskrift av registrerte opplysninger fra Folkeregisteret». De gamle navnene er søkeord på begge målformer. «Bekreftelse på foreldreansvar» (`050032`) ligger under `050022` og brukes om dokumentasjon på hvem som har foreldreansvaret. Veiledning om å endre foreldreansvaret merkes med «Foreldreansvar» (`030005`). [#665](https://github.com/Informasjonsforvaltning/los/issues/665)
 - «D-nummer» (`050031`) er et nytt tema ved siden av «Fødselsnummer» (`050010`) under «Identitet og folkeregistrering». Ved gjennomgang av ressurser merket med `050010` flyttes merking til `050031` der ressursen bare handler om d-nummer. Ressurser som dekker begge identitetsnumrene, kan merkes med begge temaene. [#664](https://github.com/Informasjonsforvaltning/los/issues/664)
 - «Registrering i Merverdiavgiftsregisteret» og «Mva-melding» har fått presiserte merknader og søkeord på bokmål og nynorsk. «Avgiftspliktig omsetning» omfatter også omsetning med nullsats. Bruk «Merverdiavgift» for ressurser om unntak. [#666](https://github.com/Informasjonsforvaltning/los/issues/666)
 - «Omfatter» for «Toll» (`110006`) er presisert på bokmål og nynorsk. Veiledning om tolldeklarering merkes med «Toll». Veiledning om rapportering av innførselsmerverdiavgift i mva-meldingen merkes med «Mva-melding». [#682](https://github.com/Informasjonsforvaltning/los/issues/682)

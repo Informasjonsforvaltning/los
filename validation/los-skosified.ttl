@@ -939,6 +939,16 @@ los:050031 a skos:Concept ;
         "D-nummer"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:050032 a skos:Concept ;
+    xkos:inclusionNote "dokumentasjon fra Folkeregisteret som viser hvem som er registrert med foreldreansvar for et barn"@nb,
+        "dokumentasjon frå Folkeregisteret som viser kven som er registrert med foreldreansvar for eit barn"@nn ;
+    skos:broader los:050022 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Confirmation of parental responsibility"@en,
+        "Bekreftelse på foreldreansvar"@nb,
+        "Stadfesting på foreldreansvar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:060011 a skos:Concept ;
     xkos:inclusionNote "allemannsretten, ferdselsrett, opphold i utmark"@nb,
         "allemannsretten, ferdselsrett, opphald i utmark"@nn ;
@@ -4221,11 +4231,13 @@ los:050023 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:050027 a skos:Concept ;
+    skos:altLabel "Utskrift fra Folkeregisteret"@nb,
+        "Utskrift frå Folkeregisteret"@nn ;
     skos:broader los:050022 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Population register extract"@en,
-        "Utskrift fra Folkeregisteret"@nb,
-        "Utskrift frå Folkeregisteret"@nn ;
+    skos:prefLabel "Printout of information recorded in the National Population Register"@en,
+        "Utskrift av registrerte opplysninger fra Folkeregisteret"@nb,
+        "Utskrift av registrerte opplysningar frå Folkeregisteret"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050028 a skos:Concept ;
@@ -7962,23 +7974,6 @@ los:040010 a skos:Concept ;
         "Hjelpemiddel"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050022 a skos:Concept ;
-    xkos:inclusionNote "attester og utskrifter fra Folkeregisteret"@nb,
-        "attestar og utskrifter frå Folkeregisteret"@nn ;
-    skos:altLabel "Attester fra Folkeregisteret"@nb,
-        "Attestar frå Folkeregisteret"@nn ;
-    skos:broader los:050002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050023,
-        los:050024,
-        los:050025,
-        los:050026,
-        los:050027 ;
-    skos:prefLabel "Population register certificates"@en,
-        "Folkeregisterattester"@nb,
-        "Folkeregisterattestar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:060015 a skos:Concept ;
     xkos:inclusionNote "kulturprogram, kulturkalender, arrangementskalender, billett, påmelding"@nb,
         "kulturprogram, kulturkalender, arrangementskalender, billett, påmelding"@nn ;
@@ -8223,6 +8218,26 @@ los:050001 a skos:Concept ;
         "Innbyggjar"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
+    euvoc:status concept-status:CURRENT .
+
+los:050022 a skos:Concept ;
+    xkos:inclusionNote "attester og utskrifter fra Folkeregisteret"@nb,
+        "attestar og utskrifter frå Folkeregisteret"@nn ;
+    skos:altLabel "Attester fra Folkeregisteret"@nb,
+        "Folkeregisterattester"@nb,
+        "Attestar frå Folkeregisteret"@nn,
+        "Folkeregisterattestar"@nn ;
+    skos:broader los:050002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050023,
+        los:050024,
+        los:050025,
+        los:050026,
+        los:050027,
+        los:050032 ;
+    skos:prefLabel "Certificates and printouts from the National Population Register"@en,
+        "Attester og utskrifter fra Folkeregisteret"@nb,
+        "Attestar og utskrifter frå Folkeregisteret"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060001 a skos:Concept ;
