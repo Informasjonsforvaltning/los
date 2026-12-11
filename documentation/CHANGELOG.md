@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Veginfrastruktur», «Vegnett», «Førerett», «Førerprøve» og «Godkjenning og tilsyn i vegtrafikken» er lagt direkte i samlingen «Stat». «Veginfrastruktur» og «Vegnett» er også direkte medlemmer i «Kommune» og «Fylkeskommune». [#663](https://github.com/Informasjonsforvaltning/los/issues/663)
 - «Personopplysninger i Folkeregisteret» (`050021`) og «Taushetsplikt og personvern i helsetjenesten» (`040047`) har fått navn som viser hvilken sektor de gjelder. Det nye temaet «Personvern og behandling av personopplysninger» (`050035`) ligger under «Innbygger» og har en direkte kobling til EUs datatema «Justis, rettssystem og offentlig sikkerhet» (`JUST`). [#662](https://github.com/Informasjonsforvaltning/los/issues/662)
 - Merknadene under «Digital sikkerhet og beredskap» skiller mellom feil i fysisk infrastruktur og konsekvensene for digitale tjenester. En rapport som beskriver både et fiberbrudd og tjenesteutfallet, kan merkes med både «Bredbåndsnett» og «Digital sikkerhetshendelse». [#662](https://github.com/Informasjonsforvaltning/los/issues/662)
 - «Frikort» (`040079`) heter nå «Frikort for helsetjenester», og «Eiendom» (`090003`) heter «Fast eiendom». De tidligere navnene er søkeord på bokmål og nynorsk. «Omfatter» for «Skattekort og frikort» (`110011`) dekker også arbeidsgiverens henting av skattekort, inntektsgrensen for frikort og fordeling av frikortbeløpet mellom arbeidsgivere. [#668](https://github.com/Informasjonsforvaltning/los/issues/668)
