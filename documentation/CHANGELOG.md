@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «D-nummer» (`050031`) er et nytt tema ved siden av «Fødselsnummer» (`050010`) under «Identitet og folkeregistrering». Ved gjennomgang av ressurser merket med `050010` flyttes merking til `050031` der ressursen bare handler om d-nummer. Ressurser som dekker begge identitetsnumrene, kan merkes med begge temaene. [#664](https://github.com/Informasjonsforvaltning/los/issues/664)
 - «Registrering i Merverdiavgiftsregisteret» og «Mva-melding» har fått presiserte merknader og søkeord på bokmål og nynorsk. «Avgiftspliktig omsetning» omfatter også omsetning med nullsats. Bruk «Merverdiavgift» for ressurser om unntak. [#666](https://github.com/Informasjonsforvaltning/los/issues/666)
 - «Omfatter» for «Toll» (`110006`) er presisert på bokmål og nynorsk. Veiledning om tolldeklarering merkes med «Toll». Veiledning om rapportering av innførselsmerverdiavgift i mva-meldingen merkes med «Mva-melding». [#682](https://github.com/Informasjonsforvaltning/los/issues/682)
 - «Omfatter ikke» for «Eiendomsskatt» (`110004`) og «Dokumentavgift» (`110017`) skiller kommunal eiendomsskatt fra dokumentavgift ved tinglysing av dokument som overfører hjemmel til fast eiendom. Merknadene er oppdatert på bokmål og nynorsk. [#681](https://github.com/Informasjonsforvaltning/los/issues/681)
