@@ -5022,8 +5022,8 @@ los:100036 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:110004 a skos:Concept ;
-    xkos:exclusionNote "Omfatter ikke Dokumentavgift."@nb,
-        "Omfatter ikkje Dokumentavgift."@nn ;
+    xkos:exclusionNote "Dokumentavgift ved tinglysing av dokument som overfører hjemmel til fast eiendom."@nb,
+        "Dokumentavgift ved tinglysing av dokument som overfører heimel til fast eigedom."@nn ;
     xkos:inclusionNote "skattegrunnlag, takst, skattesats, utskriving, fritak og klage på eiendomsskatt"@nb,
         "skattegrunnlag, takst, skattesats, utskriving, fritak og klage på eigedomsskatt"@nn ;
     skos:broader los:110001 ;
@@ -5054,8 +5054,8 @@ los:110012 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:110017 a skos:Concept ;
-    xkos:exclusionNote "Omfatter ikke Eiendomsskatt."@nb,
-        "Omfatter ikkje Eigedomsskatt."@nn ;
+    xkos:exclusionNote "Kommunal eiendomsskatt på fast eiendom."@nb,
+        "Kommunal eigedomsskatt på fast eigedom."@nn ;
     xkos:inclusionNote "avgift ved tinglysing av dokument som overfører hjemmel til fast eiendom, avgiftsgrunnlag, fritak"@nb,
         "avgift ved tinglysing av dokument som overfører heimel til fast eigedom, avgiftsgrunnlag, fritak"@nn ;
     skos:broader los:110001 ;
