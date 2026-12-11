@@ -953,6 +953,19 @@ los:050032 a skos:Concept ;
         "Stadfesting på foreldreansvar"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:050035 a skos:Concept ;
+    xkos:inclusionNote "vern av personopplysninger, rettigheter ved behandling og virksomheters ansvar, blant annet informasjon om brudd på personopplysningssikkerheten"@nb,
+        "vern av personopplysningar, rettar ved behandling og ansvaret verksemdene har, mellom anna informasjon om brot på personopplysningstryggleiken"@nn ;
+    skos:altLabel "Personvern"@nb,
+        "Personvern"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Data protection and processing of personal data"@en,
+        "Personvern og behandling av personopplysninger"@nb,
+        "Personvern og behandling av personopplysningar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:060011 a skos:Concept ;
     xkos:inclusionNote "allemannsretten, ferdselsrett, opphold i utmark"@nb,
         "allemannsretten, ferdselsrett, opphald i utmark"@nn ;
@@ -2305,10 +2318,10 @@ los:100044 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100045 a skos:Concept ;
-    xkos:exclusionNote "Feil og kapasitetsproblem i selve kommunikasjonsnettet hører til Infrastruktur når det ikke er en sikkerhetshendelse."@nb,
-        "Feil og kapasitetsproblem i sjølve kommunikasjonsnettet høyrer til Infrastruktur når det ikkje er ei tryggleikshending."@nn ;
-    xkos:inclusionNote "uautorisert tilgang, datainnbrudd, tap av data, kompromittert konto, sikkerhetsbrudd og digital hendelse"@nb,
-        "uautorisert tilgang, datainnbrot, tap av data, kompromittert konto, tryggleiksbrot og digital hending"@nn ;
+    xkos:exclusionNote "Feil og kapasitetsproblemer som bare gjelder det fysiske nettet, hører under «Digital infrastruktur». Når ressursen også beskriver hvordan feilen rammer en digital tjeneste, kan den merkes med begge temaene."@nb,
+        "Feil og kapasitetsproblem som berre gjeld det fysiske nettet, høyrer under «Digital infrastruktur». Når ressursen òg beskriv korleis feilen rammar ei digital teneste, kan han merkjast med begge temaa."@nn ;
+    xkos:inclusionNote "Hendelser som rammer tilgjengelighet, integritet eller konfidensialitet for informasjon eller digitale tjenester, blant annet driftsavbrudd etter feil, tap av data og uautorisert tilgang."@nb,
+        "Hendingar som rammar tilgjenge, integritet eller konfidensialitet for informasjon eller digitale tenester, mellom anna driftsavbrot etter feil, tap av data og uautorisert tilgang."@nn ;
     skos:broader los:100010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Digital security incident"@en,
@@ -2319,8 +2332,8 @@ los:100045 a skos:Concept ;
 los:100046 a skos:Concept ;
     xkos:exclusionNote "Vanlig digital svindel uten beredskaps- eller sikkerhetshendelse kan høre til andre tema."@nb,
         "Vanleg digital svindel utan beredskaps- eller tryggleikshending kan høyre til andre tema."@nn ;
-    xkos:inclusionNote "løsepengevirus, virus, skadevare, tjenestenektangrep, phishing, digital sabotasje og kompromittering"@nb,
-        "løysepengevirus, virus, skadevare, tenestenektangrep, phishing, digital sabotasje og kompromittering"@nn ;
+    xkos:inclusionNote "Tilsiktede angrep mot digitale systemer og tjenester, blant annet tjenestenektangrep, digital sabotasje og angrep med skadevare."@nb,
+        "Tilsikta angrep mot digitale system og tenester, mellom anna tenestenektangrep, digital sabotasje og angrep med skadevare."@nn ;
     skos:broader los:100010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Cyberattack and malware"@en,
@@ -2329,8 +2342,8 @@ los:100046 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100047 a skos:Concept ;
-    xkos:exclusionNote "Melding om brudd på personopplysningssikkerheten må avgrenses mot temaet der personvern plasseres."@nb,
-        "Melding om brot på personopplysningstryggleiken må avgrensast mot temaet der personvern blir plassert."@nn ;
+    xkos:exclusionNote "Melding om brudd på personopplysningssikkerheten som bare gjelder papirdokumenter, hører under «Personvern og behandling av personopplysninger»."@nb,
+        "Melding om brot på personopplysningstryggleiken som berre gjeld papirdokument, høyrer under «Personvern og behandling av personopplysningar»."@nn ;
     xkos:inclusionNote "varsling av dataangrep, rapportering av sikkerhetsbrudd, melding om digital hendelse og avviksmelding"@nb,
         "varsling av dataangrep, rapportering av tryggleiksbrot, melding om digital hending og avviksmelding"@nn ;
     skos:broader los:100010 ;
@@ -2341,10 +2354,10 @@ los:100047 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100048 a skos:Concept ;
-    xkos:exclusionNote "Nett, datasenter, mobilnett og bredbåndsinfrastruktur hører til Infrastruktur. Dette begrepet gjelder beredskap for tjenestene og systemene."@nb,
-        "Nett, datasenter, mobilnett og breibandsinfrastruktur høyrer til Infrastruktur. Dette begrepet gjeld beredskap for tenestene og systema."@nn ;
-    xkos:inclusionNote "beredskapsplan for digitale tjenester, reserveordning, alternativ kommunikasjonskanal, øvelse og prioritering av kritiske systemer"@nb,
-        "beredskapsplan for digitale tenester, reserveordning, alternativ kommunikasjonskanal, øving og prioritering av kritiske system"@nn ;
+    xkos:exclusionNote "Utbygging og ordinær drift av nett og datasentre hører under «Digital infrastruktur». En plan som også beskriver hvordan virksomheten skal opprettholde kritiske funksjoner ved nettutfall, kan merkes med begge temaene."@nb,
+        "Utbygging og ordinær drift av nett og datasenter høyrer under «Digital infrastruktur». Ein plan som òg beskriv korleis verksemda skal halde kritiske funksjonar i gang ved nettutfall, kan merkjast med begge temaa."@nn ;
+    xkos:inclusionNote "Virksomheters planer, øvelser og tiltak for å opprettholde kritiske funksjoner når digitale tjenester svikter, blant annet reserveordninger og alternative kommunikasjonskanaler."@nb,
+        "Planar, øvingar og tiltak i verksemder for å halde kritiske funksjonar i gang når digitale tenester sviktar, mellom anna reserveordningar og alternative kommunikasjonskanalar."@nn ;
     skos:broader los:100010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Digital preparedness and continuity"@en,
@@ -2353,10 +2366,10 @@ los:100048 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100049 a skos:Concept ;
-    xkos:exclusionNote "Reparasjon eller utskifting av fysisk digital infrastruktur hører til Infrastruktur."@nb,
-        "Reparasjon eller utskifting av fysisk digital infrastruktur høyrer til Infrastruktur."@nn ;
-    xkos:inclusionNote "gjenoppretting av systemer, sikkerhetskopi, reservekopi, tilbakeføring av data og normalisering etter dataangrep"@nb,
-        "gjenoppretting av system, tryggleikskopi, reservekopi, tilbakeføring av data og normalisering etter dataangrep"@nn ;
+    xkos:exclusionNote "Reparasjon og utskifting av fysisk nettutstyr hører under «Digital infrastruktur». Ressurser som også beskriver gjenoppretting av data, systemer eller tjenester, kan merkes med begge temaene."@nb,
+        "Reparasjon og utskifting av fysisk nettutstyr høyrer under «Digital infrastruktur». Ressursar som òg beskriv gjenoppretting av data, system eller tenester, kan merkjast med begge temaa."@nn ;
+    xkos:inclusionNote "Gjenoppretting av data, systemer og tjenester etter angrep, feil eller uhell, blant annet tilbakeføring fra sikkerhetskopi og gjenopptakelse av normal drift."@nb,
+        "Gjenoppretting av data, system og tenester etter angrep, feil eller uhell, mellom anna tilbakeføring frå tryggleikskopiar og oppattaking av normal drift."@nn ;
     skos:broader los:100010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Recovery after digital incidents"@en,
@@ -2365,10 +2378,10 @@ los:100049 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100050 a skos:Concept ;
-    xkos:exclusionNote "Generell egenberedskap for mat, vann, varme og strømbrudd hører til Egenberedskap. Utbygging og drift av nettene hører til Infrastruktur."@nb,
-        "Generell eigenberedskap for mat, vatn, varme og straumbrot høyrer til Eigenberedskap. Utbygging og drift av netta høyrer til Infrastruktur."@nn ;
-    xkos:inclusionNote "alternative betalingsmåter, lagring av viktig informasjon, tilgang til informasjon ved bortfall av mobilnett og internett, reserve for elektronisk identifikasjon"@nb,
-        "alternative betalingsmåtar, lagring av viktig informasjon, tilgang til informasjon ved bortfall av mobilnett og internett, reserve for elektronisk identifikasjon"@nn ;
+    xkos:exclusionNote "Generelle råd om mat, vann, varme og strømbrudd hører under «Egenberedskap». Utbygging og drift av nettene hører under «Digital infrastruktur»."@nb,
+        "Generelle råd om mat, vatn, varme og straumbrot høyrer under «Eigenberedskap». Utbygging og drift av netta høyrer under «Digital infrastruktur»."@nn ;
+    xkos:inclusionNote "Forberedelser den enkelte eller husstanden kan gjøre for å klare seg når digitale tjenester faller bort, blant annet å ha alternative betalingsmåter og viktig informasjon tilgjengelig uten nett."@nb,
+        "Førebuingar den enkelte eller husstanden kan gjere for å klare seg når digitale tenester fell bort, mellom anna å ha alternative betalingsmåtar og viktig informasjon tilgjengeleg utan nett."@nn ;
     skos:broader los:100010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Personal digital preparedness"@en,
@@ -3969,11 +3982,13 @@ los:040046 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040047 a skos:Concept ;
+    xkos:inclusionNote "vern av pasientens opplysninger, helsepersonells taushetsplikt og når opplysninger om pasienten kan deles, blant annet med pårørende"@nb,
+        "vern av opplysningane om pasienten, teieplikta til helsepersonell og når opplysningar om pasienten kan delast, mellom anna med pårørande"@nn ;
     skos:broader los:040008 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Confidentiality and privacy"@en,
-        "Taushetsplikt og personvern"@nb,
-        "Teieplikt og personvern"@nn ;
+    skos:prefLabel "Confidentiality and privacy in healthcare"@en,
+        "Taushetsplikt og personvern i helsetjenesten"@nb,
+        "Teieplikt og personvern i helsetenesta"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040048 a skos:Concept ;
@@ -6233,9 +6248,9 @@ los:050021 a skos:Concept ;
         "opplysningar i Folkeregisteret, retting av personopplysningar, innsyn i eigne registrerte opplysningar, historiske personopplysningar"@nn ;
     skos:broader los:050002 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Registered personal data"@en,
-        "Registrerte personopplysninger"@nb,
-        "Registrerte personopplysningar"@nn ;
+    skos:prefLabel "Personal data in the National Population Register"@en,
+        "Personopplysninger i Folkeregisteret"@nb,
+        "Personopplysningar i Folkeregisteret"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060009 a skos:Concept ;
@@ -8231,23 +8246,6 @@ los:040008 a skos:Concept ;
         "Pasientrettar"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050002,
-        los:050003,
-        los:050004,
-        los:050005,
-        los:050006,
-        los:050007,
-        los:050008,
-        los:050029 ;
-    skos:prefLabel "Personal status and citizenship"@en,
-        "Innbygger"@nb,
-        "Innbyggjar"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
-    euvoc:status concept-status:CURRENT .
-
 los:050022 a skos:Concept ;
     xkos:inclusionNote "attester og utskrifter fra Folkeregisteret"@nb,
         "attestar og utskrifter frå Folkeregisteret"@nn ;
@@ -8317,10 +8315,10 @@ los:070001 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:100010 a skos:Concept ;
-    xkos:exclusionNote "Utbygging, kapasitet og ordinær teknisk drift av elektroniske kommunikasjonsnett, mobilnett, bredbåndsnett, datasenter og annen digital infrastruktur hører til Infrastruktur."@nb,
-        "Utbygging, kapasitet og ordinær teknisk drift av elektroniske kommunikasjonsnett, mobilnett, breibandsnett, datasenter og annan digital infrastruktur høyrer til Infrastruktur."@nn ;
-    xkos:inclusionNote "forebygging, håndtering og gjenoppretting ved digitale sikkerhetshendelser, dataangrep, skadevare og bortfall av digitale tjenester"@nb,
-        "førebygging, handtering og gjenoppretting ved digitale tryggleikshendingar, dataangrep, skadevare og bortfall av digitale tenester"@nn ;
+    xkos:exclusionNote "Utbygging, kapasitet og ordinær drift av nett og datasentre hører under «Digital infrastruktur». Ressurser som også handler om sikkerheten eller beredskapen for digitale tjenester, kan merkes med begge temaene."@nb,
+        "Utbygging, kapasitet og ordinær drift av nett og datasenter høyrer under «Digital infrastruktur». Ressursar som òg handlar om tryggleiken eller beredskapen for digitale tenester, kan merkjast med begge temaa."@nn ;
+    xkos:inclusionNote "Forebygging, oppdagelse og håndtering av digitale sikkerhetshendelser, samt gjenoppretting etter slike hendelser. Hendelsene kan skyldes tilsiktede handlinger, feil eller uhell."@nb,
+        "Førebygging, oppdaging og handtering av digitale tryggleikshendingar, og gjenoppretting etter slike hendingar. Hendingane kan kome av tilsikta handlingar, feil eller uhell."@nn ;
     skos:altLabel "Cybersikkerhet"@nb,
         "Cybertryggleik"@nn ;
     skos:broader los:100001 ;
@@ -8403,6 +8401,24 @@ los:030017 a skos:Concept ;
     skos:prefLabel "Child welfare"@en,
         "Barnevern"@nb,
         "Barnevern"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050002,
+        los:050003,
+        los:050004,
+        los:050005,
+        los:050006,
+        los:050007,
+        los:050008,
+        los:050029,
+        los:050035 ;
+    skos:prefLabel "Personal status and citizenship"@en,
+        "Innbygger"@nb,
+        "Innbyggjar"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
     euvoc:status concept-status:CURRENT .
 
 los:070006 a skos:Concept ;
