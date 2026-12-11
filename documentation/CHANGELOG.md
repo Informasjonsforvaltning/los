@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Registrering i Merverdiavgiftsregisteret» og «Mva-melding» har fått presiserte merknader og søkeord på bokmål og nynorsk. «Avgiftspliktig omsetning» omfatter også omsetning med nullsats. Bruk «Merverdiavgift» for ressurser om unntak. [#666](https://github.com/Informasjonsforvaltning/los/issues/666)
 - «Omfatter» for «Toll» (`110006`) er presisert på bokmål og nynorsk. Veiledning om tolldeklarering merkes med «Toll». Veiledning om rapportering av innførselsmerverdiavgift i mva-meldingen merkes med «Mva-melding». [#682](https://github.com/Informasjonsforvaltning/los/issues/682)
 - «Omfatter ikke» for «Eiendomsskatt» (`110004`) og «Dokumentavgift» (`110017`) skiller kommunal eiendomsskatt fra dokumentavgift ved tinglysing av dokument som overfører hjemmel til fast eiendom. Merknadene er oppdatert på bokmål og nynorsk. [#681](https://github.com/Informasjonsforvaltning/los/issues/681)
 - «Kontonummer» (`050029`) heter nå «Konto for offentlige utbetalinger» og ligger direkte under «Innbygger». Det gamle navnet er søkeord. Temaet er direkte medlem i «Ny i Norge», «Dødsfall og arv» og «Starte og drive en bedrift». Oppslagstabellen foreslår EUs «Forvaltning og offentlig sektor» (`GOVE`). [#679](https://github.com/Informasjonsforvaltning/los/issues/679)

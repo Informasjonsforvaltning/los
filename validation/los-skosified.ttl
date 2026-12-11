@@ -5066,28 +5066,32 @@ los:110017 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:110024 a skos:Concept ;
-    xkos:inclusionNote "registrering i Merverdiavgiftsregisteret"@nb,
-        "registrering i Merverdiavgiftsregisteret"@nn ;
+    xkos:inclusionNote "Vilkår for registrering, søknad om registrering eller forhåndsregistrering, endring av registreringen og sletting fra Merverdiavgiftsregisteret."@nb,
+        "Vilkår for registrering, søknad om registrering eller førehandsregistrering, endring av registreringa og sletting frå Meirverdiavgiftsregisteret."@nn ;
+    skos:altLabel "Mva-registrering"@nb,
+        "Mva-registrering"@nn ;
     skos:broader los:110007 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "VAT registration"@en,
-        "MVA-registrering"@nb,
-        "MVA-registrering"@nn ;
+        "Registrering i Merverdiavgiftsregisteret"@nb,
+        "Registrering i Meirverdiavgiftsregisteret"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:110025 a skos:Concept ;
-    xkos:inclusionNote "levering av mva-melding"@nb,
-        "levering av mva-melding"@nn ;
+    xkos:inclusionNote "Utfylling, levering og endring av mva-meldingen, blant annet rapportering av inngående og utgående merverdiavgift for en periode."@nb,
+        "Utfylling, levering og endring av mva-meldinga, mellom anna rapportering av inngåande og utgåande meirverdiavgift for ein periode."@nn ;
+    skos:altLabel "Skattemelding for merverdiavgift"@nb,
+        "Skattemelding for meirverdiavgift"@nn ;
     skos:broader los:110007 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "VAT return"@en,
-        "MVA-melding"@nb,
-        "MVA-melding"@nn ;
+        "Mva-melding"@nb,
+        "Mva-melding"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:110026 a skos:Concept ;
-    xkos:inclusionNote "avgiftspliktig omsetning, fritak og unntak"@nb,
-        "avgiftspliktig omsetning, fritak og unntak"@nn ;
+    xkos:inclusionNote "Omsetning av varer og tjenester som det skal beregnes merverdiavgift av, og omsetning som er fritatt med nullsats."@nb,
+        "Omsetning av varer og tenester som det skal reknast meirverdiavgift av, og omsetning som er friteken med nullsats."@nn ;
     skos:broader los:110007 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Taxable turnover"@en,
