@@ -559,6 +559,39 @@ los:020022 a skos:Concept ;
         "Teieplikt i offentleg forvaltning"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:020024 a skos:Concept ;
+    xkos:inclusionNote "Utarbeiding og behandling av lovforslag, fra høring til vedtak om å innføre, endre eller oppheve lover."@nb,
+        "Utarbeiding og behandling av lovforslag, frå høyring til vedtak om å innføre, endre eller oppheve lover."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Legislation"@en,
+        "Lovgivning"@nb,
+        "Lovgjeving"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020025 a skos:Concept ;
+    xkos:inclusionNote "Stortingets kontroll med hvordan regjeringen ivaretar sitt ansvar og følger opp lover og stortingsvedtak, blant annet gjennom kontrollsaker og kontrollhøringer."@nb,
+        "Stortingets kontroll med korleis regjeringa tek vare på ansvaret sitt og følgjer opp lover og stortingsvedtak, mellom anna gjennom kontrollsaker og kontrollhøyringar."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Parliamentary scrutiny"@en,
+        "Parlamentarisk kontroll"@nb,
+        "Parlamentarisk kontroll"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020026 a skos:Concept ;
+    xkos:inclusionNote "Utarbeiding, politisk behandling og vedtak om offentlige budsjetter og bevilgninger, blant annet statsbudsjettet, fylkeskommunale budsjetter og kommunebudsjetter."@nb,
+        "Utarbeiding, politisk behandling og vedtak om offentlege budsjett og løyvingar, mellom anna statsbudsjettet, fylkeskommunale budsjett og kommunebudsjett."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Public budgets and appropriations"@en,
+        "Offentlige budsjetter og bevilgninger"@nb,
+        "Offentlege budsjett og løyvingar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:030016 a skos:Concept ;
     xkos:inclusionNote "familierådgivning, parterapi, foreldreveiledning, mekling ved samlivsbrudd, hjelp ved konflikter i familien"@nb,
         "familierådgiving, parterapi, foreldrerettleiing, mekling ved samlivsbrot, hjelp ved konfliktar i familien"@nn ;
@@ -8190,22 +8223,6 @@ los:150017 a skos:Concept ;
         "Drikkevassinfrastruktur"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:020001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:020002,
-        los:020003,
-        los:020004,
-        los:020005,
-        los:020006,
-        los:020020,
-        los:020021,
-        los:020023 ;
-    skos:prefLabel "Democracy and governance"@en,
-        "Demokrati og styresett"@nb,
-        "Demokrati og styresett"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:040003 a skos:Concept ;
     skos:broader los:040001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -8558,6 +8575,25 @@ los:150001 a skos:Concept ;
         "Infrastruktur"@nb,
         "Infrastruktur"@nn ;
     skos:related los:150002 ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:020001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:020002,
+        los:020003,
+        los:020004,
+        los:020005,
+        los:020006,
+        los:020020,
+        los:020021,
+        los:020023,
+        los:020024,
+        los:020025,
+        los:020026 ;
+    skos:prefLabel "Democracy and governance"@en,
+        "Demokrati og styresett"@nb,
+        "Demokrati og styresett"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
