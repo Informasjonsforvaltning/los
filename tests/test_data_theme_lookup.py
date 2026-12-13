@@ -29,7 +29,7 @@ class DataThemeLookupTest(unittest.TestCase):
                 "020023", "020024", "020025", "020026",
                 "050002", "050029", "110011", "110022", "110015",
             ),
-            "SOCI": ("010003", "030003"),
+            "SOCI": ("010003", "030003", "030017"),
             "JUST": ("050008", "050035"),
             "ECON": ("110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),
@@ -52,6 +52,20 @@ class DataThemeLookupTest(unittest.TestCase):
                 with self.subTest(code=code):
                     self.assertEqual(self.suggestions(code), {(str(EU[theme]), source)})
                     self.assertNotIn((LOS[code], SKOS.broadMatch, EU[theme]), self.graph)
+
+    def test_child_welfare_suggestions(self):
+        parent = LOS["030017"]
+        descendants = set(self.graph.transitive_subjects(SKOS.broader, parent)) - {parent}
+        self.assertIn(LOS["030037"], descendants)  # Barnevernsinstitusjon
+        for topic in descendants:
+            code = str(topic).removeprefix(str(LOS))
+            with self.subTest(code=code):
+                self.assertEqual(self.suggestions(code), {(str(EU.SOCI), "030017")})
+                self.assertNotIn((topic, SKOS.broadMatch, EU.SOCI), self.graph)
+
+    def test_individual_plan_has_no_fixed_data_theme(self):
+        self.assertIn((LOS["050036"], SKOS.broader, LOS["050001"]), self.graph)
+        self.assertEqual(self.suggestions("050036"), set())
 
     def test_no_automatic_suggestion_via_samliv_or_se_ogsaa(self):
         self.assertIn((LOS["030036"], SKOS.broader, LOS["030009"]), self.graph)

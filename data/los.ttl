@@ -205,6 +205,7 @@ los:003 a skos:Collection ;
         los:020018,
         los:020019,
         los:020023,
+        los:030017,
         los:040001,
         los:040003,
         los:040008,
@@ -625,6 +626,16 @@ los:030036 a skos:Concept ;
         "Prøvingsattest for ekteskap"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:030037 a skos:Concept ;
+    xkos:inclusionNote "Tilbud om plass og opphold i barnevernsinstitusjon, blant annet omsorg, behandling og akuttplassering i institusjon."@nb,
+        "Tilbod om plass og opphald i barnevernsinstitusjon, mellom anna omsorg, behandling og akuttplassering i institusjon."@nn ;
+    skos:broader los:030017 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Child welfare institution"@en,
+        "Barnevernsinstitusjon"@nb,
+        "Barnevernsinstitusjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:040015 a skos:Concept ;
     skos:broader los:040002 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -1019,6 +1030,18 @@ los:050035 a skos:Concept ;
     skos:prefLabel "Data protection and processing of personal data"@en,
         "Personvern og behandling av personopplysninger"@nb,
         "Personvern og behandling av personopplysningar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050036 a skos:Concept ;
+    xkos:inclusionNote "Utarbeiding og oppfølging av en felles plan sammen med en person som trenger langvarige og koordinerte velferdstjenester. Planen beskriver personens mål, hvem som har ansvar for hva, og hvordan tjenestene skal samarbeide."@nb,
+        "Utarbeiding og oppfølging av ein felles plan saman med ein person som treng langvarige og koordinerte velferdstenester. Planen skildrar måla til personen, kven som har ansvar for kva, og korleis tenestene skal samarbeide."@nn ;
+    skos:altLabel "Individuell plan"@nb,
+        "Individuell plan"@nn ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Individual plan for welfare services"@en,
+        "Individuell plan for velferdstjenester"@nb,
+        "Individuell plan for velferdstenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060011 a skos:Concept ;
@@ -3873,11 +3896,13 @@ los:030027 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:030029 a skos:Concept ;
+    xkos:inclusionNote "Å melde bekymring for hvordan et barn har det, og barnevernstjenestens mottak og vurdering av meldingen. Både privatpersoner og fagpersoner kan melde."@nb,
+        "Å melde frå om uro for korleis eit barn har det, og korleis barnevernstenesta tek imot og vurderer meldinga. Både privatpersonar og fagpersonar kan melde frå."@nn ;
     skos:broader los:030017 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Child welfare concern report"@en,
-        "Bekymringsmelding"@nb,
-        "Bekymringsmelding"@nn ;
+        "Bekymringsmelding til barnevernet"@nb,
+        "Bekymringsmelding til barnevernet"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030030 a skos:Concept ;
@@ -3891,11 +3916,15 @@ los:030030 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:030031 a skos:Concept ;
+    xkos:inclusionNote "Tiltak fra barnevernet som støtter barnet eller familien, i eller utenfor hjemmet. Eksempler er foreldreveiledning, besøkshjem og opphold i fosterhjem eller institusjon når oppholdet gis som hjelpetiltak."@nb,
+        "Tiltak frå barnevernet som støttar barnet eller familien, i eller utanfor heimen. Døme er foreldrerettleiing, besøksheim og opphald i fosterheim eller institusjon når opphaldet blir gitt som hjelpetiltak."@nn ;
+    skos:altLabel "Hjelpetiltak"@nb,
+        "Hjelpetiltak"@nn ;
     skos:broader los:030017 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Child welfare support measures"@en,
-        "Hjelpetiltak"@nb,
-        "Hjelpetiltak"@nn ;
+        "Hjelpetiltak i barnevernet"@nb,
+        "Hjelpetiltak i barnevernet"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030032 a skos:Concept ;
@@ -3915,11 +3944,15 @@ los:030033 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:030034 a skos:Concept ;
+    xkos:inclusionNote "Barnevernets hjelp når et barn trenger umiddelbar omsorg eller beskyttelse, blant annet akuttplassering i beredskapshjem eller institusjon og vedtakene som ligger til grunn."@nb,
+        "Hjelp frå barnevernet når eit barn treng omsorg eller vern med ein gong, mellom anna akuttplassering i beredskapsheim eller institusjon og vedtaka som ligg til grunn."@nn ;
+    skos:altLabel "Akuttvedtak i barnevernet"@nb,
+        "Akuttvedtak i barnevernet"@nn ;
     skos:broader los:030017 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Emergency care order"@en,
-        "Akuttvedtak"@nb,
-        "Akuttvedtak"@nn ;
+    skos:prefLabel "Emergency measures in child welfare"@en,
+        "Akuttiltak i barnevernet"@nb,
+        "Akuttiltak i barnevernet"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030035 a skos:Concept ;
@@ -4320,8 +4353,8 @@ los:050027 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:050028 a skos:Concept ;
-    xkos:inclusionNote "heltidsprogram for nyankomne innvandrere, samfunnskunnskap, kvalifisering, individuell plan"@nb,
-        "heiltidsprogram for nykomne innvandrarar, samfunnskunnskap, kvalifisering, individuell plan"@nn ;
+    xkos:inclusionNote "heltidsprogram for nyankomne innvandrere, samfunnskunnskap, kvalifisering, integreringsplan for deltakere i introduksjonsprogrammet"@nb,
+        "heiltidsprogram for nykomne innvandrarar, samfunnskunnskap, kvalifisering, integreringsplan for deltakarar i introduksjonsprogrammet"@nn ;
     skos:broader los:050003 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Introduction programme for immigrants"@en,
@@ -8478,40 +8511,6 @@ los:150065 a skos:Concept ;
         "Overvassinfrastruktur"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:030017 a skos:Concept ;
-    skos:broader los:030001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:030018,
-        los:030029,
-        los:030030,
-        los:030031,
-        los:030032,
-        los:030033,
-        los:030034,
-        los:030035 ;
-    skos:prefLabel "Child welfare"@en,
-        "Barnevern"@nb,
-        "Barnevern"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:050001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050002,
-        los:050003,
-        los:050004,
-        los:050005,
-        los:050006,
-        los:050007,
-        los:050008,
-        los:050029,
-        los:050035 ;
-    skos:prefLabel "Personal status and citizenship"@en,
-        "Innbygger"@nb,
-        "Innbyggjar"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
-    euvoc:status concept-status:CURRENT .
-
 los:070006 a skos:Concept ;
     skos:altLabel "Vær og klima"@nb,
         "Vêr og klima"@nn ;
@@ -8605,6 +8604,25 @@ los:010001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
+los:050001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050002,
+        los:050003,
+        los:050004,
+        los:050005,
+        los:050006,
+        los:050007,
+        los:050008,
+        los:050029,
+        los:050035,
+        los:050036 ;
+    skos:prefLabel "Personal status and citizenship"@en,
+        "Innbygger"@nb,
+        "Innbyggjar"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
+    euvoc:status concept-status:CURRENT .
+
 los:130003 a skos:Concept ;
     xkos:exclusionNote "Skinnegående kjøretøy hører til Jernbanetrafikk. Fartøy hører til Sjøfart. Luftfartøy hører til Luftfart."@nb,
         "Skinnegåande køyretøy høyrer til Jernbanetrafikk. Fartøy høyrer til Sjøfart. Luftfartøy høyrer til Luftfart."@nn ;
@@ -8664,6 +8682,24 @@ los:020001 a skos:Concept ;
         "Demokrati og styresett"@nb,
         "Demokrati og styresett"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:030017 a skos:Concept ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    skos:broader los:030001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:030018,
+        los:030029,
+        los:030030,
+        los:030031,
+        los:030032,
+        los:030033,
+        los:030034,
+        los:030035,
+        los:030037 ;
+    skos:prefLabel "Child welfare"@en,
+        "Barnevern"@nb,
+        "Barnevern"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;
