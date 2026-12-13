@@ -1896,10 +1896,10 @@ los:080076 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:080077 a skos:Concept ;
-    xkos:exclusionNote "Tekniske hjelpemidler og praktisk tilrettelegging hører til Fysisk og teknisk tilrettelegging."@nb,
-        "Tekniske hjelpemiddel og praktisk tilrettelegging høyrer til Fysisk og teknisk tilrettelegging."@nn ;
-    xkos:inclusionNote "rett til opplæring i bruk av alternativ og supplerende kommunikasjon, kommunikasjonsformer og symbolsystem"@nb,
-        "rett til opplæring i bruk av alternativ og supplerande kommunikasjon, kommunikasjonsformer og symbolsystem"@nn ;
+    xkos:exclusionNote "Plassering, montering og teknisk tilpasning av utstyr for den enkelte eleven hører under «Fysisk og teknisk tilrettelegging»."@nb,
+        "Plassering, montering og teknisk tilpassing av utstyr for den enkelte eleven høyrer under «Fysisk og teknisk tilrettelegging»."@nn ;
+    xkos:inclusionNote "Bruk av og opplæring i kommunikasjonsformer og kommunikasjonsmidler som støtter eller erstatter tale i opplæringen, blant annet tegn, grafiske symboler og talemaskiner."@nb,
+        "Bruk av og opplæring i kommunikasjonsformer og kommunikasjonsmiddel som støttar eller erstattar tale i opplæringa, mellom anna teikn, grafiske symbol og talemaskiner."@nn ;
     skos:altLabel "ASK"@nb,
         "ASK"@nn ;
     skos:broader los:080014 ;
@@ -5046,10 +5046,10 @@ los:080066 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:080067 a skos:Concept ;
-    xkos:exclusionNote "Opplæring i alternativ og supplerende kommunikasjon som språklig rett hører til Språk- og kommunikasjonsopplæring."@nb,
-        "Opplæring i alternativ og supplerande kommunikasjon som språkleg rett høyrer til Språk- og kommunikasjonsopplæring."@nn ;
-    xkos:inclusionNote "tekniske hjelpemidler, universell utforming, alternativ og supplerende kommunikasjon som tilrettelegging"@nb,
-        "tekniske hjelpemiddel, universell utforming, alternativ og supplerande kommunikasjon som tilrettelegging"@nn ;
+    xkos:exclusionNote "Bruk av og opplæring i kommunikasjonsformer og kommunikasjonsmidler som støtter eller erstatter tale, hører under «Alternativ og supplerende kommunikasjon»."@nb,
+        "Bruk av og opplæring i kommunikasjonsformer og kommunikasjonsmiddel som støttar eller erstattar tale, høyrer under «Alternativ og supplerande kommunikasjon»."@nn ;
+    xkos:inclusionNote "Tilpasning av lokaler, arbeidsplass og utstyr til den enkeltes behov i opplæringen, blant annet plassering, montering og teknisk tilpasning av hjelpemidler."@nb,
+        "Tilpassing av lokale, arbeidsplass og utstyr etter behova til kvar enkelt i opplæringa, mellom anna plassering, montering og teknisk tilpassing av hjelpemiddel."@nn ;
     skos:broader los:080013 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Physical and technical accommodation"@en,
