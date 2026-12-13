@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Omfatter» for «Bioteknologi i jordbruket» (`140037`) og «Medisinsk bioteknologi» (`040084`) nevner nå CRISPR som eksempel på genredigering. [#657](https://github.com/Informasjonsforvaltning/los/issues/657)
 - «Bekymringsmelding til barnevernet» (`030029`), «Hjelpetiltak i barnevernet» (`030031`) og «Akuttiltak i barnevernet» (`030034`) har fått mer presise navn og merknader. «Barnevernsinstitusjon» (`030037`) er nytt tema ved siden av «Fosterhjem». Et datasett om akuttplasseringer i barnevernsinstitusjon kan merkes med både «Akuttiltak i barnevernet» og «Barnevernsinstitusjon». [#658](https://github.com/Informasjonsforvaltning/los/issues/658)
 - «Barnevern» (`030017`) er nå direkte medlem i både «Stat» og «Kommune». Oppslagstabellen foreslår EUs «Befolkning og samfunn» (`SOCI`) for «Barnevern» og alle undertemaene. [#658](https://github.com/Informasjonsforvaltning/los/issues/658) · [#474](https://github.com/Informasjonsforvaltning/los/issues/474)
 - «Individuell plan for velferdstjenester» (`050036`) er nytt tema under «Innbygger», med «Individuell plan» som søkeord. Utgiveren velger EU-tema ut fra innholdet i datasettet. «Introduksjonsprogram for innvandrere» (`050028`) bruker nå «integreringsplan» i «Omfatter». [#658](https://github.com/Informasjonsforvaltning/los/issues/658)
