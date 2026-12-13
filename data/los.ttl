@@ -5516,13 +5516,19 @@ los:120039 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:120040 a skos:Concept ;
-    xkos:inclusionNote "søknad, vilkår, inntektsgrense, formuesgrense og omgjøring av lån til stipend"@nb,
-        "søknad, vilkår, inntektsgrense, formuesgrense og omgjering av lån til stipend"@nn ;
+    xkos:exclusionNote "Stipend til kunstnerisk arbeid hører under «Tilskudd til kultur»."@nb,
+        "Stipend til kunstnarleg arbeid høyrer under «Tilskot til kultur»."@nn ;
+    xkos:inclusionNote "Stipend som skal gjøre det mulig å ta eller gjennomføre utdanning, blant annet borteboerstipend. Omfatter søknad og vilkår, inntekts- og formuesgrenser der de gjelder, og omgjøring av utdanningslån til stipend."@nb,
+        "Stipend som skal gjere det mogleg å ta eller gjennomføre utdanning, mellom anna bortebuarstipend. Omfattar søknad og vilkår, inntekts- og formuesgrenser der dei gjeld, og omgjering av utdanningslån til stipend."@nn ;
+    skos:altLabel "Stipend"@nb,
+        "Studiestipend"@nb,
+        "Stipend"@nn,
+        "Studiestipend"@nn ;
     skos:broader los:120015 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Student grant"@en,
-        "Stipend"@nb,
-        "Stipend"@nn ;
+        "Utdanningsstipend"@nb,
+        "Utdanningsstipend"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:120041 a skos:Concept ;
@@ -6898,9 +6904,13 @@ los:140029 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:140034 a skos:Concept ;
-    xkos:inclusionNote "støtte til lag og foreninger, driftstilskudd, aktivitetstilskudd og momskompensasjon"@nb,
-        "støtte til lag og foreiningar, driftstilskot, aktivitetstilskot og momskompensasjon"@nn ;
-    skos:altLabel "Tilskuddsordninger for frivillig og ideell virksomhet"@nb,
+    xkos:exclusionNote "Støtte fra ordninger med uttrykkelig kunst- eller kulturformål hører under «Tilskudd til kultur»."@nb,
+        "Støtte frå ordningar med eit uttrykkeleg kunst- eller kulturformål høyrer under «Tilskot til kultur»."@nn ;
+    xkos:inclusionNote "Generelle ordninger som støtter drift og aktivitet i frivillige og ideelle organisasjoner, blant annet grunnstøtte og momskompensasjon."@nb,
+        "Generelle ordningar som støttar drift og aktivitet i frivillige og ideelle organisasjonar, mellom anna grunnstøtte og momskompensasjon."@nn ;
+    skos:altLabel "Støtte til lag og foreninger"@nb,
+        "Tilskuddsordninger for frivillig og ideell virksomhet"@nb,
+        "Støtte til lag og foreiningar"@nn,
         "Tilskotsordningar for frivillig og ideell verksemd"@nn ;
     skos:broader los:140007 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7138,8 +7148,16 @@ los:060022 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060038 a skos:Concept ;
+    xkos:exclusionNote "Generell støtte til drift av frivillige og ideelle organisasjoner på tvers av fagområder hører under «Tilskudd til frivillige og ideelle organisasjoner»."@nb,
+        "Generell støtte til drift av frivillige og ideelle organisasjonar på tvers av fagområde høyrer under «Tilskot til frivillige og ideelle organisasjonar»."@nn ;
+    xkos:inclusionNote "Tilskudd og stipend til kunstnerisk arbeid og kulturaktivitet, blant annet kunstnerstipend, tilskudd til arrangementer og kulturprosjekter og driftsstøtte til kulturinstitusjoner og kulturorganisasjoner. Omfatter også investeringstilskudd til kulturbygg, blant annet spillemidler til bygging og ombygging av kulturlokaler."@nb,
+        "Tilskot og stipend til kunstnarleg arbeid og kulturaktivitet, mellom anna kunstnarstipend, tilskot til arrangement og kulturprosjekt og driftsstøtte til kulturinstitusjonar og kulturorganisasjonar. Omfattar òg investeringstilskot til kulturbygg, mellom anna spelemidlar til bygging og ombygging av kulturlokale."@nn ;
     skos:altLabel "Kulturmidler"@nb,
-        "Kulturmidlar"@nn ;
+        "Kulturstøtte"@nb,
+        "Kulturtilskudd"@nb,
+        "Kulturmidlar"@nn,
+        "Kulturstøtte"@nn,
+        "Kulturtilskot"@nn ;
     skos:broader los:060008 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Grants for culture"@en,
