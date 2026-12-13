@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Kulturbygg» (`150050`) har fått en «Omfatter ikke»-merknad på bokmål og nynorsk. Bruk «Kulturbygg» for en beskrivelse av konsertsalen, «Kulturarrangement» for det samlede programmet og «Konsert» for en enkelt konsert. [#654](https://github.com/Informasjonsforvaltning/los/issues/654)
 - «Tilskudd til kultur» (`060038`) og «Kulturarv og kulturminner» (`060022`) er lagt direkte i både «Stat» og «Kommune». «Kulturarv og kulturminner» er fortsatt med i «Fylkeskommune», og «Tilskudd til kultur» er fortsatt med i «Starte og drive en frivillig organisasjon». [#655](https://github.com/Informasjonsforvaltning/los/issues/655)
 - «Forbrukerrettigheter og forbrukervern» (`050037`) er nytt tema under «Innbygger». Bruk «Forbrukerkjøp og avtalevilkår» (`050038`) for blant annet angrerett og reklamasjon til selger. Bruk «Forbrukerklager og tvisteløsning» (`050039`) når en uløst klage går til en klageinstans. En veileder som dekker begge trinnene, kan merkes med begge temaene. Oppslagstabellen foreslår EUs «Justis, rettssystem og offentlig sikkerhet» (`JUST`) for alle tre. [#656](https://github.com/Informasjonsforvaltning/los/issues/656) · [#474](https://github.com/Informasjonsforvaltning/los/issues/474)
 - «Omfatter» for «Bioteknologi i jordbruket» (`140037`) og «Medisinsk bioteknologi» (`040084`) nevner nå CRISPR som eksempel på genredigering. [#657](https://github.com/Informasjonsforvaltning/los/issues/657)

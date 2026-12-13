@@ -3552,6 +3552,8 @@ los:150049 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:150050 a skos:Concept ;
+    xkos:exclusionNote "Program, arrangementer og andre kulturtilbud i bygget hører under det aktuelle kulturtemaet, for eksempel «Kulturarrangement», «Konsert» eller «Forestilling»."@nb,
+        "Program, arrangement og andre kulturtilbod i bygget høyrer under det aktuelle kulturtemaet, til dømes «Kulturarrangement», «Konsert» eller «Framsyning»."@nn ;
     xkos:inclusionNote "kulturhus, konsertsal, teaterbygg"@nb,
         "kulturhus, konsertsal, teaterbygg"@nn ;
     skos:broader los:150048 ;
