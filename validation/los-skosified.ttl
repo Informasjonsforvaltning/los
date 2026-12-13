@@ -5063,6 +5063,10 @@ los:090018 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:090022 a skos:Concept ;
+    xkos:exclusionNote "Overordnede planer for kulturmiljøer og kulturminner hører under «Kulturarv og kulturminner»."@nb,
+        "Overordna planar for kulturmiljø og kulturminne høyrer under «Kulturarv og kulturminne»."@nn ;
+    xkos:inclusionNote "Bygninger med kulturhistorisk verdi, blant annet kartlegging, vern, vedlikehold og istandsetting av slike bygninger."@nb,
+        "Bygningar med kulturhistorisk verdi, mellom anna kartlegging, vern, vedlikehald og istandsetjing av slike bygningar."@nn ;
     skos:altLabel "Vernet og fredet eiendom"@nb,
         "fredet bygning"@nb,
         "Verna og freda eigedom"@nn,
@@ -7024,6 +7028,8 @@ los:060007 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060022 a skos:Concept ;
+    xkos:exclusionNote "Råd om vedlikehold, istandsetting og endring av bygninger med kulturhistorisk verdi hører under «Kulturhistoriske bygninger»."@nb,
+        "Råd om vedlikehald, istandsetjing og endring av bygningar med kulturhistorisk verdi høyrer under «Kulturhistoriske bygningar»."@nn ;
     xkos:inclusionNote "kulturmiljø, lokalhistorie, immateriell kulturarv, vern av kulturminner"@nb,
         "kulturmiljø, lokalhistorie, immateriell kulturarv, vern av kulturminne"@nn ;
     skos:altLabel "Kulturminne"@nb,
