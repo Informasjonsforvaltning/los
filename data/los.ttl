@@ -4532,9 +4532,10 @@ los:060016 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060021 a skos:Concept ;
-    xkos:inclusionNote "museumstilbud, samlinger, formidling"@nb,
-        "museumstilbod, samlingar, formidling"@nn ;
-    skos:broader los:060004 ;
+    xkos:inclusionNote "Museenes innsamling, dokumentasjon, bevaring og formidling av samlinger. Omfatter også publikumstilbud som omvisninger og undervisningsopplegg ved museer."@nb,
+        "Innsamling, dokumentasjon, bevaring og formidling av museumssamlingar. Omfattar òg publikumstilbod som omvisingar og undervisningsopplegg ved museum."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    skos:broader los:060001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Museum"@en,
         "Museum"@nb,
@@ -8702,24 +8703,6 @@ los:010001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:060001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:060002,
-        los:060003,
-        los:060004,
-        los:060005,
-        los:060006,
-        los:060007,
-        los:060008,
-        los:060009,
-        los:060048,
-        los:060051 ;
-    skos:prefLabel "Culture, sports and leisure"@en,
-        "Kultur, idrett og fritid"@nb,
-        "Kultur, idrett og fritid"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:130003 a skos:Concept ;
     xkos:exclusionNote "Skinnegående kjøretøy hører til Jernbanetrafikk. Fartøy hører til Sjøfart. Luftfartøy hører til Luftfart."@nb,
         "Skinnegåande køyretøy høyrer til Jernbanetrafikk. Fartøy høyrer til Sjøfart. Luftfartøy høyrer til Luftfart."@nn ;
@@ -8817,6 +8800,25 @@ los:050001 a skos:Concept ;
         "Innbyggjar"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
+    euvoc:status concept-status:CURRENT .
+
+los:060001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:060002,
+        los:060003,
+        los:060004,
+        los:060005,
+        los:060006,
+        los:060007,
+        los:060008,
+        los:060009,
+        los:060021,
+        los:060048,
+        los:060051 ;
+    skos:prefLabel "Culture, sports and leisure"@en,
+        "Kultur, idrett og fritid"@nb,
+        "Kultur, idrett og fritid"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;
@@ -8925,6 +8927,26 @@ los:050002 a skos:Concept ;
         "Identitet og folkeregistrering"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:060004 a skos:Concept ;
+    skos:broader los:060001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:060015,
+        los:060016,
+        los:060017,
+        los:060018,
+        los:060019,
+        los:060020,
+        los:060022,
+        los:060045,
+        los:060046,
+        los:060047,
+        los:060049,
+        los:060050 ;
+    skos:prefLabel "Culture"@en,
+        "Kultur"@nb,
+        "Kultur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:150003 a skos:Concept ;
     xkos:inclusionNote "veinett, bro, tunnel, parkering, rasteplass, lade- og drivstoffstasjoner for kjøretøy, gatelys og teknisk veiutstyr"@nb,
         "vegnett, bru, tunnel, parkering, rasteplass, lade- og drivstoffstasjonar for køyretøy, gatelys og teknisk vegutstyr"@nn ;
@@ -8943,27 +8965,6 @@ los:150003 a skos:Concept ;
     skos:prefLabel "Road infrastructure"@en,
         "Veginfrastruktur"@nb,
         "Veginfrastruktur"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:060004 a skos:Concept ;
-    skos:broader los:060001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:060015,
-        los:060016,
-        los:060017,
-        los:060018,
-        los:060019,
-        los:060020,
-        los:060021,
-        los:060022,
-        los:060045,
-        los:060046,
-        los:060047,
-        los:060049,
-        los:060050 ;
-    skos:prefLabel "Culture"@en,
-        "Kultur"@nb,
-        "Kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100001 a skos:Concept ;
