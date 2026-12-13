@@ -1,16 +1,16 @@
 Los custom quality report
 =========================
-Source SHA-256: 44efb4a282c6f2c10c7fa208b29c101f161b5817c41c249317a66b3298014fd5
+Source SHA-256: c27b780c6efd319824f9b673d667565d7dfabaddff480140aa1014f0d6d56a8e
 Published graph exactly matches Excel source plus static RDF: yes
-Triples: 8368
-Concepts: 748
+Triples: 8380
+Concepts: 749
 Collections: 10
 Top concepts: 17
-broader relations: 731
+broader relations: 732
 related relations (both directions): 34
-narrower relations: 731
-altLabel values: 542
-inclusionNote values: 1040
+narrower relations: 732
+altLabel values: 543
+inclusionNote values: 1042
 exclusionNote values: 198
 euvoc:comment values: 3
 Missing inverse narrower: 0
@@ -24,5 +24,5 @@ xkos:belongsTo relations: 0
 Theme 14 euvoc:comment values containing 3235: 0
 Mandatory XKOS GUI metadata: present
 Work hierarchy checks: passed
-Skosify triples: 8368
+Skosify triples: 8380
 Skosify graph isomorphic with input: yes
