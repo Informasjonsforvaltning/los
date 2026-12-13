@@ -2,6 +2,9 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Legevakt» (`040090`), «Kommuneoverlegefunksjonen» (`040091`) og «Fengselshelsetjeneste» (`040092`) er nye temaer direkte under «Helse og omsorg». Alle tre er med i «Kommune». «Fengselshelsetjeneste» er også med i «Fylkeskommune» og «Stat». [#660](https://github.com/Informasjonsforvaltning/los/issues/660)
+- «Apotek» (`040054`) er flyttet direkte under «Helse og omsorg» og har gjensidig «Se også» med «Legemidler». Medlemskapet i «Stat» er beholdt. «Apotek» og de tre nye temaene på nivå 2 har direkte kobling til EUs datatema «Helse» (`HEAL`). [#660](https://github.com/Informasjonsforvaltning/los/issues/660)
+- «Hjemmetjenester» skiller mellom helsehjelp og praktisk bistand. «Avlastning» skiller mellom tilbud i og utenfor institusjon. Temaene for pasientens journalinnsyn og forebygging av tobakks- og alkoholskader har fått mer presise navn. [Veiledning for eksisterende merking](#migrering-av-helse--og-omsorgstemaer) · [#660](https://github.com/Informasjonsforvaltning/los/issues/660)
 - «Lovgivning» (`020024`), «Parlamentarisk kontroll» (`020025`) og «Offentlige budsjetter og bevilgninger» (`020026`) er nye temaer direkte under «Demokrati og styresett». Oppslagstabellen foreslår EUs «Forvaltning og offentlig sektor» (`GOVE`) for alle tre. [#661](https://github.com/Informasjonsforvaltning/los/issues/661)
 - «Veginfrastruktur», «Vegnett», «Førerett», «Førerprøve» og «Godkjenning og tilsyn i vegtrafikken» er lagt direkte i samlingen «Stat». «Veginfrastruktur» og «Vegnett» er også direkte medlemmer i «Kommune» og «Fylkeskommune». [#663](https://github.com/Informasjonsforvaltning/los/issues/663)
 - «Personopplysninger i Folkeregisteret» (`050021`) og «Taushetsplikt og personvern i helsetjenesten» (`040047`) har fått navn som viser hvilken sektor de gjelder. Det nye temaet «Personvern og behandling av personopplysninger» (`050035`) ligger under «Innbygger» og har en direkte kobling til EUs datatema «Justis, rettssystem og offentlig sikkerhet» (`JUST`). [#662](https://github.com/Informasjonsforvaltning/los/issues/662)
@@ -30,6 +33,16 @@
 - «Prøvingsattest for ekteskap», «Medisinsk bioteknologi», «Bioteknologi i jordbruket», «Yrkesfiske», «Havbruk», «Dagaktivitetstilbud», «Støttekontakt», «Frisklivssentral» og «Helsestasjons- og skolehelsetjeneste» er lagt til for å kunne bruke og kontrollere oppslagene. [#674](https://github.com/Informasjonsforvaltning/los/issues/674) · [#657](https://github.com/Informasjonsforvaltning/los/issues/657) · [#676](https://github.com/Informasjonsforvaltning/los/issues/676) · [#660](https://github.com/Informasjonsforvaltning/los/issues/660)
 
 - «Kart, geodata og eiendomsinformasjon» har fått nytt navn. «Geodata», «Sjømåling» og «Sjøkart» er nye temaer. «Sjøkart» har en kobling til EUs datatema «Transport». Merknadene for kart, vær, båtturer, fritidsfiske og fuglevern er presisert. [#659](https://github.com/Informasjonsforvaltning/los/issues/659)
+
+### Migrering av helse- og omsorgstemaer
+
+| Tidligere tema | Slik vurderer du eksisterende merking |
+| --- | --- |
+| Hjemmesykepleie (`040074`) | Behold ID-en. «Helsetjenester i hjemmet» dekker nå også annen helsehjelp hjemme. Hjemmesykepleie er nevnt i «Omfatter». |
+| Praktisk hjelp (`040075`) | Behold ID-en. «Praktisk bistand» er nytt navn, og «Praktisk hjelp» er søkeord. En felles søknad om både rengjøring og helsehjelp hjemme kan fortsatt merkes med «Hjemmetjenester» (`040039`). |
+| Avlastningsopphold (`040076`) | Behold ID-en for «Avlastningsopphold i institusjon». Bruk «Avlastning utenfor institusjon» (`040089`) for blant annet avlastning i private hjem. Sjekk kilden hvis det er uklart hvor tilbudet gis. Samlet statistikk for begge typer merkes med «Avlastning» (`040042`). |
+| Pasientjournal (`040048`) | Behold ID-en for «Innsyn i pasientjournal» når pasienten kan lese eller be om kopi av egen journal. Vurder ressurser om journalsystemer og journalføringsplikt på nytt ut fra innholdet. |
+| Tobakk (`040020`) og Alkohol (`040021`) | Bruk «Tobakksforebygging» og «Alkoholforebygging» for forebyggende tiltak og statistikk om utviklingen i bruk eller skade. Behold ID-ene i disse tilfellene. Vurder øvrig merking på nytt. En søknad om skjenkebevilling hører under «Tillatelser, godkjenninger og løyver» (`140005`) og et behandlingstilbud for alkoholavhengighet under «Rusbehandling og oppfølging» (`040035`). |
 
 ### Migrering av attest om sivilstand
 

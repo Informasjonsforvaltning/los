@@ -33,7 +33,7 @@ class DataThemeLookupTest(unittest.TestCase):
             "JUST": ("050008", "050035"),
             "ECON": ("110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),
-            "HEAL": ("040084", "040007", "040002"),
+            "HEAL": ("040002", "040007", "040054", "040084", "040090", "040091", "040092"),
         }
         for theme, codes in groups.items():
             for code in codes:
@@ -44,8 +44,8 @@ class DataThemeLookupTest(unittest.TestCase):
     def test_suggestions_through_the_hierarchy(self):
         groups = (
             ("140011", "AGRI", ("140012", "140037", "140038", "140039")),
-            ("040007", "HEAL", ("040085", "040086")),
-            ("040002", "HEAL", ("040087", "040088")),
+            ("040007", "HEAL", ("040074", "040075", "040076", "040085", "040086", "040089")),
+            ("040002", "HEAL", ("040020", "040021", "040087", "040088")),
         )
         for source, theme, codes in groups:
             for code in codes:
@@ -58,3 +58,5 @@ class DataThemeLookupTest(unittest.TestCase):
         self.assertEqual(self.suggestions("030036"), set())  # Prøvingsattest for ekteskap
         self.assertIn((LOS["040064"], SKOS.related, LOS["040084"]), self.graph)
         self.assertEqual(self.suggestions("040064"), set())  # Assistert befruktning
+        self.assertIn((LOS["040009"], SKOS.related, LOS["040054"]), self.graph)
+        self.assertEqual(self.suggestions("040009"), set())  # Legemidler

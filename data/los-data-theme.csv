@@ -22,6 +22,7 @@ los_id,data_theme_uri,kilde_los_id
 040042,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
 040043,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
 040044,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
+040054,http://publications.europa.eu/resource/authority/data-theme/HEAL,040054
 040074,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
 040075,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
 040076,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
@@ -31,6 +32,10 @@ los_id,data_theme_uri,kilde_los_id
 040086,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
 040087,http://publications.europa.eu/resource/authority/data-theme/HEAL,040002
 040088,http://publications.europa.eu/resource/authority/data-theme/HEAL,040002
+040089,http://publications.europa.eu/resource/authority/data-theme/HEAL,040007
+040090,http://publications.europa.eu/resource/authority/data-theme/HEAL,040090
+040091,http://publications.europa.eu/resource/authority/data-theme/HEAL,040091
+040092,http://publications.europa.eu/resource/authority/data-theme/HEAL,040092
 050002,http://publications.europa.eu/resource/authority/data-theme/GOVE,050002
 050008,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
 050029,http://publications.europa.eu/resource/authority/data-theme/GOVE,050029
