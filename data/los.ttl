@@ -73,6 +73,7 @@ los:001 a skos:Collection ;
         los:060015,
         los:060016,
         los:060021,
+        los:060022,
         los:060023,
         los:060028,
         los:060030,
@@ -81,6 +82,7 @@ los:001 a skos:Collection ;
         los:060033,
         los:060034,
         los:060035,
+        los:060038,
         los:070024,
         los:070025,
         los:070026,
@@ -224,6 +226,8 @@ los:003 a skos:Collection ;
         los:050014,
         los:050018,
         los:050021,
+        los:060022,
+        los:060038,
         los:070010,
         los:070011,
         los:070012,
@@ -4454,18 +4458,6 @@ los:060021 a skos:Concept ;
         "Museum"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:060022 a skos:Concept ;
-    xkos:inclusionNote "kulturmiljø, lokalhistorie, immateriell kulturarv, vern av kulturminner"@nb,
-        "kulturmiljø, lokalhistorie, immateriell kulturarv, vern av kulturminne"@nn ;
-    skos:altLabel "Kulturminne"@nb,
-        "Kulturminne"@nn ;
-    skos:broader los:060004 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Cultural heritage"@en,
-        "Kulturarv og kulturminner"@nb,
-        "Kulturarv og kulturminne"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:060023 a skos:Concept ;
     xkos:inclusionNote "musikkfestival, filmfestival, litteraturfestival, kulturfestival"@nb,
         "musikkfestival, filmfestival, litteraturfestival, kulturfestival"@nn ;
@@ -4564,16 +4556,6 @@ los:060037 a skos:Concept ;
     skos:prefLabel "Ceremonies and observances"@en,
         "Seremoni og høytid"@nb,
         "Seremoni og høgtid"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:060038 a skos:Concept ;
-    skos:altLabel "Kulturmidler"@nb,
-        "Kulturmidlar"@nn ;
-    skos:broader los:060008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Grants for culture"@en,
-        "Tilskudd til kultur"@nb,
-        "Tilskot til kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060039 a skos:Concept ;
@@ -7037,6 +7019,28 @@ los:060007 a skos:Concept ;
     skos:prefLabel "Religion and belief"@en,
         "Tro og livssyn"@nb,
         "Tru og livssyn"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:060022 a skos:Concept ;
+    xkos:inclusionNote "kulturmiljø, lokalhistorie, immateriell kulturarv, vern av kulturminner"@nb,
+        "kulturmiljø, lokalhistorie, immateriell kulturarv, vern av kulturminne"@nn ;
+    skos:altLabel "Kulturminne"@nb,
+        "Kulturminne"@nn ;
+    skos:broader los:060004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Cultural heritage"@en,
+        "Kulturarv og kulturminner"@nb,
+        "Kulturarv og kulturminne"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:060038 a skos:Concept ;
+    skos:altLabel "Kulturmidler"@nb,
+        "Kulturmidlar"@nn ;
+    skos:broader los:060008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Grants for culture"@en,
+        "Tilskudd til kultur"@nb,
+        "Tilskot til kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:070005 a skos:Concept ;
