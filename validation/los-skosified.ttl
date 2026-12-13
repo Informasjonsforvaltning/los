@@ -3712,6 +3712,18 @@ los:160002 a skos:Concept ;
         "Universell utforming av IKT"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:160003 a skos:Concept ;
+    xkos:inclusionNote "Hvordan en virksomhet organiserer, bruker og beskytter informasjon i arbeidsprosessene sine, og legger til rette for deling og gjenbruk. Omfatter blant annet ansvar for informasjonen, oppfølging av kvalitet og vurdering av hva som kan deles. Datakataloger, metadata, begrepsarbeid, vokabularer og informasjonsmodeller er eksempler på verktøy og metoder i dette arbeidet."@nb,
+        "Korleis ei verksemd organiserer, bruker og vernar informasjon i arbeidsprosessane sine, og legg til rette for deling og gjenbruk. Omfattar mellom anna ansvar for informasjonen, oppfølging av kvalitet og vurdering av kva som kan delast. Datakatalogar, metadata, omgrepsarbeid, vokabular og informasjonsmodellar er døme på verktøy og metodar i dette arbeidet."@nn ;
+    skos:altLabel "Dataforvaltning"@nb,
+        "Dataforvaltning"@nn ;
+    skos:broader los:160001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Information management"@en,
+        "Informasjonsforvaltning"@nb,
+        "Informasjonsforvaltning"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:170001 a skos:Concept ;
     xkos:inclusionNote "forskningsvirksomhet og forskningssamarbeid, blant annet forskningsprosjekter, forskningsfinansiering, forskningsinfrastruktur, forvaltning og deling av forskningsdata, forskningsetikk, vitenskapelig publisering og forskningsformidling"@nb,
         "forskingsverksemd og forskingssamarbeid, mellom anna forskingsprosjekt, forskingsfinansiering, forskingsinfrastruktur, forvaltning og deling av forskingsdata, forskingsetikk, vitskapleg publisering og forskingsformidling"@nn ;
@@ -6189,17 +6201,6 @@ los:150071 a skos:Concept ;
         "Reinseanlegg for overvatn"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:160001 a skos:Concept ;
-    xkos:inclusionNote "digital omstilling, digitalisering av tjenester og arbeidsprosesser, utvikling og innføring av digitale løsninger"@nb,
-        "digital omstilling, digitalisering av tenester og arbeidsprosessar, utvikling og innføring av digitale løysingar"@nn ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:160002 ;
-    skos:prefLabel "Digitalisation and ICT"@en,
-        "Digitalisering og IKT"@nb,
-        "Digitalisering og IKT"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:010002 a skos:Concept ;
     xkos:inclusionNote "arbeidsavtale, arbeidsgiver, arbeidstaker, frilanser, fagorganisering, ansettelse, oppsigelse"@nb,
         "arbeidsavtale, arbeidsgivar, arbeidstakar, frilansar, fagorganisering, tilsetjing, oppseiing"@nn ;
@@ -6932,6 +6933,18 @@ los:150072 a skos:Concept ;
     skos:prefLabel "Watercourse structure"@en,
         "Vassdragsanlegg"@nb,
         "Vassdragsanlegg"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:160001 a skos:Concept ;
+    xkos:inclusionNote "digital omstilling, digitalisering av tjenester og arbeidsprosesser, utvikling og innføring av digitale løsninger"@nb,
+        "digital omstilling, digitalisering av tenester og arbeidsprosessar, utvikling og innføring av digitale løysingar"@nn ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:160002,
+        los:160003 ;
+    skos:prefLabel "Digitalisation and ICT"@en,
+        "Digitalisering og IKT"@nb,
+        "Digitalisering og IKT"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:010006 a skos:Concept ;
