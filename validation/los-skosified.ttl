@@ -1196,6 +1196,18 @@ los:060046 a skos:Concept ;
         "Kulturen til dei nasjonale minoritetane"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:060047 a skos:Concept ;
+    xkos:inclusionNote "Språkpolitikk, språklige rettigheter og arbeid for å bevare, bruke og utvikle språk. Omfatter blant annet bruken av bokmål og nynorsk i offentlig sektor og arbeid for å styrke samiske språk, nasjonale minoritetsspråk og norsk tegnspråk."@nb,
+        "Språkpolitikk, språklege rettar og arbeid for å ta vare på, bruke og utvikle språk. Omfattar mellom anna bruken av bokmål og nynorsk i offentleg sektor og arbeid for å styrkje samiske språk, nasjonale minoritetsspråk og norsk teiknspråk."@nn ;
+    skos:altLabel "Språk"@nb ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    skos:broader los:060004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Language and language policy"@en,
+        "Språk og språkpolitikk"@nb,
+        "Språk og språkpolitikk"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:070014 a skos:Concept ;
     xkos:inclusionNote "ferdselsrett, opphold i utmark, høsting i naturen"@nb,
         "ferdselsrett, opphald i utmark, hausting i naturen"@nn ;
@@ -8659,24 +8671,6 @@ los:010001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:060004 a skos:Concept ;
-    skos:broader los:060001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:060015,
-        los:060016,
-        los:060017,
-        los:060018,
-        los:060019,
-        los:060020,
-        los:060021,
-        los:060022,
-        los:060045,
-        los:060046 ;
-    skos:prefLabel "Culture"@en,
-        "Kultur"@nb,
-        "Kultur"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:130003 a skos:Concept ;
     xkos:exclusionNote "Skinnegående kjøretøy hører til Jernbanetrafikk. Fartøy hører til Sjøfart. Luftfartøy hører til Luftfart."@nb,
         "Skinnegåande køyretøy høyrer til Jernbanetrafikk. Fartøy høyrer til Sjøfart. Luftfartøy høyrer til Luftfart."@nn ;
@@ -8774,6 +8768,25 @@ los:050001 a skos:Concept ;
         "Innbyggjar"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
+    euvoc:status concept-status:CURRENT .
+
+los:060004 a skos:Concept ;
+    skos:broader los:060001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:060015,
+        los:060016,
+        los:060017,
+        los:060018,
+        los:060019,
+        los:060020,
+        los:060021,
+        los:060022,
+        los:060045,
+        los:060046,
+        los:060047 ;
+    skos:prefLabel "Culture"@en,
+        "Kultur"@nb,
+        "Kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;
