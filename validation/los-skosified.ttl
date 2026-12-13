@@ -59,6 +59,9 @@ los:001 a skos:Collection ;
         los:040077,
         los:040087,
         los:040088,
+        los:040090,
+        los:040091,
+        los:040092,
         los:050006,
         los:050007,
         los:050016,
@@ -161,6 +164,7 @@ los:001 a skos:Collection ;
 los:002 a skos:Collection ;
     skos:member los:020011,
         los:040006,
+        los:040092,
         los:060022,
         los:080004,
         los:080005,
@@ -208,6 +212,7 @@ los:003 a skos:Collection ;
         los:040029,
         los:040051,
         los:040054,
+        los:040092,
         los:050002,
         los:050003,
         los:050004,
@@ -656,21 +661,23 @@ los:040019 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040020 a skos:Concept ;
-    xkos:inclusionNote "røyk, snus og e-sigaretter"@nb,
-        "røyk, snus og e-sigarettar"@nn ;
+    xkos:inclusionNote "Forebygging av tobakksbruk og helseskader, blant annet tiltak mot røykestart, passiv røyking og bruk av snus og e-sigaretter, samt støtte til å slutte."@nb,
+        "Førebygging av tobakksbruk og helseskadar, mellom anna tiltak mot røykjestart, passiv røyking og bruk av snus og e-sigarettar, og støtte til å slutte."@nn ;
     skos:broader los:040002 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Tobacco"@en,
-        "Tobakk"@nb,
-        "Tobakk"@nn ;
+    skos:prefLabel "Tobacco use prevention"@en,
+        "Tobakksforebygging"@nb,
+        "Tobakksførebygging"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040021 a skos:Concept ;
+    xkos:inclusionNote "Forebygging av alkoholrelaterte skader, blant annet tiltak for å utsette alkoholdebut, redusere risikofylt alkoholbruk og begrense skadevirkninger for andre."@nb,
+        "Førebygging av alkoholrelaterte skadar, mellom anna tiltak for å utsetje alkoholdebuten, redusere risikofylt alkoholbruk og avgrense skadeverknader for andre."@nn ;
     skos:broader los:040002 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Alcohol"@en,
-        "Alkohol"@nb,
-        "Alkohol"@nn ;
+    skos:prefLabel "Prevention of alcohol-related harm"@en,
+        "Alkoholforebygging"@nb,
+        "Alkoholførebygging"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040023 a skos:Concept ;
@@ -918,6 +925,16 @@ los:040086 a skos:Concept ;
     skos:prefLabel "Support contact"@en,
         "Støttekontakt"@nb,
         "Støttekontakt"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040089 a skos:Concept ;
+    xkos:inclusionNote "Avlastning i eget eller annet privat hjem og andre avlastningstilbud utenfor institusjon."@nb,
+        "Avlasting i eigen heim eller i ein annan privat heim og andre avlastingstilbod utanfor institusjon."@nn ;
+    skos:broader los:040042 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Respite care outside institutions"@en,
+        "Avlastning utenfor institusjon"@nb,
+        "Avlasting utanfor institusjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050020 a skos:Concept ;
@@ -4020,14 +4037,18 @@ los:040047 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040048 a skos:Concept ;
+    xkos:exclusionNote "Journalsystemer og virksomhetens plikt til å føre journal."@nb,
+        "Journalsystem og plikta verksemda har til å føre journal."@nn ;
+    xkos:inclusionNote "Tilgang til å lese eller be om kopi av egen pasientjournal."@nb,
+        "Tilgang til å lese eller be om kopi av eigen pasientjournal."@nn ;
     skos:altLabel "Medical record"@en,
         "Journal"@nb,
         "Journal"@nn ;
     skos:broader los:040008 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Patient record"@en,
-        "Pasientjournal"@nb,
-        "Pasientjournal"@nn ;
+    skos:prefLabel "Access to one’s own medical record"@en,
+        "Innsyn i pasientjournal"@nb,
+        "Innsyn i pasientjournal"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040049 a skos:Concept ;
@@ -4039,14 +4060,6 @@ los:040049 a skos:Concept ;
     skos:prefLabel "Patient transport"@en,
         "Pasienttransport"@nb,
         "Pasienttransport"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:040054 a skos:Concept ;
-    skos:broader los:040009 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Pharmacy"@en,
-        "Apotek"@nb,
-        "Apotek"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040055 a skos:Concept ;
@@ -4165,30 +4178,36 @@ los:040073 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040074 a skos:Concept ;
+    xkos:inclusionNote "Helsehjelp som gis hjemme, blant annet hjemmesykepleie."@nb,
+        "Helsehjelp som blir gitt i heimen, mellom anna heimesjukepleie."@nn ;
     skos:broader los:040039 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Home nursing"@en,
-        "Hjemmesykepleie"@nb,
-        "Heimesjukepleie"@nn ;
+    skos:prefLabel "Home health care"@en,
+        "Helsetjenester i hjemmet"@nb,
+        "Helsetenester i heimen"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040075 a skos:Concept ;
-    skos:altLabel "Practical assistance"@en,
-        "Praktisk bistand"@nb,
-        "Praktisk bistand"@nn ;
-    skos:broader los:040039 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Practical support"@en,
+    xkos:inclusionNote "Hjelp med daglige gjøremål, for eksempel rengjøring og klesvask."@nb,
+        "Hjelp med daglege gjeremål, til dømes reinhald og klesvask."@nn ;
+    skos:altLabel "Practical support"@en,
         "Praktisk hjelp"@nb,
         "Praktisk hjelp"@nn ;
+    skos:broader los:040039 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Practical assistance"@en,
+        "Praktisk bistand"@nb,
+        "Praktisk bistand"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040076 a skos:Concept ;
+    xkos:inclusionNote "Opphold i institusjon for å avlaste pårørende med omsorgsoppgaver."@nb,
+        "Opphald i institusjon for å avlaste pårørande med omsorgsoppgåver."@nn ;
     skos:broader los:040042 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Respite stay"@en,
-        "Avlastningsopphold"@nb,
-        "Avlastingsopphald"@nn ;
+    skos:prefLabel "Respite care in institutions"@en,
+        "Avlastningsopphold i institusjon"@nb,
+        "Avlastingsopphald i institusjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040083 a skos:Concept ;
@@ -4222,6 +4241,30 @@ los:040088 a skos:Concept ;
     skos:prefLabel "Healthy Life Centre"@en,
         "Frisklivssentral"@nb,
         "Frisklivssentral"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040090 a skos:Concept ;
+    xkos:inclusionNote "Kommunal legevakttjeneste for helsehjelp som ikke kan vente når fastlegen er utilgjengelig. Omfatter kontakt med legevaktsentralen på 116 117, vurdering av henvendelser og konsultasjoner ved legevakten."@nb,
+        "Kommunal legevaktteneste for helsehjelp som ikkje kan vente når fastlegen er utilgjengeleg. Omfattar kontakt med legevaktsentralen på 116 117, vurdering av førespurnader og konsultasjonar ved legevakta."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Out-of-hours medical service"@en,
+        "Legevakt"@nb,
+        "Legevakt"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040091 a skos:Concept ;
+    xkos:inclusionNote "Kommuneoverlegens samfunnsmedisinske oppgaver og myndighet, blant annet medisinskfaglig rådgivning til kommunen og kommuneoverlegens rolle i folkehelsearbeid, smittevern, miljørettet helsevern og helseberedskap."@nb,
+        "Samfunnsmedisinske oppgåver og mynde som ligg til kommuneoverlegen, mellom anna medisinskfagleg rådgiving til kommunen og rolla i folkehelsearbeid, smittevern, miljøretta helsevern og helseberedskap."@nn ;
+    skos:altLabel "Kommuneoverlege"@nb,
+        "Kommuneoverlege"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Role of the municipal medical officer"@en,
+        "Kommuneoverlegefunksjonen"@nb,
+        "Kommuneoverlegefunksjonen"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050009 a skos:Concept ;
@@ -6147,6 +6190,18 @@ los:040043 a skos:Concept ;
         "Pårørande"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040054 a skos:Concept ;
+    xkos:inclusionNote "Tilgang til apotek og apotektjenester, drift av apotek, utlevering av legemidler og farmasøytisk veiledning i apotek."@nb,
+        "Tilgang til apotek og apotektenester, drift av apotek, utlevering av legemiddel og farmasøytisk rettleiing i apotek."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Pharmacy"@en,
+        "Apotek"@nb,
+        "Apotek"@nn ;
+    skos:related los:040009 ;
+    euvoc:status concept-status:CURRENT .
+
 los:040062 a skos:Concept ;
     skos:altLabel "Postnatal period"@en,
         "Barseltid"@nb,
@@ -6798,6 +6853,19 @@ los:040051 a skos:Concept ;
         "Resept"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040092 a skos:Concept ;
+    xkos:inclusionNote "Tilgang til og organisering av helse- og omsorgstjenester for innsatte i fengsel, blant annet helsehjelp ved innsettelse, oppfølging under fengselsoppholdet, tannhelsetjenester og samarbeid med spesialisthelsetjenesten."@nb,
+        "Tilgang til og organisering av helse- og omsorgstenester for innsette i fengsel, mellom anna helsehjelp ved innsetjing, oppfølging under fengselsopphaldet, tannhelsetenester og samarbeid med spesialisthelsetenesta."@nn ;
+    skos:altLabel "Helsetjenester til innsatte"@nb,
+        "Helsetenester til innsette"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Prison health services"@en,
+        "Fengselshelsetjeneste"@nb,
+        "Fengselshelseteneste"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:050006 a skos:Concept ;
     xkos:inclusionNote "tolk, tegnspråktolk, fremmøtetolk, skjermtolking, telefontolking, oversettelse av offentlig informasjon"@nb,
         "tolk, teiknspråktolk, frammøtetolk, skjermtolking, telefontolking, omsetjing av offentleg informasjon"@nn ;
@@ -7258,16 +7326,6 @@ los:040013 a skos:Concept ;
         "Behandling og rehabilitering"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040042 a skos:Concept ;
-    skos:broader los:040007 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040076,
-        los:040077 ;
-    skos:prefLabel "Respite care"@en,
-        "Avlastning"@nb,
-        "Avlasting"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040050 a skos:Concept ;
     xkos:exclusionNote "Omfatter ikke Brann- og eksplosjonsvern."@nb,
         "Omfattar ikkje Brann- og eksplosjonsvern."@nn ;
@@ -7603,11 +7661,22 @@ los:040009 a skos:Concept ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:040051,
         los:040052,
-        los:040053,
-        los:040054 ;
+        los:040053 ;
     skos:prefLabel "Medicines"@en,
         "Legemidler"@nb,
         "Legemiddel"@nn ;
+    skos:related los:040054 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040042 a skos:Concept ;
+    skos:broader los:040007 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040076,
+        los:040077,
+        los:040089 ;
+    skos:prefLabel "Respite care"@en,
+        "Avlastning"@nb,
+        "Avlasting"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050007 a skos:Concept ;
@@ -8847,27 +8916,6 @@ los:130016 a skos:Concept ;
         "Sjøfart"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040002,
-        los:040003,
-        los:040004,
-        los:040005,
-        los:040006,
-        los:040007,
-        los:040008,
-        los:040009,
-        los:040010,
-        los:040011,
-        los:040012,
-        los:040013,
-        los:040084 ;
-    skos:prefLabel "Health and care"@en,
-        "Helse og omsorg"@nb,
-        "Helse og omsorg"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:080001 a skos:Concept ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:080002,
@@ -8890,6 +8938,31 @@ los:080001 a skos:Concept ;
     skos:prefLabel "Education and training"@en,
         "Opplæring og utdanning"@nb,
         "Opplæring og utdanning"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:040001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040002,
+        los:040003,
+        los:040004,
+        los:040005,
+        los:040006,
+        los:040007,
+        los:040008,
+        los:040009,
+        los:040010,
+        los:040011,
+        los:040012,
+        los:040013,
+        los:040054,
+        los:040084,
+        los:040090,
+        los:040091,
+        los:040092 ;
+    skos:prefLabel "Health and care"@en,
+        "Helse og omsorg"@nb,
+        "Helse og omsorg"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
