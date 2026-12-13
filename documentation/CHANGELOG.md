@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Samisk kultur» (`060045`) og «Nasjonale minoriteters kultur» (`060046`) er nye temaer under «Kultur» (`060004`). En ressurs om begge kulturfeltene kan merkes med begge temaene. Oppslagstabellen foreslår EUs «Utdanning, kultur og idrett» (`EDUC`) for begge. [#652](https://github.com/Informasjonsforvaltning/los/issues/652) · [#474](https://github.com/Informasjonsforvaltning/los/issues/474)
 - «Kulturarv og kulturminner» (`060022`) og «Kulturhistoriske bygninger» (`090022`) har fått merknader på bokmål og nynorsk som viser når hvert tema passer. Bruk det første for overordnede kulturminneplaner og det andre for råd om å sette i stand bygninger. En verneplan for et trehusmiljø som også gir slike råd, kan merkes med begge. [#653](https://github.com/Informasjonsforvaltning/los/issues/653)
 - «Kulturbygg» (`150050`) har fått en «Omfatter ikke»-merknad på bokmål og nynorsk. Bruk «Kulturbygg» for en beskrivelse av konsertsalen, «Kulturarrangement» for det samlede programmet og «Konsert» for en enkelt konsert. [#654](https://github.com/Informasjonsforvaltning/los/issues/654)
 - «Tilskudd til kultur» (`060038`) og «Kulturarv og kulturminner» (`060022`) er lagt direkte i både «Stat» og «Kommune». «Kulturarv og kulturminner» er fortsatt med i «Fylkeskommune», og «Tilskudd til kultur» er fortsatt med i «Starte og drive en frivillig organisasjon». [#655](https://github.com/Informasjonsforvaltning/los/issues/655)

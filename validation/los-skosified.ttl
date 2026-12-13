@@ -1174,6 +1174,28 @@ los:060044 a skos:Concept ;
         "Pengespel"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:060045 a skos:Concept ;
+    xkos:inclusionNote "Samisk kunst, kulturliv og kulturarv, blant annet joik, duodji og scenekunst. Omfatter også arbeid for å bevare, utvikle og formidle samiske kulturuttrykk."@nb,
+        "Samisk kunst, kulturliv og kulturarv, mellom anna joik, duodji og scenekunst. Omfattar òg arbeid for å ta vare på, utvikle og formidle samiske kulturuttrykk."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    skos:broader los:060004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Sámi culture"@en,
+        "Samisk kultur"@nb,
+        "Samisk kultur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:060046 a skos:Concept ;
+    xkos:inclusionNote "Kunst, kulturliv og kulturarv hos jøder, kvener/norskfinner, romer, romanifolk/tatere og skogfinner i Norge. Omfatter også arbeid for å bevare, utvikle og formidle kulturuttrykk fra én eller flere av disse minoritetene."@nb,
+        "Kunst, kulturliv og kulturarv hos jødar, kvenar/norskfinnar, romar, romanifolk/taterar og skogfinnar i Noreg. Omfattar òg arbeid for å ta vare på, utvikle og formidle kulturuttrykk frå éin eller fleire av desse minoritetane."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    skos:broader los:060004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Cultures of national minorities"@en,
+        "Nasjonale minoriteters kultur"@nb,
+        "Kulturen til dei nasjonale minoritetane"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:070014 a skos:Concept ;
     xkos:inclusionNote "ferdselsrett, opphold i utmark, høsting i naturen"@nb,
         "ferdselsrett, opphald i utmark, hausting i naturen"@nn ;
@@ -8455,22 +8477,6 @@ los:060001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:060004 a skos:Concept ;
-    skos:broader los:060001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:060015,
-        los:060016,
-        los:060017,
-        los:060018,
-        los:060019,
-        los:060020,
-        los:060021,
-        los:060022 ;
-    skos:prefLabel "Culture"@en,
-        "Kultur"@nb,
-        "Kultur"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:070001 a skos:Concept ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:070002,
@@ -8651,6 +8657,24 @@ los:010001 a skos:Concept ;
         "Arbeid"@nb,
         "Arbeid"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:060004 a skos:Concept ;
+    skos:broader los:060001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:060015,
+        los:060016,
+        los:060017,
+        los:060018,
+        los:060019,
+        los:060020,
+        los:060021,
+        los:060022,
+        los:060045,
+        los:060046 ;
+    skos:prefLabel "Culture"@en,
+        "Kultur"@nb,
+        "Kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130003 a skos:Concept ;
