@@ -1089,6 +1089,10 @@ los:060012 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060017 a skos:Concept ;
+    xkos:exclusionNote "Praktisk informasjon som bare gjelder arrangering eller besøk på en konsert, hører under «Konsert»."@nb,
+        "Praktisk informasjon som berre gjeld det å arrangere eller gå på ein konsert, høyrer under «Konsert»."@nn ;
+    xkos:inclusionNote "Skaping, utøving og formidling av musikk, blant annet komposisjon, samspill, noter og musikkinnspillinger."@nb,
+        "Skaping, utøving og formidling av musikk, mellom anna komposisjon, samspel, notar og musikkinnspelingar."@nn ;
     skos:broader los:060004 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Music"@en,
@@ -1097,8 +1101,10 @@ los:060017 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060018 a skos:Concept ;
-    xkos:inclusionNote "teater, dans, revy, musikal, dukketeater"@nb,
-        "teater, dans, revy, musikal, dukketeater"@nn ;
+    xkos:exclusionNote "Praktisk informasjon som bare gjelder arrangering eller besøk på en forestilling, hører under «Forestilling»."@nb,
+        "Praktisk informasjon som berre gjeld det å arrangere eller gå på ei framsyning, høyrer under «Framsyning»."@nn ;
+    xkos:inclusionNote "Skaping, utøving og formidling av sceniske kunstuttrykk, blant annet teater, dans, revy, musikal og dukketeater."@nb,
+        "Skaping, utøving og formidling av sceniske kunstuttrykk, mellom anna teater, dans, revy, musikal og dukketeater."@nn ;
     skos:broader los:060004 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Performing arts"@en,
@@ -1107,13 +1113,15 @@ los:060018 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060019 a skos:Concept ;
-    xkos:inclusionNote "billedkunst, kunstformidling, galleri, utstillingsvirksomhet"@nb,
-        "biletkunst, kunstformidling, galleri, utstillingsverksemd"@nn ;
+    xkos:exclusionNote "Praktisk informasjon som bare gjelder arrangering eller besøk på en utstilling, hører under «Utstilling»."@nb,
+        "Praktisk informasjon som berre gjeld det å arrangere eller gå på ei utstilling, høyrer under «Utstilling»."@nn ;
+    xkos:inclusionNote "Skaping og formidling av visuell kunst, blant annet billedkunst, kunsthåndverk og fotokunst. Omfatter også gallerienes formidling av visuell kunst."@nb,
+        "Skaping og formidling av visuell kunst, mellom anna biletkunst, kunsthandverk og fotokunst. Omfattar òg korleis galleria formidlar visuell kunst."@nn ;
     skos:broader los:060004 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Art and exhibitions"@en,
-        "Kunst og utstillinger"@nb,
-        "Kunst og utstillingar"@nn ;
+    skos:prefLabel "Visual arts"@en,
+        "Visuell kunst"@nb,
+        "Visuell kunst"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060020 a skos:Concept ;
@@ -1125,8 +1133,10 @@ los:060020 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060024 a skos:Concept ;
-    xkos:inclusionNote "musikkarrangement, korpskonsert, korkonsert, kirkekonsert, utekonsert"@nb,
-        "musikkarrangement, korpskonsert, korkonsert, kyrkjekonsert, utekonsert"@nn ;
+    xkos:exclusionNote "Komposisjon, innspilling og noter som musikkfaglig innhold hører under «Musikk»."@nb,
+        "Komposisjon, innspeling og notar som musikkfagleg innhald høyrer under «Musikk»."@nn ;
+    xkos:inclusionNote "Framføring av musikk for publikum, blant annet kor-, korps-, kirke- og utekonserter. Omfatter også planlegging og gjennomføring av konserter."@nb,
+        "Framføring av musikk for publikum, mellom anna kor-, korps-, kyrkje- og utekonsertar. Omfattar òg planlegging og gjennomføring av konsertar."@nn ;
     skos:broader los:060015 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Concert"@en,
@@ -1135,8 +1145,10 @@ los:060024 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060025 a skos:Concept ;
-    xkos:inclusionNote "teaterforestilling, danseforestilling, revy, musikal, dukketeater"@nb,
-        "teaterframsyning, danseframsyning, revy, musikal, dukketeater"@nn ;
+    xkos:exclusionNote "Dramaturgi, koreografi og arbeid med sceniske uttrykk som fag hører under «Scenekunst»."@nb,
+        "Dramaturgi, koreografi og arbeid med sceniske uttrykk som fag høyrer under «Scenekunst»."@nn ;
+    xkos:inclusionNote "Sceniske framføringer for publikum, blant annet teater- og danseforestillinger, revy, musikal og dukketeater. Omfatter også planlegging og gjennomføring av forestillinger."@nb,
+        "Sceniske framføringar for publikum, mellom anna teater- og danseframsyningar, revy, musikal og dukketeater. Omfattar òg planlegging og gjennomføring av framsyningar."@nn ;
     skos:broader los:060015 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Performance"@en,
@@ -1145,8 +1157,10 @@ los:060025 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:060026 a skos:Concept ;
-    xkos:inclusionNote "kunstutstilling, museumsutstilling, fotoutstilling, lokalhistorisk utstilling, vandreutstilling"@nb,
-        "kunstutstilling, museumsutstilling, fotoutstilling, lokalhistorisk utstilling, vandreutstilling"@nn ;
+    xkos:exclusionNote "Skaping av visuell kunst og samlinger av kunstverk uten tilknytning til en utstilling hører under «Visuell kunst»."@nb,
+        "Skaping av visuell kunst og samlingar av kunstverk utan tilknyting til ei utstilling høyrer under «Visuell kunst»."@nn ;
+    xkos:inclusionNote "Presentasjon av verk, gjenstander eller annet materiale for publikum i en utstilling, blant annet kunst-, foto- og lokalhistoriske utstillinger, museumsutstillinger og vandreutstillinger. Omfatter også planlegging og gjennomføring av utstillinger."@nb,
+        "Presentasjon av verk, gjenstandar eller anna materiale for publikum på ei utstilling, mellom anna kunst-, foto- og lokalhistoriske utstillingar, museumsutstillingar og vandreutstillingar. Omfattar òg planlegging og gjennomføring av utstillingar."@nn ;
     skos:broader los:060015 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Exhibition"@en,
