@@ -1044,6 +1044,26 @@ los:050036 a skos:Concept ;
         "Individuell plan for velferdstenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:050038 a skos:Concept ;
+    xkos:inclusionNote "Rettigheter og vilkår ved kjøp av varer og tjenester, blant annet ved fjernsalg, abonnement, bruk av angreretten og reklamasjon til selger ved feil eller mangler."@nb,
+        "Rettar og vilkår ved kjøp av varer og tenester, mellom anna ved fjernsal, abonnement, bruk av angreretten og reklamasjon til seljaren ved feil eller manglar."@nn ;
+    skos:broader los:050037 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Consumer purchases and contract terms"@en,
+        "Forbrukerkjøp og avtalevilkår"@nb,
+        "Forbrukarkjøp og avtalevilkår"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050039 a skos:Concept ;
+    xkos:inclusionNote "Å bringe en uløst klage inn for en klageinstans, mekling og utenrettslig avgjørelse av tvister om kjøp. Omfatter også tvister mellom privatpersoner når klageordningen dekker kjøpet."@nb,
+        "Å bringe ei uløyst klage inn for ein klageinstans, mekling og utanrettsleg avgjerd av tvistar om kjøp. Omfattar òg tvistar mellom privatpersonar når klageordninga dekkjer kjøpet."@nn ;
+    skos:broader los:050037 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Consumer complaints and dispute resolution"@en,
+        "Forbrukerklager og tvisteløsning"@nb,
+        "Forbrukarklager og tvisteløysing"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:060011 a skos:Concept ;
     xkos:inclusionNote "allemannsretten, ferdselsrett, opphold i utmark"@nb,
         "allemannsretten, ferdselsrett, opphald i utmark"@nn ;
@@ -6367,6 +6387,23 @@ los:050021 a skos:Concept ;
         "Personopplysningar i Folkeregisteret"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:050037 a skos:Concept ;
+    xkos:inclusionNote "Rettigheter ved kjøp av varer og tjenester, beskyttelse mot urimelige vilkår og behandling av forbrukertvister."@nb,
+        "Rettar ved kjøp av varer og tenester, vern mot urimelege vilkår og behandling av forbrukartvistar."@nn ;
+    skos:altLabel "Forbrukerrettigheter"@nb,
+        "Forbrukervern"@nb,
+        "Forbrukarrettar"@nn,
+        "Forbrukarvern"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050038,
+        los:050039 ;
+    skos:prefLabel "Consumer rights and protection"@en,
+        "Forbrukerrettigheter og forbrukervern"@nb,
+        "Forbrukarrettar og forbrukarvern"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:060009 a skos:Concept ;
     skos:broader los:060001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -8604,25 +8641,6 @@ los:010001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:050001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050002,
-        los:050003,
-        los:050004,
-        los:050005,
-        los:050006,
-        los:050007,
-        los:050008,
-        los:050029,
-        los:050035,
-        los:050036 ;
-    skos:prefLabel "Personal status and citizenship"@en,
-        "Innbygger"@nb,
-        "Innbyggjar"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
-    euvoc:status concept-status:CURRENT .
-
 los:130003 a skos:Concept ;
     xkos:exclusionNote "Skinnegående kjøretøy hører til Jernbanetrafikk. Fartøy hører til Sjøfart. Luftfartøy hører til Luftfart."@nb,
         "Skinnegåande køyretøy høyrer til Jernbanetrafikk. Fartøy høyrer til Sjøfart. Luftfartøy høyrer til Luftfart."@nn ;
@@ -8700,6 +8718,26 @@ los:030017 a skos:Concept ;
     skos:prefLabel "Child welfare"@en,
         "Barnevern"@nb,
         "Barnevern"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050002,
+        los:050003,
+        los:050004,
+        los:050005,
+        los:050006,
+        los:050007,
+        los:050008,
+        los:050029,
+        los:050035,
+        los:050036,
+        los:050037 ;
+    skos:prefLabel "Personal status and citizenship"@en,
+        "Innbygger"@nb,
+        "Innbyggjar"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;
