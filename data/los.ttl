@@ -165,6 +165,7 @@ los:001 a skos:Collection ;
 
 los:002 a skos:Collection ;
     skos:member los:020011,
+        los:020016,
         los:040006,
         los:040092,
         los:060003,
@@ -216,6 +217,7 @@ los:003 a skos:Collection ;
         los:020004,
         los:020014,
         los:020015,
+        los:020016,
         los:020018,
         los:020019,
         los:020023,
@@ -2018,6 +2020,8 @@ los:090011 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:090014 a skos:Concept ;
+    xkos:inclusionNote "Registrerte opplysninger om fast eiendom, blant annet gårds- og bruksnummer, eiendomsgrenser, bygninger og adresser. Omfatter også matrikkelbrev."@nb,
+        "Registrerte opplysningar om fast eigedom, mellom anna gards- og bruksnummer, eigedomsgrenser, bygningar og adresser. Omfattar òg matrikkelbrev."@nn ;
     skos:altLabel "Matrikkelbrev"@nb,
         "Matrikkelbrev"@nn ;
     skos:broader los:090003 ;
@@ -3820,18 +3824,6 @@ los:020015 a skos:Concept ;
     skos:prefLabel "Parliament"@en,
         "Storting"@nb,
         "Storting"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:020016 a skos:Concept ;
-    xkos:inclusionNote "Retten til innsyn i offentlige saksdokumenter og journaler, og hvordan man ber om innsyn."@nb,
-        "Retten til innsyn i offentlege saksdokument og journalar, og korleis ein ber om innsyn."@nn ;
-    skos:altLabel "Innsyn"@nb,
-        "Innsyn"@nn ;
-    skos:broader los:020005 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Right of access"@en,
-        "Innsynsrett"@nb,
-        "Innsynsrett"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:020017 a skos:Concept ;
@@ -6974,6 +6966,18 @@ los:010011 a skos:Concept ;
     skos:prefLabel "Professional authorisation"@en,
         "Yrkesautorisasjon"@nb,
         "Yrkesautorisasjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020016 a skos:Concept ;
+    xkos:inclusionNote "Retten til innsyn i offentlige saksdokumenter og journaler, og hvordan man ber om innsyn."@nb,
+        "Retten til innsyn i offentlege saksdokument og journalar, og korleis ein ber om innsyn."@nn ;
+    skos:altLabel "Innsyn"@nb,
+        "Innsyn"@nn ;
+    skos:broader los:020005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Right of access"@en,
+        "Innsynsrett"@nb,
+        "Innsynsrett"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030002 a skos:Concept ;
