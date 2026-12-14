@@ -72,6 +72,11 @@ class DataThemeLookupTest(unittest.TestCase):
         self.assertIn((LOS["050036"], SKOS.broader, LOS["050001"]), self.graph)
         self.assertEqual(self.suggestions("050036"), set())
 
+    def test_information_management_has_no_fixed_data_theme(self):
+        # Issue 640 leaves the choice of EU theme to the dataset publisher.
+        self.assertEqual(set(self.graph.objects(LOS["160003"], SKOS.broader)), {LOS["160001"]})
+        self.assertEqual(self.suggestions("160003"), set())
+
     def test_no_automatic_suggestion_via_samliv_or_se_ogsaa(self):
         self.assertIn((LOS["030036"], SKOS.broader, LOS["030009"]), self.graph)
         self.assertEqual(self.suggestions("030036"), set())  # Prøvingsattest for ekteskap
