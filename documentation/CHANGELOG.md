@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Omfatter» for «Bygging og ombygging av skip og flyttbare innretninger» (`130044`) nevner nå også dokumentkontroll og tilsyn ved nybygg og ombygging på bokmål og nynorsk. En veiledning om dokumentkontroll ved ombygging av skip kan merkes med både dette temaet og «Tilsyn og sertifisering av fartøy» (`130045`). [#530](https://github.com/Informasjonsforvaltning/los/issues/530)
 - «Vannscooter» (`130020`) er avviklet som eget tema. Vannscooter står fortsatt i «Omfatter» under «Fartøy» (`130017`). «Fritidsfartøy» (`130018`) har fått eksemplene motorbåter, seilbåter og robåter på bokmål og nynorsk. Den gjensidige «Se også»-henvisningen er fjernet. [#633](https://github.com/Informasjonsforvaltning/los/issues/633)
 - **Tidligere merking med «Vannscooter».** Vurder ressursen ut fra innholdet. Bruk «Fritidsfartøy» for veiledning om fritidsbruk og «Fartøy» for generell informasjon om fartøytypen. En oversikt over vannscootere brukt i redningsaksjoner kan merkes med både «Fartøy» og «Søk og redning».
 - Mellomnivået «Skip» (`130019`) er avviklet. «Passasjerskip» (`130039`), «Lasteskip» (`130040`), «Lekter» (`130041`) og «Fiskefartøy» (`130042`) ligger nå direkte under «Fartøy» (`130017`). Eksisterende merking med de fire fartøytypene kan beholdes. [#728](https://github.com/Informasjonsforvaltning/los/issues/728)
