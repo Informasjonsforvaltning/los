@@ -167,7 +167,9 @@ los:002 a skos:Collection ;
     skos:member los:020011,
         los:040006,
         los:040092,
+        los:060003,
         los:060022,
+        los:060038,
         los:080004,
         los:080005,
         los:080028,
@@ -177,21 +179,30 @@ los:002 a skos:Collection ;
         los:080032,
         los:080033,
         los:080035,
+        los:080036,
         los:080037,
         los:080038,
+        los:080044,
         los:080064,
         los:090022,
         los:090024,
+        los:100013,
+        los:100014,
+        los:100015,
+        los:130012,
         los:130025,
         los:130026,
         los:130027,
         los:130028,
         los:130029,
+        los:130062,
         los:140008,
         los:140033,
         los:150002,
         los:150003,
-        los:150004 ;
+        los:150004,
+        los:150016,
+        los:150055 ;
     skos:prefLabel "County municipality"@en,
         "Fylkeskommune"@nb,
         "Fylkeskommune"@nn ;
@@ -1657,18 +1668,6 @@ los:080027 a skos:Concept ;
         "Grunnskuleopplæring i heimen"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:080036 a skos:Concept ;
-    xkos:exclusionNote "Generell godkjenning av utenlandsk utdanning hører til Godkjenning av utdanning."@nb,
-        "Generell godkjenning av utanlandsk utdanning høyrer til Godkjenning av utdanning."@nn ;
-    xkos:inclusionNote "skolegang i utlandet, dokumentasjon og godkjenning av videregående opplæring fra utlandet"@nb,
-        "skulegang i utlandet, dokumentasjon og godkjenning av vidaregåande opplæring frå utlandet"@nn ;
-    skos:broader los:080004 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Upper secondary education abroad"@en,
-        "Videregående opplæring i utlandet"@nb,
-        "Vidaregåande opplæring i utlandet"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:080042 a skos:Concept ;
     skos:altLabel "Universitetsbibliotek"@nb,
         "Universitetsbibliotek"@nn ;
@@ -2182,42 +2181,6 @@ los:100012 a skos:Concept ;
     skos:prefLabel "Household preparedness for disruptions to critical services"@en,
         "Egenberedskap ved bortfall av kritiske tjenester"@nb,
         "Eigenberedskap ved bortfall av kritiske tenester"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:100013 a skos:Concept ;
-    xkos:inclusionNote "Helhetlig ROS, risikoanalyse, sårbarhetsanalyse, scenarioer, risikovurdering og farekartlegging som inngår i en risiko- og sårbarhetsanalyse."@nb,
-        "Heilskapleg ROS, risikoanalyse, sårbarheitsanalyse, scenario, risikovurdering og farekartlegging som inngår i ein risiko- og sårbarheitsanalyse."@nn ;
-    skos:altLabel "ROS-analyse"@nb,
-        "ROS-analyse"@nn ;
-    skos:broader los:100003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Risk and vulnerability assessment"@en,
-        "Risiko- og sårbarhetsanalyse"@nb,
-        "Risiko- og sårbarheitsanalyse"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:100014 a skos:Concept ;
-    xkos:exclusionNote "Planer særskilt for digitale systemer hører til Digital beredskap og kontinuitet."@nb,
-        "Planar særskilt for digitale system høyrer til Digital beredskap og kontinuitet."@nn ;
-    xkos:inclusionNote "Kriseplaner og kontinuitetsplaner. Omfatter prosedyrer og tiltak, fordeling av roller og ansvar, hvilke ressurser planen avhenger av, og hvordan ressursene skal brukes."@nb,
-        "Kriseplanar og kontinuitetsplanar. Omfattar prosedyrar og tiltak, fordeling av roller og ansvar, kva ressursar planen er avhengig av, og korleis ressursane skal brukast."@nn ;
-    skos:altLabel "Kriseplan"@nb,
-        "Kriseplan"@nn ;
-    skos:broader los:100003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Emergency preparedness plan"@en,
-        "Beredskapsplan"@nb,
-        "Beredskapsplan"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:100015 a skos:Concept ;
-    xkos:inclusionNote "Planlegging, gjennomføring og evaluering av beredskaps- og kriseøvelser, blant annet skrivebordsøvelser, diskusjonsøvelser, spilløvelser og fullskalaøvelser."@nb,
-        "Planlegging, gjennomføring og evaluering av beredskaps- og kriseøvingar, mellom anna skrivebordsøvingar, diskusjonsøvingar, speløvingar og fullskalaøvingar."@nn ;
-    skos:broader los:100003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Emergency preparedness exercise"@en,
-        "Beredskapsøvelse"@nb,
-        "Beredskapsøving"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100016 a skos:Concept ;
@@ -2847,17 +2810,6 @@ los:130011 a skos:Concept ;
         "Trafikkregulering"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:130012 a skos:Concept ;
-    xkos:inclusionNote "trafikkulykker, trygg ferdsel, sikring, kampanjer og forebygging av ulykker i trafikken"@nb,
-        "trafikkulykker, trygg ferdsel, sikring, kampanjar og førebygging av ulykker i trafikken"@nn ;
-    skos:altLabel "Trafikktrygghet"@nb ;
-    skos:broader los:130002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Traffic safety"@en,
-        "Trafikksikkerhet"@nb,
-        "Trafikktryggleik"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:130014 a skos:Concept ;
     xkos:inclusionNote "tog, trikk, T-bane og annet skinnegående materiell"@nb,
         "tog, trikk, T-bane og anna skinnegåande materiell"@nn ;
@@ -3156,20 +3108,6 @@ los:130060 a skos:Concept ;
     skos:prefLabel "Vessel refuelling facility"@en,
         "Drivstoffanlegg for fartøy"@nb,
         "Drivstoffanlegg for fartøy"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:130062 a skos:Concept ;
-    xkos:exclusionNote "Temaet omfatter ikke turbuss eller turvognløyve."@nb,
-        "Temaet omfattar ikkje turbuss eller turvognløyve."@nn ;
-    xkos:inclusionNote "drosjetransport, drosjeløyve og kjøreseddel for drosje"@nb,
-        "drosjetransport, drosjeløyve og køyresetel for drosje"@nn ;
-    skos:altLabel "Taxi"@nb,
-        "Taxi"@nn ;
-    skos:broader los:130001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Taxi"@en,
-        "Drosje"@nb,
-        "Drosje"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130063 a skos:Concept ;
@@ -4961,6 +4899,18 @@ los:080035 a skos:Concept ;
         "Vidaregåande opplæring i institusjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080036 a skos:Concept ;
+    xkos:exclusionNote "Generell godkjenning av utenlandsk utdanning hører til Godkjenning av utdanning."@nb,
+        "Generell godkjenning av utanlandsk utdanning høyrer til Godkjenning av utdanning."@nn ;
+    xkos:inclusionNote "skolegang i utlandet, dokumentasjon og godkjenning av videregående opplæring fra utlandet"@nb,
+        "skulegang i utlandet, dokumentasjon og godkjenning av vidaregåande opplæring frå utlandet"@nn ;
+    skos:broader los:080004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Upper secondary education abroad"@en,
+        "Videregående opplæring i utlandet"@nb,
+        "Vidaregåande opplæring i utlandet"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:080037 a skos:Concept ;
     skos:altLabel "Fagskole"@nb,
         "Fagskule"@nn ;
@@ -5009,14 +4959,6 @@ los:080041 a skos:Concept ;
     skos:prefLabel "Continuing and further education"@en,
         "Etter- og videreutdanning"@nb,
         "Etter- og vidareutdanning"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:080044 a skos:Concept ;
-    skos:broader los:080007 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Upper secondary education for adults"@en,
-        "Videregående opplæring for voksne"@nb,
-        "Vidaregåande opplæring for vaksne"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080047 a skos:Concept ;
@@ -5252,6 +5194,42 @@ los:090030 a skos:Concept ;
     skos:prefLabel "Maps"@en,
         "Kart"@nb,
         "Kart"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100013 a skos:Concept ;
+    xkos:inclusionNote "Helhetlig ROS, risikoanalyse, sårbarhetsanalyse, scenarioer, risikovurdering og farekartlegging som inngår i en risiko- og sårbarhetsanalyse."@nb,
+        "Heilskapleg ROS, risikoanalyse, sårbarheitsanalyse, scenario, risikovurdering og farekartlegging som inngår i ein risiko- og sårbarheitsanalyse."@nn ;
+    skos:altLabel "ROS-analyse"@nb,
+        "ROS-analyse"@nn ;
+    skos:broader los:100003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Risk and vulnerability assessment"@en,
+        "Risiko- og sårbarhetsanalyse"@nb,
+        "Risiko- og sårbarheitsanalyse"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100014 a skos:Concept ;
+    xkos:exclusionNote "Planer særskilt for digitale systemer hører til Digital beredskap og kontinuitet."@nb,
+        "Planar særskilt for digitale system høyrer til Digital beredskap og kontinuitet."@nn ;
+    xkos:inclusionNote "Kriseplaner og kontinuitetsplaner. Omfatter prosedyrer og tiltak, fordeling av roller og ansvar, hvilke ressurser planen avhenger av, og hvordan ressursene skal brukes."@nb,
+        "Kriseplanar og kontinuitetsplanar. Omfattar prosedyrar og tiltak, fordeling av roller og ansvar, kva ressursar planen er avhengig av, og korleis ressursane skal brukast."@nn ;
+    skos:altLabel "Kriseplan"@nb,
+        "Kriseplan"@nn ;
+    skos:broader los:100003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Emergency preparedness plan"@en,
+        "Beredskapsplan"@nb,
+        "Beredskapsplan"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:100015 a skos:Concept ;
+    xkos:inclusionNote "Planlegging, gjennomføring og evaluering av beredskaps- og kriseøvelser, blant annet skrivebordsøvelser, diskusjonsøvelser, spilløvelser og fullskalaøvelser."@nb,
+        "Planlegging, gjennomføring og evaluering av beredskaps- og kriseøvingar, mellom anna skrivebordsøvingar, diskusjonsøvingar, speløvingar og fullskalaøvingar."@nn ;
+    skos:broader los:100003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Emergency preparedness exercise"@en,
+        "Beredskapsøvelse"@nb,
+        "Beredskapsøving"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100018 a skos:Concept ;
@@ -5582,6 +5560,17 @@ los:130008 a skos:Concept ;
         "Køyretøykontroll"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:130012 a skos:Concept ;
+    xkos:inclusionNote "trafikkulykker, trygg ferdsel, sikring, kampanjer og forebygging av ulykker i trafikken"@nb,
+        "trafikkulykker, trygg ferdsel, sikring, kampanjar og førebygging av ulykker i trafikken"@nn ;
+    skos:altLabel "Trafikktrygghet"@nb ;
+    skos:broader los:130002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Traffic safety"@en,
+        "Trafikksikkerhet"@nb,
+        "Trafikktryggleik"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:130018 a skos:Concept ;
     xkos:inclusionNote "fritidsbåtregister, bruk av fritidsbåt og vrakpant på fritidsbåt"@nb,
         "fritidsbåtregister, bruk av fritidsbåt og vrakpant på fritidsbåt"@nn ;
@@ -5703,6 +5692,20 @@ los:130061 a skos:Concept ;
         "Døgnhvileplass"@nb,
         "Døgnkvileplass"@nn ;
     skos:related los:150008 ;
+    euvoc:status concept-status:CURRENT .
+
+los:130062 a skos:Concept ;
+    xkos:exclusionNote "Temaet omfatter ikke turbuss eller turvognløyve."@nb,
+        "Temaet omfattar ikkje turbuss eller turvognløyve."@nn ;
+    xkos:inclusionNote "drosjetransport, drosjeløyve og kjøreseddel for drosje"@nb,
+        "drosjetransport, drosjeløyve og køyresetel for drosje"@nn ;
+    skos:altLabel "Taxi"@nb,
+        "Taxi"@nn ;
+    skos:broader los:130001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Taxi"@en,
+        "Drosje"@nb,
+        "Drosje"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130067 a skos:Concept ;
@@ -5902,17 +5905,6 @@ los:150015 a skos:Concept ;
         "Lufthamnanlegg"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:150016 a skos:Concept ;
-    xkos:inclusionNote "bussterminal, holdeplass, stasjon, terminal og overgangspunkt"@nb,
-        "bussterminal, haldeplass, stasjon, terminal og overgangpunkt"@nn ;
-    skos:broader los:130025 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Public transport hub"@en,
-        "Kollektivknutepunkt"@nb,
-        "Kollektivknutepunkt"@nn ;
-    skos:related los:150002 ;
-    euvoc:status concept-status:CURRENT .
-
 los:150018 a skos:Concept ;
     xkos:inclusionNote "grunnvann, overflatevann, brønn, råvannsmagasin og andre kilder som brukes til drikkevannsproduksjon"@nb,
         "grunnvatn, overflatevatn, brønn, råvassmagasin og andre kjelder som blir brukte til drikkevassproduksjon"@nn ;
@@ -6040,17 +6032,6 @@ los:150054 a skos:Concept ;
     skos:prefLabel "Street lighting"@en,
         "Gatelys"@nb,
         "Gatelys"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:150055 a skos:Concept ;
-    xkos:inclusionNote "drift, vedlikehold, brøyting, strøing, dekkelegging og reparasjon av vei"@nb,
-        "drift, vedlikehald, brøyting, strøing, dekkelegging og reparasjon av veg"@nn ;
-    skos:altLabel "Veivedlikehold"@nb ;
-    skos:broader los:150003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Road maintenance"@en,
-        "Vegvedlikehold"@nb,
-        "Vegvedlikehald"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:150056 a skos:Concept ;
@@ -6548,6 +6529,14 @@ los:080015 a skos:Concept ;
         "Barnehageplass"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080044 a skos:Concept ;
+    skos:broader los:080007 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Upper secondary education for adults"@en,
+        "Videregående opplæring for voksne"@nb,
+        "Vidaregåande opplæring for vaksne"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:080045 a skos:Concept ;
     xkos:inclusionNote "norsk og samfunnskunnskap for voksne innvandrere"@nb,
         "norsk og samfunnskunnskap for vaksne innvandrarar"@nn ;
@@ -6923,6 +6912,28 @@ los:140034 a skos:Concept ;
         "Tilskot til frivillige og ideelle organisasjonar"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:150016 a skos:Concept ;
+    xkos:inclusionNote "bussterminal, holdeplass, stasjon, terminal og overgangspunkt"@nb,
+        "bussterminal, haldeplass, stasjon, terminal og overgangpunkt"@nn ;
+    skos:broader los:130025 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Public transport hub"@en,
+        "Kollektivknutepunkt"@nb,
+        "Kollektivknutepunkt"@nn ;
+    skos:related los:150002 ;
+    euvoc:status concept-status:CURRENT .
+
+los:150055 a skos:Concept ;
+    xkos:inclusionNote "drift, vedlikehold, brøyting, strøing, dekkelegging og reparasjon av vei"@nb,
+        "drift, vedlikehald, brøyting, strøing, dekkelegging og reparasjon av veg"@nn ;
+    skos:altLabel "Veivedlikehold"@nb ;
+    skos:broader los:150003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Road maintenance"@en,
+        "Vegvedlikehold"@nb,
+        "Vegvedlikehald"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:150072 a skos:Concept ;
     xkos:inclusionNote "Byggverk og tekniske anlegg for å holde tilbake, regulere eller lede vann i tilknytning til et vassdrag, blant annet demninger, inntak og vannveier."@nb,
         "Byggverk og tekniske anlegg for å halde tilbake, regulere eller leie vatn i tilknyting til eit vassdrag, mellom anna demningar, inntak og vassvegar."@nn ;
@@ -7116,16 +7127,6 @@ los:060002 a skos:Concept ;
         "Friluftsliv"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:060003 a skos:Concept ;
-    skos:broader los:060001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:060013,
-        los:060014 ;
-    skos:prefLabel "Library"@en,
-        "Bibliotek"@nb,
-        "Bibliotek"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:060006 a skos:Concept ;
     skos:altLabel "Fritid"@nb,
         "Fritid"@nn ;
@@ -7161,24 +7162,6 @@ los:060022 a skos:Concept ;
     skos:prefLabel "Cultural heritage"@en,
         "Kulturarv og kulturminner"@nb,
         "Kulturarv og kulturminne"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:060038 a skos:Concept ;
-    xkos:exclusionNote "Generell støtte til drift av frivillige og ideelle organisasjoner på tvers av fagområder hører under «Tilskudd til frivillige og ideelle organisasjoner»."@nb,
-        "Generell støtte til drift av frivillige og ideelle organisasjonar på tvers av fagområde høyrer under «Tilskot til frivillige og ideelle organisasjonar»."@nn ;
-    xkos:inclusionNote "Tilskudd og stipend til kunstnerisk arbeid og kulturaktivitet, blant annet kunstnerstipend, tilskudd til arrangementer og kulturprosjekter og driftsstøtte til kulturinstitusjoner og kulturorganisasjoner. Omfatter også investeringstilskudd til kulturbygg, blant annet spillemidler til bygging og ombygging av kulturlokaler."@nb,
-        "Tilskot og stipend til kunstnarleg arbeid og kulturaktivitet, mellom anna kunstnarstipend, tilskot til arrangement og kulturprosjekt og driftsstøtte til kulturinstitusjonar og kulturorganisasjonar. Omfattar òg investeringstilskot til kulturbygg, mellom anna spelemidlar til bygging og ombygging av kulturlokale."@nn ;
-    skos:altLabel "Kulturmidler"@nb,
-        "Kulturstøtte"@nb,
-        "Kulturtilskudd"@nb,
-        "Kulturmidlar"@nn,
-        "Kulturstøtte"@nn,
-        "Kulturtilskot"@nn ;
-    skos:broader los:060008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Grants for culture"@en,
-        "Tilskudd til kultur"@nb,
-        "Tilskot til kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:070005 a skos:Concept ;
@@ -7549,6 +7532,34 @@ los:040050 a skos:Concept ;
     skos:prefLabel "Payment and reimbursement"@en,
         "Betaling og refusjon"@nb,
         "Betaling og refusjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:060003 a skos:Concept ;
+    skos:broader los:060001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:060013,
+        los:060014 ;
+    skos:prefLabel "Library"@en,
+        "Bibliotek"@nb,
+        "Bibliotek"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:060038 a skos:Concept ;
+    xkos:exclusionNote "Generell støtte til drift av frivillige og ideelle organisasjoner på tvers av fagområder hører under «Tilskudd til frivillige og ideelle organisasjoner»."@nb,
+        "Generell støtte til drift av frivillige og ideelle organisasjonar på tvers av fagområde høyrer under «Tilskot til frivillige og ideelle organisasjonar»."@nn ;
+    xkos:inclusionNote "Tilskudd og stipend til kunstnerisk arbeid og kulturaktivitet, blant annet kunstnerstipend, tilskudd til arrangementer og kulturprosjekter og driftsstøtte til kulturinstitusjoner og kulturorganisasjoner. Omfatter også investeringstilskudd til kulturbygg, blant annet spillemidler til bygging og ombygging av kulturlokaler."@nb,
+        "Tilskot og stipend til kunstnarleg arbeid og kulturaktivitet, mellom anna kunstnarstipend, tilskot til arrangement og kulturprosjekt og driftsstøtte til kulturinstitusjonar og kulturorganisasjonar. Omfattar òg investeringstilskot til kulturbygg, mellom anna spelemidlar til bygging og ombygging av kulturlokale."@nn ;
+    skos:altLabel "Kulturmidler"@nb,
+        "Kulturstøtte"@nb,
+        "Kulturtilskudd"@nb,
+        "Kulturmidlar"@nn,
+        "Kulturstøtte"@nn,
+        "Kulturtilskot"@nn ;
+    skos:broader los:060008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Grants for culture"@en,
+        "Tilskudd til kultur"@nb,
+        "Tilskot til kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:070003 a skos:Concept ;
