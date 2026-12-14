@@ -2,6 +2,8 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Vannscooter» (`130020`) er avviklet som eget tema. Vannscooter står fortsatt i «Omfatter» under «Fartøy» (`130017`). «Fritidsfartøy» (`130018`) har fått eksemplene motorbåter, seilbåter og robåter på bokmål og nynorsk. Den gjensidige «Se også»-henvisningen er fjernet. [#633](https://github.com/Informasjonsforvaltning/los/issues/633)
+- **Tidligere merking med «Vannscooter».** Vurder ressursen ut fra innholdet. Bruk «Fritidsfartøy» for veiledning om fritidsbruk og «Fartøy» for generell informasjon om fartøytypen. En oversikt over vannscootere brukt i redningsaksjoner kan merkes med både «Fartøy» og «Søk og redning».
 - Mellomnivået «Skip» (`130019`) er avviklet. «Passasjerskip» (`130039`), «Lasteskip» (`130040`), «Lekter» (`130041`) og «Fiskefartøy» (`130042`) ligger nå direkte under «Fartøy» (`130017`). Eksisterende merking med de fire fartøytypene kan beholdes. [#728](https://github.com/Informasjonsforvaltning/los/issues/728)
 - **Tidligere merking med «Skip».** Vurder hver ressurs ut fra innholdet. Bruk «Fartøy» for en generell oversikt over skip. Bruk én eller flere konkrete fartøytyper når ressursen gjelder disse særskilt. Det finnes ingen automatisk erstatning for `130019`.
 - «Universell utforming av digitale løsninger» er ny alternativ betegnelse på bokmål for «Universell utforming av IKT». «Omfatter» er presisert for «Digitalisering og IKT», «Gjennomføring i utdanning», «Læringsmiljø» og «Læringsmobilitet». «Omfatter ikke» for «Studier i utlandet» viser nå til «Læringsmobilitet» for ansattes undervisnings- og opplæringsopphold i utlandet. [#635](https://github.com/Informasjonsforvaltning/los/issues/635)
