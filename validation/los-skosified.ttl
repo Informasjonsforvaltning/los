@@ -178,6 +178,7 @@ los:002 a skos:Collection ;
         los:080031,
         los:080032,
         los:080033,
+        los:080034,
         los:080035,
         los:080036,
         los:080037,
@@ -4877,18 +4878,6 @@ los:080033 a skos:Concept ;
         "Fag- og sveineprøve"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:080034 a skos:Concept ;
-    xkos:exclusionNote "Særskilt språkopplæring som rett hører til Språk- og kommunikasjonsopplæring."@nb,
-        "Særskild språkopplæring som rett høyrer til Språk- og kommunikasjonsopplæring."@nn ;
-    xkos:inclusionNote "elever som har bodd kort tid i Norge, innføringstilbud, nyankomne elever"@nb,
-        "elevar som har budd kort tid i Noreg, innføringstilbod, nykomne elevar"@nn ;
-    skos:broader los:080004 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Introductory education in upper secondary education"@en,
-        "Innføringsopplæring i videregående opplæring"@nb,
-        "Innføringsopplæring i vidaregåande opplæring"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:080035 a skos:Concept ;
     xkos:inclusionNote "barnevernsinstitusjon, fengsel, helseinstitusjon"@nb,
         "barnevernsinstitusjon, fengsel, helseinstitusjon"@nn ;
@@ -6527,6 +6516,18 @@ los:080015 a skos:Concept ;
     skos:prefLabel "Kindergarten placement"@en,
         "Barnehageplass"@nb,
         "Barnehageplass"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:080034 a skos:Concept ;
+    xkos:exclusionNote "Særskilt språkopplæring som rett hører til Språk- og kommunikasjonsopplæring."@nb,
+        "Særskild språkopplæring som rett høyrer til Språk- og kommunikasjonsopplæring."@nn ;
+    xkos:inclusionNote "elever som har bodd kort tid i Norge, innføringstilbud, nyankomne elever"@nb,
+        "elevar som har budd kort tid i Noreg, innføringstilbod, nykomne elevar"@nn ;
+    skos:broader los:080004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Introductory education in upper secondary education"@en,
+        "Innføringsopplæring i videregående opplæring"@nb,
+        "Innføringsopplæring i vidaregåande opplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080044 a skos:Concept ;
