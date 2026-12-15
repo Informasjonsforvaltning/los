@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Ytelser ved dødsfall» (`120013`) har fått to direkte undertemaer på nivå 4. «Barnepensjon» (`120043`) dekker både folketrygden og tjenestepensjonsordninger. «Ytelser til gjenlevende ektefelle, partner eller samboer» (`120044`) omfatter blant annet omstillingsstønad og ektefellepensjon. Gravferdsstønad er fortsatt et eksempel under «Ytelser ved dødsfall». [#629](https://github.com/Informasjonsforvaltning/los/issues/629)
 - «Innsynsrett» (`020016`) er nå direkte medlem av «Stat» og «Fylkeskommune» i tillegg til «Kommune». Temaet ligger fortsatt under «Åpenhet og innsyn». [#632](https://github.com/Informasjonsforvaltning/los/issues/632)
 - «Matrikkel» (`090014`) har fått en «Omfatter»-merknad på bokmål og nynorsk. Den gir eksempler på registrerte opplysninger om fast eiendom og presiserer at temaet også omfatter matrikkelbrev. [#631](https://github.com/Informasjonsforvaltning/los/issues/631)
 - «Omfatter» for «Bygging og ombygging av skip og flyttbare innretninger» (`130044`) nevner nå også dokumentkontroll og tilsyn ved nybygg og ombygging på bokmål og nynorsk. En veiledning om dokumentkontroll ved ombygging av skip kan merkes med både dette temaet og «Tilsyn og sertifisering av fartøy» (`130045`). [#530](https://github.com/Informasjonsforvaltning/los/issues/530)

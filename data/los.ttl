@@ -2756,6 +2756,26 @@ los:120029 a skos:Concept ;
         "Førebygging av einsemd og sosial isolasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:120043 a skos:Concept ;
+    xkos:inclusionNote "Pensjon fra folketrygden eller en tjenestepensjonsordning til barn som har mistet én eller begge foreldrene."@nb,
+        "Pensjon frå folketrygda eller ei tenestepensjonsordning til barn som har mista éin eller begge foreldra."@nn ;
+    skos:broader los:120013 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Children's pension"@en,
+        "Barnepensjon"@nb,
+        "Barnepensjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120044 a skos:Concept ;
+    xkos:inclusionNote "Økonomiske ytelser som omstillingsstønad fra Nav og ektefellepensjon fra en tjenestepensjonsordning. Vilkårene følger av den enkelte ordningen."@nb,
+        "Økonomiske ytingar som omstillingsstønad frå Nav og ektefellepensjon frå ei tenestepensjonsordning. Vilkåra følgjer av den enkelte ordninga."@nn ;
+    skos:broader los:120013 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Benefits for a surviving spouse, partner or cohabitant"@en,
+        "Ytelser til gjenlevende ektefelle, partner eller samboer"@nb,
+        "Ytingar til attlevande ektefelle, partnar eller sambuar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:130004 a skos:Concept ;
     xkos:inclusionNote "personbil, varebil, lastebil, buss, motorsykkel, moped, traktor og vrakpant på motorvogn"@nb,
         "personbil, varebil, lastebil, buss, motorsykkel, moped, traktor og vrakpant på motorvogn"@nn ;
@@ -5370,18 +5390,6 @@ los:110028 a skos:Concept ;
         "Arbeidsgjevarrapportering"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120013 a skos:Concept ;
-    xkos:inclusionNote "barnepensjon, gravferdsstønad og ytelser til gjenlevende"@nb,
-        "barnepensjon, gravferdsstønad og ytingar til attlevande"@nn ;
-    skos:altLabel "Inntektssikring og utgiftsdekning ved dødsfall"@nb,
-        "Inntektssikring og utgiftsdekking ved dødsfall"@nn ;
-    skos:broader los:120002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Bereavement benefits"@en,
-        "Ytelser ved dødsfall"@nb,
-        "Ytingar ved dødsfall"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120014 a skos:Concept ;
     xkos:inclusionNote "alderspensjon, garantipensjon, tjenestepensjon og økonomiske ytelser ved høy alder"@nb,
         "alderspensjon, garantipensjon, tenestepensjon og økonomiske ytingar ved høg alder"@nn ;
@@ -7301,6 +7309,20 @@ los:120012 a skos:Concept ;
     skos:prefLabel "Pregnancy, birth and adoption benefits"@en,
         "Ytelser ved svangerskap, fødsel og adopsjon"@nb,
         "Ytingar ved svangerskap, fødsel og adopsjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120013 a skos:Concept ;
+    xkos:inclusionNote "barnepensjon, gravferdsstønad og ytelser til gjenlevende"@nb,
+        "barnepensjon, gravferdsstønad og ytingar til attlevande"@nn ;
+    skos:altLabel "Inntektssikring og utgiftsdekning ved dødsfall"@nb,
+        "Inntektssikring og utgiftsdekking ved dødsfall"@nn ;
+    skos:broader los:120002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120043,
+        los:120044 ;
+    skos:prefLabel "Bereavement benefits"@en,
+        "Ytelser ved dødsfall"@nb,
+        "Ytingar ved dødsfall"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:120015 a skos:Concept ;
