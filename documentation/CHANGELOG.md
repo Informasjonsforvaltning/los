@@ -2,6 +2,7 @@
 
 ## Endringer etter arbeidsutgave 3
 
+- «Tjenestepensjon» på bokmål og «tenestepensjon» på nynorsk er tatt ut av «Omfatter» for «Pensjon og ytelser ved høy alder» (`120014`). Tjenestepensjon kan også omfatte ytelser ved uførhet og dødsfall. «Alderspensjon» (`120039`) er beholdt både som eksempel og som direkte undertema. [#628](https://github.com/Informasjonsforvaltning/los/issues/628)
 - «Ytelser ved dødsfall» (`120013`) har fått to direkte undertemaer på nivå 4. «Barnepensjon» (`120043`) dekker både folketrygden og tjenestepensjonsordninger. «Ytelser til gjenlevende ektefelle, partner eller samboer» (`120044`) omfatter blant annet omstillingsstønad og ektefellepensjon. Gravferdsstønad er fortsatt et eksempel under «Ytelser ved dødsfall». [#629](https://github.com/Informasjonsforvaltning/los/issues/629)
 - «Innsynsrett» (`020016`) er nå direkte medlem av «Stat» og «Fylkeskommune» i tillegg til «Kommune». Temaet ligger fortsatt under «Åpenhet og innsyn». [#632](https://github.com/Informasjonsforvaltning/los/issues/632)
 - «Matrikkel» (`090014`) har fått en «Omfatter»-merknad på bokmål og nynorsk. Den gir eksempler på registrerte opplysninger om fast eiendom og presiserer at temaet også omfatter matrikkelbrev. [#631](https://github.com/Informasjonsforvaltning/los/issues/631)
