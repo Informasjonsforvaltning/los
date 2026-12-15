@@ -3702,7 +3702,7 @@ los:160002 a skos:Concept ;
     skos:altLabel "Digital tilgjengelighet"@nb,
         "Universell utforming av digitale løsninger"@nb,
         "Digital tilgjengelegheit"@nn ;
-    skos:broader los:160001 ;
+    skos:broader los:160004 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "ICT accessibility"@en,
         "Universell utforming av IKT"@nb,
@@ -6951,12 +6951,25 @@ los:160001 a skos:Concept ;
     xkos:inclusionNote "digital omstilling, digitalisering av tjenester og arbeidsprosesser, utvikling og innføring av digitale løsninger og bruk av informasjonsteknologi"@nb,
         "digital omstilling, digitalisering av tenester og arbeidsprosessar, utvikling og innføring av digitale løysingar og bruk av informasjonsteknologi"@nn ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:160002,
-        los:160003 ;
+    skos:narrower los:160003,
+        los:160004 ;
     skos:prefLabel "Digitalisation and ICT"@en,
         "Digitalisering og IKT"@nb,
         "Digitalisering og IKT"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:160004 a skos:Concept ;
+    xkos:inclusionNote "Tiltak for at alle skal kunne delta i det digitale samfunnet. Omfatter blant annet tilgang til teknologi, digital kompetanse, universell utforming av digitale løsninger, brukervennlighet, forståelig språk, digital veiledning og alternative måter å få tilgang til tjenester på."@nb,
+        "Tiltak for at alle skal kunne delta i det digitale samfunnet. Omfattar mellom anna tilgang til teknologi, digital kompetanse, universell utforming av digitale løysingar, brukarvennlegheit, forståeleg språk, digital rettleiing og alternative måtar å få tilgang til tenester på."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    skos:broader los:160001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:160002 ;
+    skos:prefLabel "Digital inclusion"@en,
+        "Digital inkludering"@nb,
+        "Digital inkludering"@nn ;
+    skos:related los:120006 ;
     euvoc:status concept-status:CURRENT .
 
 los:010006 a skos:Concept ;
@@ -8070,22 +8083,6 @@ los:110007 a skos:Concept ;
         "Meirverdiavgift"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120006 a skos:Concept ;
-    xkos:exclusionNote "Barn, unge, eldre, flyktninger og andre grupper blir uttrykt i underbegrep og søkeord, ikke som hovedstruktur."@nb,
-        "Barn, unge, eldre, flyktningar og andre grupper blir uttrykte i underbegrep og søkjeord, ikkje som hovudstruktur."@nn ;
-    xkos:inclusionNote "sosiale møteplasser, aktivitet, fellesskap, oppsøkende arbeid og forebygging av sosial isolasjon"@nb,
-        "sosiale møteplassar, aktivitet, fellesskap, oppsøkjande arbeid og førebygging av sosial isolasjon"@nn ;
-    skos:broader los:120001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120026,
-        los:120027,
-        los:120028,
-        los:120029 ;
-    skos:prefLabel "Social inclusion and participation"@en,
-        "Sosial inkludering og deltakelse"@nb,
-        "Sosial inkludering og deltaking"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:140006 a skos:Concept ;
     xkos:inclusionNote "anbud, konkurransegrunnlag, kunngjøring, kvalifikasjonskrav, tilbud, tildeling, kontrakt og leverandøroppfølging"@nb,
         "anbod, konkurransegrunnlag, kunngjering, kvalifikasjonskrav, tilbod, tildeling, kontrakt og leverandøroppfølging"@nn ;
@@ -8255,6 +8252,23 @@ los:120001 a skos:Concept ;
         "Sosial og økonomisk trygghet"@nb,
         "Sosial og økonomisk tryggleik"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:120006 a skos:Concept ;
+    xkos:exclusionNote "Barn, unge, eldre, flyktninger og andre grupper blir uttrykt i underbegrep og søkeord, ikke som hovedstruktur."@nb,
+        "Barn, unge, eldre, flyktningar og andre grupper blir uttrykte i underbegrep og søkjeord, ikkje som hovudstruktur."@nn ;
+    xkos:inclusionNote "sosiale møteplasser, aktivitet, fellesskap, oppsøkende arbeid og forebygging av sosial isolasjon"@nb,
+        "sosiale møteplassar, aktivitet, fellesskap, oppsøkjande arbeid og førebygging av sosial isolasjon"@nn ;
+    skos:broader los:120001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120026,
+        los:120027,
+        los:120028,
+        los:120029 ;
+    skos:prefLabel "Social inclusion and participation"@en,
+        "Sosial inkludering og deltakelse"@nb,
+        "Sosial inkludering og deltaking"@nn ;
+    skos:related los:160004 ;
     euvoc:status concept-status:CURRENT .
 
 los:130017 a skos:Concept ;

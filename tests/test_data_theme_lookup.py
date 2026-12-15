@@ -29,7 +29,7 @@ class DataThemeLookupTest(unittest.TestCase):
                 "020023", "020024", "020025", "020026",
                 "050002", "050029", "110011", "110022", "110015",
             ),
-            "SOCI": ("010003", "030003", "030017"),
+            "SOCI": ("010003", "030003", "030017", "160004"),
             "JUST": ("050008", "050035", "050037"),
             "EDUC": (
                 "060021", "060045", "060046", "060047",
@@ -71,6 +71,12 @@ class DataThemeLookupTest(unittest.TestCase):
     def test_individual_plan_has_no_fixed_data_theme(self):
         self.assertIn((LOS["050036"], SKOS.broader, LOS["050001"]), self.graph)
         self.assertEqual(self.suggestions("050036"), set())
+
+    def test_ict_accessibility_does_not_inherit_soci_from_digital_inclusion(self):
+        # Issue 736 leaves the choice of EU theme for accessibility data to the publisher.
+        self.assertEqual(set(self.graph.objects(LOS["160002"], SKOS.broader)), {LOS["160004"]})
+        self.assertNotIn((LOS["160002"], SKOS.broadMatch, EU.SOCI), self.graph)
+        self.assertEqual(self.suggestions("160002"), set())
 
     def test_information_management_has_no_fixed_data_theme(self):
         # Issue 640 leaves the choice of EU theme to the dataset publisher.
