@@ -5391,8 +5391,8 @@ los:110028 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:120014 a skos:Concept ;
-    xkos:inclusionNote "alderspensjon, garantipensjon, tjenestepensjon og økonomiske ytelser ved høy alder"@nb,
-        "alderspensjon, garantipensjon, tenestepensjon og økonomiske ytingar ved høg alder"@nn ;
+    xkos:inclusionNote "alderspensjon, garantipensjon og økonomiske ytelser ved høy alder"@nb,
+        "alderspensjon, garantipensjon og økonomiske ytingar ved høg alder"@nn ;
     skos:altLabel "Inntektssikring og utgiftsdekning ved oppnådd pensjonsalder"@nb,
         "Inntektssikring og utgiftsdekking ved oppnådd pensjonsalder"@nn ;
     skos:broader los:120002 ;
