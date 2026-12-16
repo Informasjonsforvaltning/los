@@ -1,33 +1,36 @@
 # Los publiseringspakke
 
-Denne pakken inneholder Los 4.0 – arbeidsutgave 3 som SKOS-vokabular, med Excel-master og valideringsresultater. Utgaven omfatter hele Los. Endringene siden arbeidsutgave 2 gjelder særlig utdanning, forskning, digitalisering, samfunnssikkerhet, naturfare, vassdrag og offentlig forvaltning. [Endringsloggen](documentation/CHANGELOG.md) viser hvilke temaer som er nye, flyttet eller presisert.
+**Los 4.0 – arbeidsutgave 4** omfatter hele vokabularet. «Film» og «Kino» har fått hvert sitt tema. «Universell utforming av IKT» ligger nå under «Digital inkludering». Utgaven inneholder også endringer innen blant annet skatt, helse og omsorg samt innreise og opphold. [Endringsloggen](documentation/CHANGELOG.md) viser endringene per fagområde og gir råd om eksisterende merking.
 
 ## Versjon
 
-Metadata i vokabularet angir:
-
-- `dct:hasVersion`: `4.0.0-rc.1.3`
-- `owl:versionInfo`: `Los 4.0 – arbeidsutgave 3`
-- `dct:issued`: `2026-12-09`
+| Egenskap | Verdi |
+| --- | --- |
+| `dct:hasVersion` | `4.0.0-rc.1.4` |
+| `owl:versionInfo` | Los 4.0 – arbeidsutgave 4 |
+| `dct:issued` | `2026-12-16` |
 
 Høringspakken for RC1 ble satt sammen 6. august 2026 og oppdatert 24. august 2026. Oppdateringen omfattet revidert struktur for drikkevanns-, spillvanns- og overvannsinfrastruktur, utvidet medlemskap i samlingen «Kommune» og en samlet kvalitetssikring av etiketter og inklusjonsmerknader på bokmål, nynorsk og engelsk.
 
 ## Innlasting og kvalitetssikring i Skosmos
 
-Etter fletting og bestått validering på `master` merkes den flettede versjonen med taggen `v4.0.0-rc.1.3`. Videre høringsarbeid kan fortsette på hovedgrenen. Når det er tid for manuell innlasting i Skosmos, bruk `data/los.ttl` fra taggen.
+Etter fletting og bestått validering på `master` merkes den flettede versjonen med taggen `v4.0.0-rc.1.4`. Bruk `data/los.ttl` fra denne taggen til manuell innlasting i Skosmos. Da kan arbeidet på hovedgrenen fortsette uavhengig av innlastingen.
 
-Etter innlasting kontrolleres først at «Versjon» viser **Los 4.0 – arbeidsutgave 3**. Bruk deretter disse stikkprøvene på bokmål:
+Kontroller først at «Versjon» viser **Los 4.0 – arbeidsutgave 4**. Prøv deretter disse oppslagene på bokmål.
 
-- **Utdanning og forskning.** Åpne «Internasjonalisering av utdanning» og finn «Læringsmobilitet». Kontroller at «Forskning» og «Digitalisering og IKT» vises som egne hovedtemaer.
-- **Samfunnssikkerhet.** Søk på «EPS» og «kriseteam» og kontroller treffene «Evakuering» og «Psykososial oppfølging ved kriser». Bruk sakene til å registrere resultatene. [#591](https://github.com/Informasjonsforvaltning/los/issues/591) · [#592](https://github.com/Informasjonsforvaltning/los/issues/592)
-- **Naturfare og vassdrag.** Finn «Meteorittnedslag» under «Vær og naturfare» og de tre skredtypene under «Skred». Søk på «Dam» og kontroller at «Demning» vises under «Vassdragsanlegg». [#604](https://github.com/Informasjonsforvaltning/los/issues/604) · [#605](https://github.com/Informasjonsforvaltning/los/issues/605) · [#607](https://github.com/Informasjonsforvaltning/los/issues/607)
-- **Offentlig forvaltning.** Søk på «Arkiv» og kontroller at «Dokumentasjonsforvaltning og arkiv» vises under «Demokrati og styresett».
+| Kontroll | Forventet resultat |
+| --- | --- |
+| Åpne «Kunst og kultur» | «Film» og «Kino» er to sidestilte temaer med «Se også» begge veier. Avgrensningen skal prøves med Norsk filminstitutt i [#738](https://github.com/Informasjonsforvaltning/los/issues/738). |
+| Søk på «Digital tilgjengelighet» | «Universell utforming av IKT» vises under «Digital inkludering», som ligger under «Digitalisering og IKT». [#736](https://github.com/Informasjonsforvaltning/los/issues/736) |
+| Søk på «frikort» | Både «Frikort for helsetjenester» og «Skattekort og frikort» skal være lette å finne. [#668](https://github.com/Informasjonsforvaltning/los/issues/668) |
+| Søk på «a-melding» og «lønnsrapportering» | Begge søkene gir treff på «Arbeidsgiverrapportering». [#672](https://github.com/Informasjonsforvaltning/los/issues/672) |
 
-Oppdater [arbeidssiden](docs/index.md) når innlastingen er bekreftet. Oppgi utgave `4.0.0-rc.1.3` og Los-tema ved tilbakemelding på denne pakken.
+Oppdater [arbeidssiden](docs/index.md) når innlastingen er bekreftet. Oppgi utgave `4.0.0-rc.1.4` og Los-tema ved tilbakemelding på denne pakken.
 
 ## Innhold
 
-- `data/los.ttl`: autoritativ Turtle-fil for publisering
+- `data/los.ttl` er Turtle-filen for publisering.
+- [`data/los-data-theme.csv`](data/los-data-theme.csv) gir forslag til EU-datatemaer for datasett merket med Los.
 - `source/los-source.xlsx`: Excel-kilden som Turtle-filen er basert på
 - `source/xkos-property-labels.ttl`: obligatoriske etiketter og beskrivelser for XKOS-egenskaper i brukergrensesnittet
 - `scripts/generate_turtle.py`: genererer Los-grafen fra Excel-kilden
@@ -76,13 +79,18 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 
 ## Nøkkeltall
 
-- 714 `skos:Concept`
-- 10 `skos:Collection`
-- 17 toppbegreper
-- 697 `skos:broader`
-- 697 inverse `skos:narrower`
-- 14 «Se også»-koblinger, publisert som 28 `skos:related`-tripler
-- 7 873 RDF-tripler
+| Innhold | Antall |
+| --- | ---: |
+| Temaer (`skos:Concept`) | 756 |
+| Hovedtemaer | 17 |
+| Samlinger (`skos:Collection`) | 10 |
+| Koblinger til overordnet tema (`skos:broader`) | 739 |
+| Koblinger til underordnet tema (`skos:narrower`) | 739 |
+| Gjensidige «Se også»-koblinger | 18 |
+| `skos:related`-tripler | 36 |
+| Direkte koblinger til EUs datatemaer (`skos:broadMatch`) | 40 |
+| Los-temaer med forslag i oppslagstabellen | 83 |
+| RDF-tripler i alt | 8 521 |
 
 `xkos:belongsTo` er ikke tatt med i denne utgaven.
 
@@ -98,7 +106,7 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 - Samsvar med Excel-kilden og statisk RDF: identisk graf
 - `skos:prefLabel`/`skos:altLabel`-kollisjoner: ingen
 - Inklusjons- og eksklusjonsmerknader uten parallelltekst på bokmål og nynorsk: ingen
-- Skosify fullførte med 7 873 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
+- Skosify fullførte med 8 521 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
 
 Skosify-loggen inneholder informative meldinger om at verktøyet ikke transformerer enkelte XKOS- og EUVoc-egenskaper. Egenskapene er beholdt.
 

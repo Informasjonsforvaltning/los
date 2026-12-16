@@ -1,6 +1,6 @@
 # Validering av Los
 
-Arbeidsutgave `4.0.0-rc.1.3` ble validert 9. desember 2026. Hele vokabularet inngår i kontrollen, med 714 temaer, 10 samlinger og 17 toppbegreper.
+Arbeidsutgave `4.0.0-rc.1.4` ble validert 16. desember 2026. Kontrollen omfatter hele vokabularet med 756 temaer, 10 samlinger og 17 toppbegreper.
 
 ## RDF-syntaks
 
@@ -27,7 +27,7 @@ pyshacl -s validation/los-shapes.ttl -f human data/los.ttl
 
 ## Skosify
 
-Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 7 873 tripler.
+Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 8 521 tripler.
 
 ```bash
 skosify --no-enrich-mappings -o validation/los-skosified.ttl \
@@ -60,6 +60,10 @@ Følgende er kontrollert programmatisk:
 - at `los:010005`, `los:010006`, `los:010007`, `los:010009` og `los:010012` har samordnet begrepsidentitet på bokmål, nynorsk og engelsk
 - at «Kvalifiseringsprogram» og «Arbeidsrettet oppfølging» fortsatt er direkte underordnet «Arbeidsmarkedstiltak»
 - at verdien `3235` ikke forekommer i `euvoc:comment` i tema 14
+
+## Oppslag i EUs datatemaer
+
+[Oppslagstabellen](../data/los-data-theme.csv) har én rad for hver av 83 lokale ID-er. For 40 temaer er kilden en direkte `skos:broadMatch`. For 43 temaer er kilden et overordnet tema. «Film» og «Kino» gir hver sitt direkte oppslag på `EDUC`. «Digital inkludering» gir `SOCI`, og «Universell utforming av IKT» har ingen automatisk anbefaling.
 
 ## SKOS Play
 
