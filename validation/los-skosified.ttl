@@ -71,7 +71,6 @@ los:001 a skos:Collection ;
         los:060013,
         los:060014,
         los:060015,
-        los:060016,
         los:060021,
         los:060022,
         los:060023,
@@ -83,6 +82,8 @@ los:001 a skos:Collection ;
         los:060034,
         los:060035,
         los:060038,
+        los:060052,
+        los:060053,
         los:070024,
         los:070025,
         los:070026,
@@ -171,6 +172,7 @@ los:002 a skos:Collection ;
         los:060003,
         los:060022,
         los:060038,
+        los:060052,
         los:080004,
         los:080005,
         los:080028,
@@ -242,6 +244,8 @@ los:003 a skos:Collection ;
         los:050021,
         los:060022,
         los:060038,
+        los:060052,
+        los:060053,
         los:070010,
         los:070011,
         los:070012,
@@ -4526,14 +4530,6 @@ los:060014 a skos:Concept ;
         "Lån og reservasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:060016 a skos:Concept ;
-    skos:broader los:060004 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Film and cinema"@en,
-        "Film og kino"@nb,
-        "Film og kino"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:060021 a skos:Concept ;
     xkos:inclusionNote "Museenes innsamling, dokumentasjon, bevaring og formidling av samlinger. Omfatter også publikumstilbud som omvisninger og undervisningsopplegg ved museer."@nb,
         "Innsamling, dokumentasjon, bevaring og formidling av museumssamlingar. Omfattar òg publikumstilbod som omvisingar og undervisningsopplegg ved museum."@nn ;
@@ -7201,6 +7197,18 @@ los:060022 a skos:Concept ;
         "Kulturarv og kulturminne"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:060053 a skos:Concept ;
+    xkos:inclusionNote "Kinodrift, kinotilbud, kinoprogram, filmvisninger på kino og tiltak for å utvikle kinotilbudet."@nb,
+        "Kinodrift, kinotilbod, kinoprogram, filmframsyningar på kino og tiltak for å utvikle kinotilbodet."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    skos:broader los:060004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Cinema"@en,
+        "Kino"@nb,
+        "Kino"@nn ;
+    skos:related los:060052 ;
+    euvoc:status concept-status:CURRENT .
+
 los:070005 a skos:Concept ;
     skos:broader los:070001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7611,6 +7619,18 @@ los:060038 a skos:Concept ;
     skos:prefLabel "Grants for culture"@en,
         "Tilskudd til kultur"@nb,
         "Tilskot til kultur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:060052 a skos:Concept ;
+    xkos:inclusionNote "Utvikling, produksjon, distribusjon og formidling av film, blant annet spillefilm, dokumentarfilm, kortfilm og animasjonsfilm."@nb,
+        "Utvikling, produksjon, distribusjon og formidling av film, mellom anna spelefilm, dokumentarfilm, kortfilm og animasjonsfilm."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
+    skos:broader los:060004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Film"@en,
+        "Film"@nb,
+        "Film"@nn ;
+    skos:related los:060053 ;
     euvoc:status concept-status:CURRENT .
 
 los:070003 a skos:Concept ;
@@ -9026,28 +9046,6 @@ los:050002 a skos:Concept ;
         "Identitet og folkeregistrering"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:060004 a skos:Concept ;
-    xkos:inclusionNote "Kunstnerisk virksomhet, kulturliv, kulturformidling og arbeid med kulturarv."@nb,
-        "Kunstnarleg verksemd, kulturliv, kulturformidling og arbeid med kulturarv."@nn ;
-    skos:broader los:060001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:060015,
-        los:060016,
-        los:060017,
-        los:060018,
-        los:060019,
-        los:060020,
-        los:060022,
-        los:060045,
-        los:060046,
-        los:060047,
-        los:060049,
-        los:060050 ;
-    skos:prefLabel "Arts and culture"@en,
-        "Kunst og kultur"@nb,
-        "Kunst og kultur"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:150003 a skos:Concept ;
     xkos:inclusionNote "veinett, bro, tunnel, parkering, rasteplass, lade- og drivstoffstasjoner for kjøretøy, gatelys og teknisk veiutstyr"@nb,
         "vegnett, bru, tunnel, parkering, rasteplass, lade- og drivstoffstasjonar for køyretøy, gatelys og teknisk vegutstyr"@nn ;
@@ -9066,6 +9064,29 @@ los:150003 a skos:Concept ;
     skos:prefLabel "Road infrastructure"@en,
         "Veginfrastruktur"@nb,
         "Veginfrastruktur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:060004 a skos:Concept ;
+    xkos:inclusionNote "Kunstnerisk virksomhet, kulturliv, kulturformidling og arbeid med kulturarv."@nb,
+        "Kunstnarleg verksemd, kulturliv, kulturformidling og arbeid med kulturarv."@nn ;
+    skos:broader los:060001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:060015,
+        los:060017,
+        los:060018,
+        los:060019,
+        los:060020,
+        los:060022,
+        los:060045,
+        los:060046,
+        los:060047,
+        los:060049,
+        los:060050,
+        los:060052,
+        los:060053 ;
+    skos:prefLabel "Arts and culture"@en,
+        "Kunst og kultur"@nb,
+        "Kunst og kultur"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100001 a skos:Concept ;
