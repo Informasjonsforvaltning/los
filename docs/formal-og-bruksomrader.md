@@ -37,6 +37,12 @@ En kommune kan merke søknadstjenesten for barnehageplass, en veiledning om oppt
 
 En virksomhet kan bruke samme temastruktur i tjenestekataloger, datakataloger og interne oversikter. Et API som formidler ventelistetall, kan også merkes med «Barnehageplass». Skal katalogen vise hvilket datasett en tjeneste bruker, eller hvilken tjeneste en veileder beskriver, må virksomheten oppgi disse forbindelsene særskilt.
 
+### Gjenbruk av temamerking i arkiv
+
+En kommune merker dokumenter om byggesøknader med «Byggesak». Når merkingen følger dokumentene ved avlevering, kan arkivet bruke den på nytt ved publisering. Da kan en bruker finne byggesaker fra flere kommuner med ett temasøk, selv om kommunene har brukt ulike saksbehandlingssystemer.
+
+Med temaets identifikator og versjonsnummeret til Los-utgaven kommunen brukte, kan en arkivar senere se hva temaet omfattet og hvor det lå i hierarkiet.
+
 ### Eksempler fra samfunnssikkerhet og beredskap
 
 «Samfunnssikkerhet og beredskap» var et hovedtema også i Los 3. I Los 4 har blant annet «Beredskapsanalyse» og «CBRNE-hendelser» fått egne temaer. Tre eksempler viser hvordan fagmiljøenes og innbyggernes behov påvirker utvalget av temaer og valget av navn.
