@@ -17,6 +17,20 @@ Los inngår i Digdirs [Rammeverk for informasjonsforvaltning](https://www.digdir
 
 ## 2 Verdi og sentrale bruksområder
 
+### Nytte for den enkelte virksomhet
+
+En virksomhet kan ha nytte av Los uavhengig av hvor mange andre virksomheter som har tatt det i bruk.
+
+Los gir virksomheten en felles tematisk struktur som kan brukes på tvers av egne tjenester, datasett, informasjonsressurser og systemer. Dette kan gi bedre oversikt over virksomhetens ressurser og gjøre klassifiseringen mindre avhengig av organisering og tekniske løsninger.
+
+Ved å ta i bruk et åpent, flerspråklig og felles forvaltet vokabular kan virksomheten redusere behovet for å utvikle og vedlikeholde egne tematiske inndelinger. Virksomheten kan samtidig beholde egne fagspesifikke vokabularer og koble disse til Los.
+
+### Økt nytte ved utbredelse
+
+Når flere virksomheter tar Los i bruk, øker mulighetene for å finne, dele og sammenstille ressurser på tvers av virksomheter, sektorer og forvaltningsnivåer.
+
+En virksomhet som allerede har klassifisert sine ressurser med Los, kan dermed få ytterligere nytte av merkingen etter hvert som andre tar vokabularet i bruk.
+
 ### Tematisk oversikt over tjenester og ressurser
 
 En kommune kan merke søknadstjenesten for barnehageplass, en veiledning om opptak og et datasett over ventelister med temaet «Barnehageplass». En annen kommune kan bruke samme tema på sine ressurser. Da kan en felles katalog vise veiledninger fra flere kommuner eller samle alle ressursene om barnehageplass på ett sted.
