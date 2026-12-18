@@ -1,95 +1,130 @@
-# Formål verdi og bruksområder for Los 4
+# Formål, verdi og bruksområder for Los 4
 
-> **Status:** Redaktørens utkast<br>
-> **Grunnlag:** Los 4.0 RC1<br>
-> **Merknad:** Dokumentet er gjeldende arbeidsgrunnlag, men kan endres etter behandling av høringssvar.
-
+> **Redaktørens utkast**<br>
+> Revidert etter høringen av Los 4.0 RC1. Eksemplene bygger på [arbeidsutgave 4](https://github.com/Informasjonsforvaltning/los/tree/v4.0.0-rc.1.4).
 
 ## 1 Formål
 
-Los er et felles tematisk vokabular for offentlig sektor. Det brukes til å klassifisere tjenester, datasett, informasjon og andre ressurser etter hva de handler om. Felles begreper og identifikatorer gjør det lettere å finne og sammenstille ressurser på tvers av virksomheter og systemer.
+Los er et felles tematisk vokabular for offentlig sektor. Virksomheter bruker Los til å klassifisere tjenester, datasett, informasjon og andre ressurser etter hva de handler om. Felles temaer og identifikatorer gjør det lettere å finne og sammenstille ressurser på tvers av virksomheter og systemer.
 
-Los 4 skal gi en stabil tematisk struktur som er uavhengig av hvordan ansvar og oppgaver er organisert. Dette er særlig relevant for kommuner og andre offentlige virksomheter som tilbyr sammenlignbare tjenester, men har ulik organisering. Klassifiseringen kan følge ressursene selv om organisasjonen eller systemene endres.
+Los 3 la stor vekt på å hjelpe innbyggere med å finne offentlige tjenester og informasjon. Los 4 skal også dekke virksomhetenes eget fagarbeid.
 
-Los skal også fungere som en felles tematisk overbygning. Virksomhets- og sektorvokabularer kan kobles til Los og dermed inngå i en større sammenheng uten å miste sin faglige struktur og detaljeringsgrad. Los inngår som et produkt i Rammeverk for informasjonsforvaltning.
+I Los 4 tar vi utgangspunkt i hva offentlige virksomheter trenger å klassifisere og finne igjen på tvers av tjenester, datasett og informasjon. Det er førende for hvilke temaer vi tar inn, hvor de plasseres i hierarkiet, og hvilke navn de får. Samtidig skal innbyggerne kunne finne fram med ord de kjenner. Det ivaretar vi gjennom forståelige temanavn, alternative søkeord og samlinger knyttet til livshendelser.
 
+Kommuner kan organisere den samme oppgaven på ulike måter. Når de klassifiserer ressursene etter tema, kan de beholde merkingen selv om ansvaret flyttes til en annen avdeling eller kommunen bytter system.
+
+Los inngår i Digdirs [Rammeverk for informasjonsforvaltning](https://www.digdir.no/informasjonsforvaltning/rammeverk-informasjonsforvaltning/3626). Virksomheter og sektorer kan koble egne vokabularer til Los og beholde den faglige detaljeringen de trenger.
 
 ## 2 Verdi og sentrale bruksområder
 
-For den enkelte virksomhet ligger verdien i bedre tematisk oversikt og muligheten til å bruke samme klassifisering i flere løsninger. Når flere virksomheter bruker Los, kan informasjon også finnes, deles og sammenstilles på tvers av virksomheter og forvaltningsnivåer. Verdien avhenger av at ressursene faktisk klassifiseres, og at begrepene brukes på en konsistent måte.
+### Nytte for den enkelte virksomhet
 
+En virksomhet kan ha nytte av Los uavhengig av hvor mange andre virksomheter som har tatt det i bruk.
+
+Los gir virksomheten en felles tematisk struktur som kan brukes på tvers av egne tjenester, datasett, informasjonsressurser og systemer. Dette kan gi bedre oversikt over virksomhetens ressurser og gjøre klassifiseringen mindre avhengig av organisering og tekniske løsninger.
+
+Ved å ta i bruk et åpent, flerspråklig og felles forvaltet vokabular kan virksomheten redusere behovet for å utvikle og vedlikeholde egne tematiske inndelinger. Virksomheten kan samtidig beholde egne fagspesifikke vokabularer og koble disse til Los.
+
+### Økt nytte ved utbredelse
+
+Når flere virksomheter tar Los i bruk, øker mulighetene for å finne, dele og sammenstille ressurser på tvers av virksomheter, sektorer og forvaltningsnivåer.
+
+En virksomhet som allerede har klassifisert sine ressurser med Los, kan dermed få ytterligere nytte av merkingen etter hvert som andre tar vokabularet i bruk.
 
 ### Tematisk oversikt over tjenester og ressurser
 
-Los kan brukes i tjenestekataloger, datakataloger, interne oversikter og tjenesteplattformer. Ved å klassifisere tjenester, datasett, API-er og informasjonsressurser etter samme vokabular kan virksomheten se hvilke ressurser som hører til et tema, uavhengig av ansvarlig enhet eller system. Dette kan redusere behovet for parallelle lokale kategoristrukturer.
+En kommune kan merke søknadstjenesten for barnehageplass, en veiledning om opptak og et datasett over ventelister med temaet «Barnehageplass». En annen kommune kan bruke samme tema på sine ressurser. Da kan en felles katalog vise veiledninger fra flere kommuner eller samle alle ressursene om barnehageplass på ett sted.
 
-En kommune kan for eksempel klassifisere en tjeneste innen et tema i Los, og bruke samme tema for relevante datasett og veiledningssider. En tematisk oversikt kan da vise disse ressursene samlet selv om de forvaltes av forskjellige avdelinger. En annen kommune kan bruke samme Los-begrep for sine tilsvarende ressurser, slik at de også kan finnes og sammenstilles på tvers av kommunene.
+En virksomhet kan bruke samme temastruktur i tjenestekataloger, datakataloger og interne oversikter. Et API som formidler ventelistetall, kan også merkes med «Barnehageplass». Skal katalogen vise hvilket datasett en tjeneste bruker, eller hvilken tjeneste en veileder beskriver, må virksomheten oppgi disse forbindelsene særskilt.
 
-Felles tematisk klassifisering viser at ressursene handler om samme tema. Den sier ikke i seg selv at et bestemt datasett brukes av en bestemt tjeneste, eller at en veiledningsside beskriver denne tjenesten. Slike direkte relasjoner må beskrives separat.
+### Gjenbruk av temamerking i arkiv
 
+En kommune merker dokumenter om byggesøknader med «Byggesak». Når merkingen følger dokumentene ved avlevering, kan arkivet bruke den på nytt ved publisering. Da kan en bruker finne byggesaker fra flere kommuner med ett temasøk, selv om kommunene har brukt ulike saksbehandlingssystemer.
+
+Med temaets identifikator og versjonsnummeret til Los-utgaven kommunen brukte, kan en arkivar senere se hva temaet omfattet og hvor det lå i hierarkiet.
+
+### Eksempler fra samfunnssikkerhet og beredskap
+
+«Samfunnssikkerhet og beredskap» var et hovedtema også i Los 3. I Los 4 har blant annet «Beredskapsanalyse» og «CBRNE-hendelser» fått egne temaer. Tre eksempler viser hvordan fagmiljøenes og innbyggernes behov påvirker utvalget av temaer og valget av navn.
+
+- **Beredskapsanalyse.** En kommune vurderer hvor mange som kan trenge hjelp til å evakuere ved flom, og om den har nok personell og kjøretøy. Analysen er en del av kommunens eget beredskapsarbeid. Et felles tema gjør det mulig å finne og sammenstille slike analyser fra flere kommuner.
+- **CBRNE-hendelser.** Fagbetegnelsen dekker hendelser med kjemiske stoffer (C), biologiske stoffer (B), radioaktive stoffer eller strålekilder (R), nukleært materiale (N) og eksplosiver (E). Både en felles beredskapsplan for flere etater og en veileder om behandling av personskader ved slike hendelser kan merkes med «CBRNE-hendelser». Temaet har én plass under «Samfunnssikkerhet og beredskap». Veilederen kan i tillegg merkes med et relevant helsetema.
+- **Psykososial oppfølging ved kriser.** Temanavnet beskriver hjelpen til rammede, pårørende og etterlatte, uavhengig av hvem som gir den. Innbyggere kan finne temaet ved å søke på «kriseteam», et ord mange kjenner fra før.
 
 ### Porteføljeoversikt og analyse
 
-Hierarkiet i Los 4 gjør det mulig å sammenstille klassifiserte ressurser under mer overordnede temaområder. Virksomheten kan dermed få oversikt over hvordan tjeneste- og ressursporteføljen fordeler seg tematisk, både på detaljert og overordnet nivå.
+En virksomhet kan bruke temahierarkiet til å se hvordan tjenester, datasett og andre ressurser fordeler seg på fagområder. Den kan for eksempel samle ressurser om beredskap og deretter undersøke hvilke som handler om beredskapsanalyse.
 
-Hvert begrep har én entydig plassering i hierarkiet, mens en ressurs kan klassifiseres med flere begreper når den handler om flere tema. Ved telling og analyse må det derfor tas hensyn til at samme ressurs kan inngå i flere tematiske oversikter.
+Hvert Los-tema har én plass i hierarkiet. En ressurs kan ha flere temaer. Den som teller ressurser på tvers av temaer, må derfor ta høyde for at samme ressurs kan bli telt flere ganger.
 
-En felles klassifisering kan også støtte sammenstilling mellom virksomheter. På sikt kan dette gi grunnlag for enkelte former for rapportering. Los er likevel ikke et rapporteringssystem, og enklere rapportering er et mulig framtidig bruksområde, ikke en dokumentert gevinst ved Los 4.
+Virksomheter som bruker temaene på samme måte, kan sammenstille oversiktene sine. På sikt kan slike oversikter gi grunnlag for rapportering. Det gjenstår å dokumentere i hvilken grad Los 4 kan forenkle rapporteringen.
 
+### Søk, filtrering og navigasjon
 
-### Søk filtrering og navigasjon
+En innbygger kan søke etter et tema uten å vite hvilken virksomhet som har ansvaret. En katalog kan bruke de samme temaene til søk, filtrering og navigasjon.
 
-Los kan gi tematiske innganger, søkefiltre og navigasjon i nettsteder, portaler og kataloger. Brukeren kan finne ressurser ut fra tema uten å kjenne virksomhetens organisering. Samme klassifisering kan brukes i flere grensesnitt og løsninger.
+Et **søkeord** er et ord eller uttrykk en bruker skriver i søkefeltet. En **alternativ betegnelse** er et annet navn på samme tema. «Digital tilgjengelighet» er en alternativ betegnelse for «Universell utforming av IKT». «Nettsteder» kan også være et nyttig søkeord. Det står som et eksempel i merknaden «Omfatter» og beskriver bare en del av temaet. Hvilke ord som gir treff, avhenger av hvilke opplysninger søketjenesten bruker.
 
-Søk og fremfinning var sentrale formål i tidligere versjoner av Los og er fortsatt relevante. I Los 4 er de ikke alene styrende for hierarkiet. Strukturen skal også fungere for klassifisering, oversikt og gjenbruk på tvers av anvendelser.
-
-Samlinger gir alternative innganger til utvalgte Los-begreper uten å endre plasseringen i hovedhierarkiet. Los har blant annet samlinger knyttet til livshendelser og forvaltningsnivåer. Andre tverrgående grupperinger kan utvikles når det finnes et tydelig behov.
-
+Samlinger gir flere innganger til temaene uten å endre hierarkiet. «Barnehageplass» inngår både i «Få barn» og «Kommune». Den første samlingen viser en livshendelse der temaet er relevant. Den andre viser at kommunen har en konkret oppgave på området. Hvilken kommune som tilbyr en bestemt tjeneste, oppgis i tjenestebeskrivelsen.
 
 ### Klassifisering med støtte fra KI
 
-KI kan brukes til å analysere ressursbeskrivelser og foreslå relevante Los-begreper. Los gir da et felles, forvaltet referansegrunnlag for resultatene, uavhengig av hvilken KI-løsning virksomheten bruker. Dette kan redusere behovet for manuell klassifisering og gjøre resultatene lettere å gjenbruke over tid og mellom systemer.
-
-En KI-løsning kan for eksempel foreslå ett eller flere Los-begreper ut fra beskrivelsen av en tjeneste. Klassifiseringen kan deretter knyttes til begrepenes identifikatorer. KI kan også lage kategorier uten et kontrollert vokabular, men slike kategorier gir ikke i seg selv et felles referansegrunnlag på tvers av virksomheter.
-
+Kunstig intelligens (KI) kan foreslå Los-temaer ut fra beskrivelsen av en tjeneste eller et datasett. En redaktør kan vurdere forslagene mot temaenes plassering og merknader og lagre identifikatorene til de valgte temaene. Det kan redusere det manuelle arbeidet og gjøre merkingen gjenbrukbar på tvers av systemer, også når virksomhetene bruker ulike KI-løsninger.
 
 ## 3 Samspill med andre vokabularer og klassifikasjoner
 
-Los skal kunne brukes sammen med vokabularer og klassifikasjoner som dekker mer detaljerte eller andre faglige behov. En virksomhet kan ha et lokalt vokabular for egen portefølje, mens en sektor kan ha en felles klassifikasjon med større faglig presisjon. Koblinger til Los kan gi en felles tematisk inngang til ressursene som er beskrevet med disse strukturene.
+### Felles temaer og faglig detaljering
 
-Standarder og spesifikasjoner kan legge til rette for eller anbefale bruk av Los som tematisk metadata. Dette er noe annet enn å koble begreper mellom vokabularer: Standardene beskriver hvordan ressurser skal beskrives, mens Los gir temaene som beskrivelsene kan vise til.
+En sektor kan trenge en mer detaljert klassifikasjon enn den Los tilbyr. Ved å koble fagbegreper i sektorens vokabular til relevante Los-temaer kan virksomhetene finne ressurser på tvers av sektorer og samtidig søke mer presist i egne systemer.
 
-Koblinger mellom begreper i ulike vokabularer uttrykkes gjennom mapping. De må bygge på en reell semantisk sammenheng og ikke uttrykke sterkere samsvar enn det er faglig grunnlag for. En kobling innebærer derfor ikke nødvendigvis at to begreper betyr nøyaktig det samme. Klassifikasjoner som er utviklet for ulike formål, kan bare delvis samsvare.
+Å koble begreper i ulike vokabularer kalles ofte mapping. Koblingen skal uttrykke hvor godt innholdet samsvarer. Et fagbegrep kan for eksempel dekke bare en del av et Los-tema. Like betegnelser alene er ikke nok til å fastslå at innholdet er det samme.
 
-Los publiseres maskinlesbart som SKOS. For at koblinger til andre vokabularer skal kunne utnyttes i systemer, er det viktig at også disse har stabile identifikatorer, maskinlesbart innhold og tydelig informasjon om versjon og forvaltning. Åpen tilgang, vilkår for viderebruk og tilgjengelige mappinger gjør samspillet enklere.
+Los publiseres maskinlesbart i [SKOS](https://www.w3.org/TR/skos-primer/). Hvert Los-tema representeres som `skos:Concept` med en egen identifikator. Det gjør at flere virksomheter kan vise til det samme temaet, også når de bruker ulike språk. For å gjenbruke koblinger over tid trenger brukerne stabile identifikatorer, opplysninger om versjon og forvaltningsansvar og tydelige vilkår for viderebruk.
 
-Mapping til relevante europeiske vokabularer kan på sikt gjøre det lettere å gjenbruke nasjonal tematisk klassifisering i europeiske sammenhenger. Slike koblinger skal kunne etableres uten at de europeiske strukturene bygges inn i Los-hierarkiet. Europeisk mapping er et mulig utviklingsområde, ikke et styrende formål for Los 4.
+### Los og EUs datatemaer
 
+[DCAT-AP-NO](https://data.norge.no/specification/dcat-ap-no) beskriver hvordan utgivere skal angi tema i en datasettbeskrivelse. Utgiveren skal oppgi minst ett tema fra EUs vokabular *Data Theme* og bør i tillegg oppgi et Los-tema.
+
+Digdir forvalter koblinger mellom utvalgte Los-temaer og EUs datatemaer. [Oppslagstabellen for arbeidsutgave 4](https://github.com/Informasjonsforvaltning/los/blob/v4.0.0-rc.1.4/data/los-data-theme.csv) gir forslag til EU-tema. Et forslag kan bygge på en direkte kobling eller på en kobling fra et overordnet Los-tema der det er faglig begrunnet. Los beholder sitt eget temahierarki.
+
+For et datasett om barnevernsinstitusjoner foreslår tabellen EUs «Befolkning og samfunn» (`SOCI`) via det overordnede temaet «Barnevern». Hvis forslaget passer, oppgir utgiveren identifikatorene for både «Barnevernsinstitusjon» og «Befolkning og samfunn» som verdier i `dcat:theme`. Koblingen i Los legger ikke automatisk EU-temaet inn i datasettbeskrivelsen.
+
+Utgiveren vurderer alltid hva datasettet handler om. Dette gjelder både åpne og beskyttede datasett. Opplysninger om hvem som kan få tilgang, beskrives separat.
 
 ## 4 Avgrensninger
 
-Hovedhierarkiet i Los skal først og fremst svare på spørsmålet: Hva handler denne tjenesten eller ressursen om? Opplysninger om ansvarlig virksomhet, målgruppe, geografi, tjenestetype, status og prosesser må normalt beskrives gjennom andre metadata eller vokabularer.
+### Hva handler ressursen om?
 
-Los inneholder ikke fullstendige faglige definisjoner av alle begrepene og er ikke en ontologi eller en fullstendig informasjonsmodell. Den semantiske verdien ligger først og fremst i felles betegnelser, stabile identifikatorer og en forvaltet tematisk struktur. Dette gjelder både når mennesker og maskiner bruker vokabularet.
+Los beskriver temaet for en ressurs. Ansvarlig virksomhet, målgruppe, geografi, ressurstype, status og arbeidsprosess beskrives normalt gjennom andre metadata. Det samme gjelder den tekniske løsningen. Et vedtak om barnehageplass har fortsatt «Barnehageplass» som tema når kommunen sender det via en digital postkasse.
 
-Los skal heller ikke dekke all faglig detaljering eller gjenspeile oppbygningen av én virksomhet, ett nettsted eller én løsning. Stabile tema- og fagområder skal være utgangspunktet for hierarkiet. Behov knyttet til konkrete tjenester, systemer eller midlertidige ordninger må vurderes opp mot dette formålet.
+Å inngå og å avslutte en leieavtale hører begge under «Leie av bolig». Hvilke handlinger en person kan utføre på vegne av en annen, må framgå av fullmakten og løsningen der den brukes. Temamerkingen gir i seg selv ingen rettigheter.
 
-Behov for større detaljgrad skal likevel ikke automatisk regnes som lokale. Dersom behovet deles av flere virksomheter eller en sektor, bør det vurderes om det best løses gjennom videreutvikling av Los eller et felles sektorvokabular. Felles behov bør så langt som mulig løses felles.
+### Temaer, betegnelser og fagbegreper
 
-Før hierarkiet utvides, bør det vurderes om behovet kan dekkes gjennom eksisterende begreper, klassifisering med flere begreper, samlinger, supplerende metadata eller kobling til andre vokabularer. De nærmere reglene for begreper, hierarki og samlinger er beskrevet i dokumentet «Los 4 – design- og modelleringsprinsipper».
+Los er et tematisk vokabular for klassifisering. Temaene avgrenses gjennom betegnelser, plassering i hierarkiet, relasjoner og merknader.
 
+Et **Los-tema** er et avgrenset emne vi bruker til å klassifisere ressurser. «Barnehageplass» er ett slikt tema. Det kan omfatte flere **fagbegreper**, som opptak, venteliste og foreldrebetaling. En begrepskatalog kan beskrive hva hvert av disse begrepene betyr i barnehagesektoren.
+
+En **betegnelse** er et ord eller uttrykk vi bruker som navn på et tema eller et begrep. Et tema kan ha flere betegnelser på samme språk. Den foretrukne betegnelsen er temanavnet.
+
+Terminologiske definisjoner av fagbegreper hører normalt hjemme i begrepskataloger og fagspesifikke vokabularer. Slike begreper kan kobles til relevante temaer i Los når det finnes et faglig grunnlag for det.
+
+### Hvor detaljert skal Los være?
+
+Et eget tema er aktuelt når flere virksomheter har et konkret behov for å finne eller sammenstille ressurser særskilt, temaet er stabilt over tid og dagens inndeling blir for grov. Behovet kan være felles for flere virksomheter i én sektor.
+
+Før redaksjonen utvider hierarkiet, vurderer den om behovet kan dekkes med eksisterende temaer, flere temaer på samme ressurs, alternative betegnelser, merknader, samlinger eller supplerende metadata. Et sektorvokabular kan også gi den nødvendige detaljeringen. [Design- og modelleringsprinsippene](design-og-modelleringsprinsipper.md) beskriver hvordan redaksjonen vurderer slike behov.
 
 ## 5 Videre utvikling og innspill fra brukerne
 
-Los skal være et forvaltet og relativt stabilt vokabular. Videre utvikling bør bygge på dokumenterte behov og erfaringer fra praktisk bruk. Digdir er derfor avhengig av at virksomheter melder inn mangler og forslag til forbedringer.
+Digdir videreutvikler Los på grunnlag av dokumenterte behov og erfaringer fra praktisk bruk. Målet er at virksomhetene skal kunne bruke merkingen over tid, også når tjenester og systemer endrer seg.
 
-Innspill bør beskrive behovet, hvilke virksomheter eller bruksområder det gjelder, og hvorfor eksisterende begreper eller andre mekanismer ikke er tilstrekkelige. Forslag kan gjelde nye begreper, endringer i struktur, alternative betegnelser, samlinger eller koblinger til andre vokabularer.
+Du kan [kommentere en eksisterende sak](https://github.com/Informasjonsforvaltning/los/issues?q=is%3Aissue%20state%3Aopen) eller [opprette en ny sak i GitHub](https://github.com/Informasjonsforvaltning/los/issues/new/choose). Gi gjerne et eksempel på en ressurs du har forsøkt å klassifisere. Oppgi hvilken utgave og hvilket tema du har brukt. Beskriv hva du trenger å finne igjen, og hva du savner.
 
-Behov som går igjen på tvers av virksomheter eller innen en sektor, vurderes som mulige felles behov. Behov som bare gjelder én virksomhet, kan i større grad håndteres lokalt. Nye versjoner bør bygge på et tilstrekkelig grunnlag av innmeldte behov og brukserfaringer, slik at Los kan utvikles gradvis med stabilitet og forutsigbarhet for brukerne.
+Forslag kan gjelde nye temaer, endringer i hierarkiet, betegnelser, merknader, samlinger eller koblinger til andre vokabularer. Redaksjonen vurderer om behovet er felles for flere virksomheter eller egner seg best for en lokal løsning.
 
 ## Åpne saker som kan påvirke dokumentet
 
-Sakene nedenfor beskriver forslag og avklaringer. De er ikke vedtatte endringer i dokumentet.
-
-- [#479 – Avklare bruk av tema og begrep i dokumentasjonen for Los 4](https://github.com/Informasjonsforvaltning/los/issues/479)
-- [#474 – Etablere Digdir-forvaltet mapping mellom Los 4 og EUs Data Theme](https://github.com/Informasjonsforvaltning/los/issues/474)
+- [#479 – Tema, begrep og betegnelse](https://github.com/Informasjonsforvaltning/los/issues/479) følger opp den vedtatte ordbruken i begge dokumentene.
+- [#474 – Koblinger til EUs datatemaer](https://github.com/Informasjonsforvaltning/los/issues/474) følger opp hvilke temaer som får forslag i oppslagstabellen.
+- [#745 – Tema, handling, tjeneste og løsning](https://github.com/Informasjonsforvaltning/los/issues/745) følger opp avgrensningene i design- og modelleringsprinsippene.
