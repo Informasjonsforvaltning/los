@@ -1,328 +1,294 @@
 # Los 4 – design- og modelleringsprinsipper
 
-> **Status:** Redaktørens utkast<br>
-> **Grunnlag:** Los 4.0 RC1<br>
-> **Merknad:** Dokumentet er gjeldende arbeidsgrunnlag, men kan endres etter behandling av høringssvar.
+> **Redaktørens utkast**<br>
+> Revidert etter høringen av Los 4.0 RC1. Eksemplene bygger på [arbeidsutgave 4](https://github.com/Informasjonsforvaltning/los/tree/v4.0.0-rc.1.4) der annet ikke er oppgitt.
 
-*Styrende redaksjonelle og arkitektoniske prinsipper for utvikling og forvaltning av Los 4.*
-
+Prinsippene hjelper redaksjonen å velge, plassere, navngi og avgrense temaer i Los. De viser også hva virksomhetene kan legge til grunn når de bruker Los i egne løsninger. Se [Formål, verdi og bruksområder for Los 4](formal-og-bruksomrader.md) for en innføring.
 
 ## 1. Formål og arkitektur
 
-Los er et felles tematisk vokabular for offentlig sektor. Hierarkiet i Los skal gi en stabil tematisk klassifisering av offentlige tjenester, informasjon, datasett og andre ressurser på tvers av virksomheter, forvaltningsnivåer og anvendelser.
+Los er et felles tematisk vokabular for offentlig sektor. Virksomhetenes behov for å klassifisere og finne igjen tjenester, datasett, informasjon og andre ressurser på tvers av organisasjoner og systemer er førende for valg av temaer, plassering og navn. Innbyggerne skal også kunne finne fram med ord de kjenner.
 
-En sentral funksjon for Los er å være en felles tematisk overbygning for standarder, vokabularer og klassifikasjoner som brukes i ulike deler av offentlig sektor. Sektorene kan beholde sin faglige struktur og detaljeringsgrad, mens koblinger til Los gjør det mulig å finne og sammenstille tjenester, data og informasjon på tvers.
+- Et **tema** er et avgrenset emne vi bruker til å klassifisere ressurser. Hvert Los-tema representeres som `skos:Concept`.
+- Et tema kan favne flere **fagbegreper**. «Barnehageplass» omfatter blant annet opptak, venteliste og foreldrebetaling. En begrepskatalog kan definere hvert av disse begrepene.
+- En **betegnelse** er et språklig uttrykk for et tema eller begrep. Et tema kan ha et foretrukket navn og flere alternative betegnelser på hvert språk.
 
-Strukturen skal bygge på stabile tema- og fagområder, ikke på hvordan den enkelte virksomhet er organisert. Offentlige virksomheter, og særlig kommunene, tilbyr mange av de samme tjenestene, men kan organisere ansvaret for dem ulikt. Los skal gi et felles tematisk lag på tvers av slike organisatoriske forskjeller.
-
-Innbyggerperspektivet er fortsatt viktig, men er ikke alene styrende for begrepsstrukturen. I Los 4 skal semantisk presisjon, stabilitet, gjenbruk og anvendbarhet på tvers av virksomheter og formål veie tungt.
-
-Dette skal blant annet gjøre Los egnet til tematisk oversikt over en virksomhets tjeneste-, informasjons- og ressursportefølje og til samhandling mellom virksomheter. En mer ensartet tematisk klassifisering kan på sikt også gi bedre grunnlag for sammenstilling og rapportering, men dette er ikke et selvstendig formål med Los 4.
-
-Organisasjonsstruktur, livshendelser, målgrupper, nettsteder, plattformer og andre konkrete anvendelser skal som hovedregel ikke være styrende for hierarkiet i Los.
-
+Temahierarkiet skal være stabilt selv om virksomheter omorganiserer arbeidet. Sektorene kan beholde sin faglige detaljering og knytte egne vokabularer til Los. Felles merking gir grunnlag for oversikt og sammenstilling. Ved telling må man ta høyde for at samme ressurs kan være merket med flere temaer.
 
 ## 2. Entydig plassering i hierarkiet
 
-Et begrep skal ha én entydig plassering i hierarkiet i Los.
+**Hvert tema har én plass i hierarkiet. En ressurs kan handle om flere temaer.**
 
-Alle begreper i hierarkiet, med unntak av toppbegrepene, skal ha nøyaktig ett direkte overordnet begrep. Toppbegrepene skal ikke ha skos:broader til et annet Los-begrep.
+Et hovedtema har ingen overordnede Los-temaer. Alle andre temaer har nøyaktig ett direkte overordnet tema. Dermed kan brukeren både se hvilke undertemaer som inngår i et fagområde, og følge én entydig vei fra et detaljert tema til hovedtemaet.
 
-Dette er en grunnleggende regel i Los 4.
-
-Entydig plassering gjør det mulig å bruke hierarkiet begge veier:
-
-
-- ovenfra og ned, for å se hvilke underområder som inngår i et overordnet tema
-- nedenfra og opp, for å fastslå hvilket overordnet tema et mer detaljert begrep tilhører
-
-Dette gjør strukturen bedre egnet til klassifisering, analyse, sammenstilling og tematisk oversikt.
-
-Behovet for å uttrykke at en tjeneste, informasjonsside, et datasett eller en annen ressurs berører flere tema, skal ikke løses ved å gi Los-begreper flere foreldre. Ressursen kan i stedet klassifiseres med flere relevante Los-begreper.
-
-Skillet er grunnleggende:
-
-**Et begrep skal ha én plass i vokabularet. En ressurs kan handle om flere tema.**
-
-Alternative innganger til vokabularet håndteres gjennom andre mekanismer, som SKOS Collections, alternative termer, søk eller supplerende metadata.
-
+Plasser temaet der det faglig hører hjemme. Ved behov for andre innganger kan redaksjonen bruke alternative betegnelser, «Se også» eller samlinger. Hvis plasseringen gir et feilaktig bilde av temaet, flytter redaksjonen det til den grenen som best uttrykker hva det handler om.
 
 ## 3. Hierarkiske relasjoner
 
-Hierarkiet i Los uttrykkes med skos:broader og skos:narrower.
+`skos:broader` peker fra et tema til det direkte overordnede temaet. `skos:narrower` viser forbindelsen motsatt vei. Relasjonen viser hvor temaet hører hjemme i den tematiske klassifikasjonen.
 
-Los skiller ikke mellom generiske, partitive eller andre typer hierarkiske relasjoner i hovedmodellen. Den hierarkiske relasjonen uttrykker først og fremst begrepets entydige plass i den tematiske klassifikasjonen.
+Los skiller i hovedmodellen ikke mellom ulike typer hierarkiske relasjoner, for eksempel mellom «er en type» og «er en del av». En mer spesifikk relasjon som `xkos:isPartOf` eller `xkos:hasPart` krever et dokumentert behov for å behandle forskjellen maskinelt.
 
-Partitive relasjoner som xkos:isPartOf og xkos:hasPart inngår derfor ikke i hovedmodellen for Los 4.
+**Kontrollspørsmål ved plassering**
 
-Mer spesifikke hierarkiske relasjoner skal bare innføres dersom framtidige og dokumenterte bruksbehov viser at det er nødvendig å kunne skille ulike relasjonstyper maskinelt.
+> Hvis en katalog viser ressursene under et tema og alle undertemaene samlet, vil brukeren forstå hvorfor ressurser merket med det nye undertemaet er med?
 
-Semantisk presisjon skal ikke økes dersom den først og fremst øker kompleksiteten uten å gi tilsvarende verdi i anvendelsen.
-
+En rapport om universell utforming av apper hører naturlig med i et bredt uttrekk om «Digital inkludering». At «Digital inkludering» har en «Se også»-henvisning til «Sosial inkludering og deltakelse», gir i seg selv ingen grunn til å ta rapporten med i et uttrekk om det siste temaet.
 
 ## 4. Bruk hierarkiet aktivt
 
-Bruk eksisterende hierarki før nye begreper eller mellomnivåer opprettes.
+Undersøk om eksisterende temaer dekker behovet før du foreslår et nytt tema eller mellomnivå. Et nytt nivå skal representere et stabilt, gjenkjennelig fagområde og gjøre det lettere å plassere eller finne ressurser.
 
-Hierarkiet kan ha flere nivåer når dette:
+Vurder både dybden i hierarkiet og hvor mange valg brukeren møter på hvert nivå.
 
+- Når et tema bare har ett undertema, bør redaksjonen finne eksempler på ressurser som trenger hvert sitt nivå. Tiltak for å gi innbyggere tilgang til teknologi kan merkes med «Digital inkludering». En rapport om tilgjengeligheten til en app kan merkes mer presist med «Universell utforming av IKT».
+- Når et tema har mange undertemaer, bør redaksjonen prøve om brukerne finner fram til riktig gren. Undersøk hvilke valg de forveksler, og om tydeligere navn eller merknader kan hjelpe.
 
-- tilfører semantisk verdi
-- representerer en naturlig faglig struktur
-- gjør etablerte begreper lettere å plassere
-- reduserer behovet for begreper som først og fremst har en strukturerende funksjon
+Antallet undertemaer kan gi grunn til å undersøke en gren. Det er brukernes behov som avgjør om strukturen bør endres.
 
-Dybde er ikke et mål i seg selv. Los skal ikke utvikles til et finmasket klassifikasjonssystem.
+<a id="5-modeller-tema-ikke-organisering"></a>
 
-Nye nivåer bør bare innføres når de representerer stabile og gjenkjennelige tema- eller fagområder og gir dokumentert nytte.
+## 5. Tematisk avgrensning
 
+Los beskriver hva en tjeneste, et datasett eller en annen ressurs handler om.
 
-## 5. Modeller tema, ikke organisering
+Den tematiske klassifiseringen skal så langt som mulig være uavhengig av
 
-Los skal beskrive hva en tjeneste eller ressurs handler om, ikke hvilken virksomhet, etat, avdeling eller organisatorisk enhet som har ansvaret.
+- hvem som har ansvaret for ressursen
+- hvilke handlinger brukeren kan utføre
+- hvilken type ressurs som tilbys
+- hvilken konkret tjeneste, løsning eller plattform som benyttes
+- hvilke rettigheter eller tilganger brukeren har.
 
-Et tema skal kunne brukes uavhengig av hvordan ansvaret er organisert.
+Disse egenskapene kan beskrives gjennom andre metadata, vokabularer, standarder eller i den aktuelle løsningen. Flere ressurser kan dermed ha samme tema selv om de har ulike funksjoner og leveres på ulike måter.
 
-Når flere virksomheter tilbyr sammenlignbare tjenester, skal Los så langt som mulig gi en felles tematisk klassifisering på tvers av organisatoriske forskjeller.
+**Barnehageplass.** En søknadstjeneste, skjemaet, en veiledning om opptak, en tjeneste for å si opp plassen, et datasett over ventelister og et API som formidler søknader, kan alle merkes med «Barnehageplass». Kommunen kan bytte portal og beholde merkingen.
 
-Organisatorisk tilhørighet skal håndteres i andre metadata når dette er relevant.
+**Digital postkasse.** I [forslaget til neste arbeidsutgave](https://github.com/Informasjonsforvaltning/los/issues/743) får en veiledning om å opprette postkasse i Digipost temaet «Digital postkasse». Digipost og e-Boks er navn på konkrete løsninger og skal derfor holdes utenfor de alternative betegnelsene for temaet. Et vedtak om barnehageplass har fortsatt «Barnehageplass» som tema når det sendes via Digipost.
 
+### Tema og fullmakter
 
-## 6. Granularitet
+Klassifisering med Los gir i seg selv ingen rettigheter og angir ikke hvilke handlinger en fullmakt omfatter.
 
-Modeller begreper som representerer stabile og gjenbrukbare tema- eller fagområder.
+**Ett tema kan omfatte flere handlinger.** Å inngå, endre og avslutte en leieavtale gjelder «Leie av bolig». Fullmaktsløsningen må vise hvilke av handlingene en representant kan utføre.
 
-Prosesser, hendelser, enkeltordninger, konkrete tjenester, produkter og plattformer skal normalt ikke modelleres som egne Los-begreper når behovet kan dekkes gjennom et mer stabilt tema.
+**Én fullmakt kan gjelde flere temaer.** [Skatteetatens eksempel på tilgang til skatteforhold](https://www.skatteetaten.no/person/skatt/delegere/tilgang/) illustrerer dette.
 
-Behov for høyere detaljeringsgrad skal ikke automatisk føre til nye begreper. Inklusjonsmerknader, alternative termer, samlinger, flere klassifiseringer eller supplerende metadata kan være bedre virkemidler.
+| Hva ønsker innbyggeren hjelp til? | Los-tema |
+| --- | --- |
+| Se skatteoppgjøret | Skatteoppgjør |
+| Endre skattekortet | Skattekort og frikort |
+| Endre og levere skattemeldingen | Skattemelding for formues- og inntektsskatt |
 
-Behov for større detaljgrad skal heller ikke automatisk betraktes som virksomhetsinterne. Dersom behovet er felles for flere virksomheter eller en sektor, skal det vurderes om det bør løses gjennom videreutvikling av Los eller gjennom et felles sektorvokabular som kan kobles til Los. Behov som er spesifikke for én virksomhet, kan i større grad håndteres lokalt.
+En innbygger som bare ønsker hjelp til å lese skatteoppgjøret, må kunne se hva tilgangen omfatter før den gis. Om tilgangen kan begrenses til å lese, må avklares med tjenesteeieren.
 
-Dagens detaljeringsnivå i Los skal derfor ikke alene være styrende for grensen mellom felles og lokale klassifiseringsbehov. Felles behov bør så langt som mulig løses felles.
+<a id="6-granularitet"></a>
 
-Behov for tverrtematisk klassifisering skal normalt løses ved å klassifisere ressursen med flere relevante Los-begreper, ikke ved å endre hierarkiet i Los.
+## 6. Detaljeringsnivå
 
+Et eget Los-tema er begrunnet når flere virksomheter har et konkret, felles behov, temaet er stabilt over tid og dagens klassifisering blir for grov. Behovet kan være felles innenfor én sektor.
 
-## 7. Begrepsnavn
+Bruk de samme spørsmålene for nye og eksisterende temaer.
 
-skos:prefLabel skal være entydig innen hele vokabularet.
+1. Hvem deler behovet, og hvilke ressurser må de kunne merke, finne, filtrere eller sammenstille særskilt?
+2. Hvorfor vil dette være et stabilt tema over tid?
+3. Hvor langt rekker dagens temaer, flere temaer på samme ressurs, merknader, alternative betegnelser, søk, samlinger eller et tilknyttet sektorvokabular?
 
-Begrepsnavn skal være:
+Et eksempel under «Omfatter» kan hjelpe brukeren å finne et bredere tema. Et eget tema gjør det mulig å merke og hente ut ressursene særskilt. Behov som bare gjelder én virksomhet, kan ofte løses lokalt.
 
+Ulike handlinger innenfor samme tema gir normalt ikke grunnlag for egne Los-temaer. Å søke, endre, klage eller avslutte kan for eksempel beskrives i tjenesten. Når det hjelper brukeren å forstå temaets avgrensning, kan handlingene også nevnes i «Omfatter».
 
-- faglig presise
-- gjenkjennelige
-- så langt som mulig forståelige uten å kjenne den overordnede konteksten
-- basert på etablert språkbruk når dette gir tilstrekkelig presisjon
+En aktivitet kan være et selvstendig tema når den utgjør et stabilt fagområde og det finnes et felles behov for å klassifisere og finne ressurser om den særskilt. «Evakuering» er et eksempel.
 
-Etablerte og gjenkjennelige fagbegreper skal normalt foretrekkes framfor nye betegnelser som primært er etablert for å oppnå en mer systematisk struktur.
+> Vil temaet fortsatt være relevant dersom tjenesten endrer navn, søknadsskjemaet erstattes, arbeidsprosessen endres eller virksomheten bytter teknisk løsning?
 
-Semantisk presisjon skal balanseres mot gjenkjennelighet og praktisk anvendbarhet.
+### Tilskudd og andre offentlige virkemidler
 
+Ordningens formål styrer klassifiseringen. Et øremerket tilskudd til et kor for å arrangere en konsert hører under «Tilskudd til kultur». Generell driftsstøtte til samme kor hører under «Tilskudd til frivillige og ideelle organisasjoner». En katalog kan bruke egne metadata for å finne støtteordninger på tvers av fagområder. En stabil gruppe ordninger kan få et eget tema når kriteriene ovenfor er oppfylt.
+
+<a id="7-begrepsnavn"></a>
+
+## 7. Temanavn
+
+Hvert tema skal ha én foretrukket betegnelse (`skos:prefLabel`) på bokmål, nynorsk og engelsk. Betegnelsen skal være unik i Los på det aktuelle språket. Velg faglig presise og gjenkjennelige navn. Foretrekk etablert språkbruk når den gir tilstrekkelig presisjon.
+
+> Vil en bruker som møter temanavnet i en treffliste, en datasettbeskrivelse eller et API-svar uten tilgang til hierarkiet, kunne forstå hvilket fagområde temaet gjelder?
+
+«Flyttbar innretning til havs» gir leseren den maritime sammenhengen også utenfor hierarkiet. Den kortere fagbetegnelsen «Flyttbar innretning» er en alternativ betegnelse.
+
+På hvert språk skal brukerne så langt som mulig kunne skille nærliggende temaer fra hverandre når navnene står alene. Vurder særlig navn der forskjellen bare ligger i bøyningen. Kontroller også at betegnelsene på de ulike språkene dekker samme tema.
+
+### Grammatisk form
+
+Los-temaer skal som hovedregel betegnes med substantiv eller substantivfraser i ubestemt form entall på bokmål og nynorsk.
+
+Flertall brukes når dette følger av etablert språkbruk, når entallsformen gir en annen betydning, eller når flertallsformen gir en vesentlig mer naturlig og presis betegnelse på temaet. «Dagpenger» og «Foreldrepenger» er etablerte flertallsformer.
+
+Sammenlignbare temaer skal så langt som mulig følge samme praksis. Plasseringen i hierarkiet skal ikke alene avgjøre valget mellom entall og flertall.
+
+Betegnelser på andre språk følger etablerte språklige og faglige konvensjoner for det enkelte språket.
 
 ## 8. Faglig forankring
 
-Når et temaområde har etablert terminologi, fagstandarder eller relevant regelverk, skal disse brukes som viktige kilder ved vurdering av begreper og struktur.
+Bruk etablert terminologi, fagstandarder, relevant regelverk og eksisterende klassifikasjoner som kilder. Involver berørte fagmiljøer ved større revisjoner. Be dem vise hvilke ressurser de trenger å finne samlet og hvilke de trenger å skille fra hverandre.
 
-Lovverk, sektorens terminologi eller etablerte klassifikasjoner skal likevel ikke automatisk kopieres inn i Los. Løsningen må også fungere som del av et sektorovergripende tematisk vokabular og være konsistent med de øvrige modelleringsprinsippene.
-
-Fagpersoner og relevante fagmiljøer bør involveres ved større revisjoner av etablerte temaområder.
-
-Andre vokabularer og klassifikasjoner kan brukes som referanser og sammenligningsgrunnlag, men er ikke i seg selv styrende for Los.
-
+Vurder om sektorens inndeling fungerer på tvers av virksomheter, og om den er forenlig med de øvrige prinsippene. Et skille som er viktig i én fagstandard, kan høre hjemme i sektorens eget vokabular.
 
 ## 9. Los som tematisk overbygning
 
-Los skal fungere som en felles tematisk overbygning for vokabularer og klassifikasjoner som brukes i ulike deler av offentlig sektor.
+Virksomheter og sektorer kan beholde egne vokabularer og klassifikasjoner og knytte dem til Los. Etabler en kobling når det er faglig samsvar. Velg en relasjon som uttrykker både retningen og graden av samsvar. Dokumenter begrunnelsen og hvem som skal vedlikeholde koblingen.
 
-Virksomhetsinterne og sektorspesifikke vokabularer kan gi større detaljgrad, dekke et avgrenset fagområde eller være utviklet for andre formål. Slike vokabularer og klassifikasjoner kan kobles til Los når det finnes en faglig begrunnet semantisk sammenheng.
+Los skal ikke utvides bare for å gjenskape en annen klassifikasjon. Når redaksjonen vurderer et hovedtema eller et tema på nivå 2, skal den også undersøke om en faglig begrunnet presisering av navn eller «Omfatter» kan gjøre koblingen til EUs datatemaer mer presis. Los’ formål og brukernes klassifiseringsbehov avgjør avgrensningen. Når ingen kategori passer, dokumenterer redaksjonen hvorfor temaet står uten fast kobling.
 
-Mapping skal bare etableres når det finnes reelt semantisk samsvar, og skal ikke uttrykke sterkere samsvar enn det er faglig grunnlag for.
+### EUs datatemaer
 
-Los skal ikke utvides med begreper eller strukturer bare for å gjenskape et annet vokabular eller en annen klassifikasjon.
+Digdir forvalter koblingene fra Los til [EUs datatemaer](https://publications.europa.eu/resource/dataset/data-theme). Skill mellom tre vurderinger.
 
-Når slike koblinger er etablert, kan tjenester, data og informasjon finnes og sammenstilles tematisk på tvers av sektorer. Virksomheter og sektorer beholder samtidig den detaljgraden og faglige strukturen de har behov for.
+1. **Direkte kobling.** Et mer presist Los-tema kan peke til et bredere EU-tema med `skos:broadMatch`. «Barnevern» peker til «Befolkning og samfunn» (`SOCI`).
+2. **Forslag ved oppslag.** Ved hver utgivelse genereres en [oppslagstabell](https://github.com/Informasjonsforvaltning/los/blob/v4.0.0-rc.1.4/data/los-data-theme.csv). For utvalgte grener har redaksjonen bestemt at en kobling også skal gi forslag for undertemaene. «Barnevernsinstitusjon» får `SOCI` via «Barnevern». Tabellen følger `skos:broader` og viser hvilket tema forslaget kommer fra. Samlinger og «Se også» inngår ikke i beregningen.
+3. **Merking av datasettet.** Utgiveren vurderer forslaget ut fra innholdet og kan oppgi både Los-temaet og EU-temaet i `dcat:theme`. Koblingen i Los endrer ikke datasettbeskrivelsen automatisk.
 
+SKOS gir ingen automatisk arv av koblinger. I arbeidsutgave 4 har «Digital inkludering» en kobling til `SOCI`, mens «Universell utforming av IKT» står uten forslag. Når ingen fast kobling passer, vurderer utgiveren datatema for det enkelte datasettet.
+
+Prøv koblingene på beskrivelser av både åpne og beskyttede datasett. Emnet avgjør hvilket datatema som passer. Tilgangsnivået beskrives separat i `dct:accessRights`.
 
 ## 10. Krysstematiske vurderinger
 
-Et begrep skal plasseres der det tematisk hører hjemme.
+Skill mellom en varig sammenheng i vokabularet og en sammenheng som bare gjelder én ressurs.
 
-En svak eller feilaktig plassering skal ikke opprettholdes ved hjelp av dokumentasjon, flere foreldre eller andre strukturelle omveier.
+- **«Se også».** Bruk `skos:related` når sammenhengen er faglig begrunnet og varig, og det er nyttig å finne det ene temaet fra det andre. «Brann- og eksplosjonsvern» og «Redning og akutt beredskap» er et slikt par. Registrer forbindelsen én gang og publiser den begge veier. Den skal verken gå til temaet selv eller til et direkte eller indirekte over- eller undertema.
+- **Flere temaer på én ressurs.** En veileder om brannvesenets rolle i en redningsaksjon kan merkes med begge temaene når begge står sentralt. At to temaer er relevante for én ressurs, er i seg selv utilstrekkelig grunnlag for en fast «Se også»-henvisning.
 
-Begrepet flyttes i stedet til den plasseringen som best uttrykker det primære temaet.
+Velg det mest presise temaet som dekker innholdet. En samlet oversikt over barnehager kan merkes med «Barnehage». For et datasett om ventelister passer «Barnehageplass» bedre. Hvis katalogen vil vise datasettet også ved søk på «Barnehage», kan den inkludere undertemaene i søket. Utgiveren trenger da bare å merke datasettet med «Barnehageplass».
 
-Når en ressurs berører flere tema, klassifiseres ressursen med flere relevante begreper.
+<a id="11-alternative-termer"></a>
 
+## 11. Alternative betegnelser
 
-## 11. Alternative termer
+En alternativ betegnelse (`skos:altLabel`) skal kunne brukes som navn på det samme temaet. Det kan være et synonym, et dagligdags uttrykk, en annen skrivemåte, en tidligere betegnelse eller en fagterm. Vurder om navnet fortsatt dekker temaet når innholdet endres.
 
-skos:altLabel brukes for relevante alternative betegnelser, blant annet:
+Et **søkeord** er et ord noen bruker for å finne fram. Det kan gi treff i et temanavn, en alternativ betegnelse eller en merknad, avhengig av søkeløsningen. Søkenytte alene er utilstrekkelig grunnlag for å legge inn en alternativ betegnelse.
 
+«Digital tilgjengelighet» er en alternativ betegnelse for «Universell utforming av IKT». «Nettsteder» er ett av flere eksempler under «Omfatter».
 
-- synonymer
-- dagligtale
-- historiske betegnelser
-- alternative skrivemåter
-- relevante lov- og sektortermer
-
-Alternative termer skal støtte søk, gjenfinning og gjenkjennelighet.
-
-skos:altLabel skal ikke brukes til å skjule uklarhet i valg av foretrukket begrep eller til å representere selvstendige fagbegreper som burde vært vurdert som egne Los-begreper.
-
-Når flere alternative termer registreres i samme celle i Excel-masteren, skal de skilles med semikolon etterfulgt av mellomrom. Komma kan inngå i en alternativ term og skal ikke tolkes som skilletegn.
-
+Ordinære bøyningsformer av en foretrukket betegnelse registreres normalt ikke som alternative betegnelser. Unntak kan gjøres ved dokumenterte behov for gjenfinning.
 
 ## 12. Inklusjonsmerknader
 
-Inklusjonsmerknader brukes når de tilfører semantisk informasjon som ikke framgår tydelig av skos:prefLabel eller hierarkiet.
+Bruk **«Omfatter»** (`xkos:inclusionNote`) når eksempler eller presiseringer gjør det lettere å velge tema. Utelat merknaden hvis den bare gjentar det som går fram av navnet eller hierarkiet.
 
-De kan blant annet brukes til å:
+En opplisting gir som hovedregel eksempler. Dersom listen er uttømmende, skal det stå uttrykkelig. Hvert eksempel må ligge innenfor temaet. «Alderspensjon» passer under «Pensjon og ytelser ved høy alder». «Tjenestepensjon» kan også gjelde uførhet og dødsfall og blir derfor for vidt som eksempel her.
 
+### Når trengs en avgrensningsmerknad?
 
-- vise eksempler på hva begrepet omfatter
-- tydeliggjøre avgrensningen av et tema
-- synliggjøre mer detaljerte fenomener som ikke trenger egne begreper
-- støtte klassifisering uten å øke detaljeringsgraden i hierarkiet i Los
-
-Inklusjonsmerknader er ikke obligatoriske og skal ikke gjenta informasjon som allerede framgår av begrepsnavnet eller hierarkiet.
-
+Vurder en kort avgrensningsmerknad (`skos:scopeNote`) når brukeren trenger en forklaring av hvordan temaet skal brukes, og eksempler alene gir for lite hjelp. Begynn vurderingen på nivå 1 og 2. Hvordan merknaden publiseres og vises, skal prøves ut. Arbeidsutgave 4 har ingen slike merknader.
 
 ## 13. Eksklusjonsmerknader
 
-Eksklusjonsmerknader brukes ved reelle semantiske grenseflater der det er fare for feilklassifisering.
+Bruk **«Omfatter ikke»** (`xkos:exclusionNote`) når det er reell fare for feilklassifisering. Vis så langt som mulig til temaet leseren bør vurdere. Se først om et tydeligere navn eller en bedre plassering vil løse problemet.
 
-De skal så langt som mulig peke til konkrete Los-begreper eller forklare hvor ressursen i stedet bør klassifiseres.
-
-Eksklusjonsmerknader skal brukes restriktivt og ikke kompensere for en uklar begrepsstruktur.
-
+En beskrivelse av konsertsalen hører under «Kulturbygg». Merknaden viser leseren videre til «Kulturarrangement» for programmet eller «Konsert» for en enkelt konsert.
 
 ## 14. Konsistens
 
-Samme type modelleringsproblem skal så langt som mulig løses på samme måte på tvers av temaområdene.
+Løs sammenlignbare modelleringsproblemer på samme måte så langt det er faglig grunnlag for det. Se etter tilsvarende valg i andre grener og les begrunnelsene for tidligere beslutninger.
 
-Nye løsninger skal vurderes opp mot eksisterende struktur og tidligere redaksjonelle beslutninger før det etableres nye mønstre.
+Dokumenter hvorfor et fagområde trenger en annen løsning. Unngå å opprette temaer eller mellomnivåer bare for å gjøre grenene symmetriske.
 
-Konsistens er et viktig hensyn, men skal ikke føre til at det etableres kunstige begreper, mellomnivåer eller strukturer bare for å oppnå symmetri.
+<a id="15-skos-collections"></a>
 
-Faglige forskjeller mellom temaområder kan begrunne ulike løsninger når dette er dokumentert.
+## 15. Samlinger
 
+En samling (`skos:Collection`) gir en alternativ inngang til Los. Avklar først plasseringen i hierarkiet. Et tema kan være direkte medlem av flere samlinger og beholder samme plass i hierarkiet.
 
-## 15. SKOS Collections
+Hver samling skal ha et kort formål og et kriterium for medlemskap. Bruk samme kriterium ved innmelding, gjennomgang og uttak. Vurder hvert tema for seg.
 
-SKOS Collections gir alternative innganger til vokabularet og skal ikke påvirke hierarkiet i Los.
+| Samling | Hva begrunner medlemskap? |
+| --- | --- |
+| Stat, Fylkeskommune og Kommune | Én konkret offentlig oppgave er tilstrekkelig. Nivået kan for eksempel fatte vedtak, levere tjenester, finansiere eller føre tilsyn. Flere nivåer kan ha oppgaver på samme område. |
+| Livshendelser | Temaet dekker et typisk behov for informasjon eller tjenester hos en person i den aktuelle situasjonen. |
+| Andre samlinger | Beskriv hvem som trenger å finne temaene samlet, til hvilken oppgave og hvordan redaksjonen skal velge medlemmene. |
 
-Samlinger grupperer Los-begreper uten å endre begrepenes entydige plassering i hierarkiet. Los bruker i dag samlinger blant annet for livshendelser og forvaltningsnivåer.
-
-Samlinger kan også brukes for andre tverrgående perspektiver eller bestemte anvendelser når det finnes et tydelig behov.
-
-Et begrep kan inngå i flere samlinger uten at dette påvirker plasseringen i hierarkiet.
-
-Samlinger modelleres etter at hierarkiet i Los er etablert.
-
+En søknadstjeneste merkes med «Barnehageplass». Samlingen «Få barn» viser en livssituasjon der temaet er relevant. «Kommune» viser at kommunen har en konkret oppgave på området. Hvem som leverer akkurat denne tjenesten, oppgis i tjenestekatalogen.
 
 ## 16. Stabil identitet og endringshistorikk
 
-URI-en identifiserer begrepet og skal så langt som mulig være stabil over tid.
+Hvert tema skal ha en unik, stabil lokal ID. Temaer som videreføres fra RC1, beholder koden som tekst, med alle innledende nuller. «Visuell kunst» har for eksempel ID `060019`. Hierarkiet leses fra `skos:broader`. Sifrene i koden gir ingen sikker informasjon om dagens plassering.
 
-Flytting av et begrep i hierarkiet skal normalt ikke føre til ny URI dersom begrepets identitet og betydning er uendret.
+Den offentlige IRI-en identifiserer temaet i RDF og skal være stabil over tid. Den lokale ID-en skal publiseres med `dct:identifier` uavhengig av hvilket IRI-mønster som velges. I arbeidsutgave 4 inngår koden i IRI-en. Den er ennå ikke publisert som egen egenskap. Endelig IRI-mønster er fortsatt til avklaring.
 
-Endring av begrepsnavn skal heller ikke i seg selv føre til ny URI dersom det fortsatt er det samme begrepet.
+Ved flytting eller navneendring beholder temaet normalt identiteten så lenge betydningen er den samme. Ved deling, sammenslåing, avvikling eller vesentlig endret innhold skal redaksjonen avklare hva som skjer med identifikatorene og eksisterende merking.
 
-Begreper som tas ut av aktiv bruk, skal ikke slettes uten at konsekvensene for eksisterende bruk er vurdert.
+[Endringsloggen for arbeidsutgave 4](https://github.com/Informasjonsforvaltning/los/blob/v4.0.0-rc.1.4/documentation/CHANGELOG.md) illustrerer forskjellen.
 
-Endringer som påvirker betydning, struktur eller bruk, skal dokumenteres slik at utviklingen kan forstås og etterprøves over tid.
-
+- Etter flyttingen av «Universell utforming av IKT» kan utgiveren beholde merkingen.
+- Etter delingen av «Film og kino» må utgiveren vurdere hver ressurs på nytt og velge «Film», «Kino» eller begge.
 
 ## 17. Prinsipper for endringer
 
-Los skal utvikles gradvis og på grunnlag av dokumenterte behov.
+Utvikle Los gradvis på grunnlag av dokumenterte behov. Be om en konkret ressurs og en beskrivelse av hva brukeren forsøkte å finne, filtrere eller sammenstille. Skill mellom tre vanlige situasjoner.
 
-Innspill fra brukerne og erfaringer fra praktisk bruk av Los er sentrale kilder til endringsbehov. Nye versjoner og større endringer skal bygge på behov som er meldt inn, dokumentert eller på annen måte synliggjort gjennom bruk.
+- **For lite informasjon om ressursen.** Be utgiveren presisere innholdet før dere velger tema.
+- **Et dekkende tema er vanskelig å finne.** Undersøk navnet, plasseringen, alternative betegnelser, merknader, samlinger og søkeløsningen.
+- **Brukerne trenger et skille som mangler.** Vurder om det kan løses med flere temaer på samme ressurs, supplerende metadata eller kobling til et annet vokabular. Bruk kriteriene i prinsipp 6 før dere oppretter et nytt tema.
 
-Nye begreper, nye nivåer eller større strukturelle endringer skal ha en tydelig begrunnelse og vurderes opp mot eksisterende struktur.
-
-Et klassifiseringsproblem innebærer likevel ikke nødvendigvis at vokabularet må endres.
-
-Før strukturen endres, skal det vurderes om behovet heller kan løses gjennom:
-
-
-- klassifisering med flere Los-begreper
-- alternative termer
-- inklusjons- eller eksklusjonsmerknader
-- SKOS Collections
-- søk
-- supplerende metadata
-- kobling til et annet vokabular eller en annen klassifikasjon
-
-Behov som går igjen på tvers av flere virksomheter eller innen en sektor, skal vurderes som mulige felles behov. Det skal da vurderes om behovet bør løses i Los eller gjennom en annen felles løsning.
-
-Stabilitet og forutsigbarhet skal veie tungt ved vurdering av endringer.
-
+Gi brukerne anledning til å kommentere vesentlige endringer tidlig. Dokumenter begrunnelse, berørte temaer, utgave og konsekvenser for dem som allerede har merket ressurser. Gjør tidligere utgaver og endringshistorikken tilgjengelige.
 
 ## 18. Forvaltning av prinsippene
 
-Design- og modelleringsprinsippene skal støtte redaksjonelle beslutninger og bidra til konsistent utvikling av Los.
+Digdir forvalter Los. Prinsippene skal hjelpe redaksjonen å utøve faglig skjønn og begrunne valgene sine. Redaksjonen skal vurdere prinsippene på nytt når praktisk bruk avdekker gjentatte problemer. Dokumenter endringer og begrunnelsen for dem.
 
-De erstatter ikke faglig skjønn.
+Ved større revisjoner prøver vi både klassifisering og gjenfinning.
 
-Prinsippene skal kunne videreutvikles når innspill fra brukerne og erfaringer fra praktisk bruk gir grunnlag for det. Endringer i prinsippene skal dokumenteres og begrunnes.
+1. **Velger virksomhetene samme tema?** La fagpersoner fra ulike virksomheter klassifisere de samme ressursene hver for seg. Sammenlign valgene og undersøk hvorfor de eventuelt er forskjellige.
+2. **Finner brukerne ressursene samlet?** La andre prøve å finne dem uten å kjenne utgiveren. Prøv først hierarkiet og deretter søk med egne ord. Skill mellom å finne et tema i vokabularet og å finne merkede ressurser i en katalog.
 
-Den viktigste testen på både prinsippene og vokabularet er om Los oppleves som relevant, kan anvendes på en konsistent måte og faktisk tas i bruk.
+Velg for eksempel en søknadstjeneste, en opptaksveiledning og et datasett om ventelister fra hver av to kommuner. Velger begge kommunene «Barnehageplass» for alle seks ressursene? Kan en bruker deretter finne de to veiledningene ved å kombinere temaet med et filter for ressurstype?
 
+## Faglig grunnlag
+
+Prinsippene bygger på formålet med Los og erfaringer fra offentlig sektor. Følgende kilder gir støtte til vurderingene.
+
+- [ONS og CDDO om kvalitet i taksonomier](https://www.ons.gov.uk/methodology/classificationsandstandards/taxonomybestpracticeframework) gir spørsmål om brukerbehov, balanse, ansvar og endringer som kan brukes ved større revisjoner.
+- [GOV.UK om temainndeling og merking](https://www.gov.uk/government/publications/govuk-topic-taxonomy-principles/govuk-taxonomy-principles) gir råd om avgrensning, forståelige temanavn og valg av nivå. Los bruker antallet undertemaer som grunnlag for utprøving, uten faste tallgrenser.
+- [Utkastet til EuroVoc-håndbok](https://publications.europa.eu/resource/cellar/a2723a83-574f-11eb-b59f-01aa75ed71a1.0001.01/DOC_1) drøfter språkforskjeller og plassering i hierarkiet. Hovedregelen om ubestemt entall på norsk er et redaksjonelt valg i Los.
+- [W3Cs SKOS-veiledning](https://www.w3.org/TR/skos-primer/) og [SKOS-spesifikasjonen](https://www.w3.org/TR/skos-reference/) beskriver betegnelser, relasjoner, samlinger og koblinger. SKOS tillater flere overordnede temaer. Los har valgt én plass per tema. [XKOS](https://rdf-vocabulary.ddialliance.org/xkos.html) gir egenskapene for «Omfatter» og «Omfatter ikke».
 
 ## Redaksjonell arbeidsprosess
 
-Arbeidsprosessen er skilt fra de varige design- og modelleringsprinsippene. Prosessen kan derfor videreutvikles uten at selve prinsippene må endres.
-
+Arbeidsprosessen kan utvikles uavhengig av prinsippene. Excel er foreløpig redaksjonell master for vokabularet. Dokumentene vedlikeholdes i Markdown.
 
 ### Anbefalt arbeidsrekkefølge
 
+1. Beskriv behovet i en sak med et konkret eksempel. Finn berørte temaer og tidligere vurderinger.
+2. Vurder eksisterende løsninger, hvem som deler behovet og hvor varig det er. Avklar hva som hører hjemme i Los og hva som egner seg for et sektorvokabular.
+3. Foreslå plassering og avgrensning. Prøv et uttrekk på nivået over. Vurder samlinger, «Se også», eksterne koblinger og konsekvenser for eksisterende merking.
+4. Velg navn, alternative betegnelser og nødvendige merknader. Kontroller forståelighet og faglig samsvar på bokmål, nynorsk og engelsk.
+5. Dokumenter beslutningen. Oppdater Excel-masteren, generer Turtle og oppslagstabellen og valider resultatet. Samle beslektede endringer i ett endringsforslag i GitHub med lenker til sakene.
+6. Oppdater endringsloggen ved utgivelse. Oppgi hvilke temaer som er nye, flyttet, endret, delt, slått sammen eller tatt ut, og hva utgiverne må gjøre med eksisterende merking.
+7. Prøv en arbeidsutgave med fagmiljøer og brukere. Noter utgave, oppgave, resultat og behov for oppfølging. Bruk erfaringene før en samlet versjonskandidat legges fram.
 
-1. Avklar behovet og hvilket klassifiseringsproblem som skal løses.
-2. Vurder om behovet kan løses innenfor eksisterende struktur eller gjennom andre mekanismer.
-3. Vurder om behovet er virksomhetsspesifikt eller felles for flere virksomheter eller en sektor.
-4. Vurder behov for kobling eller mapping til andre vokabularer og klassifikasjoner.
-5. Avklar arkitektur og plassering i hierarkiet i Los.
-6. Kontroller at alle begreper unntatt toppbegrepene har ett og bare ett direkte overordnet begrep.
-7. Vurder begrepsnavn og faglig forankring.
-8. Legg til alternative termer der dette gir verdi.
-9. Utarbeid inklusjonsmerknader der de bidrar til avgrensning eller klassifisering.
-10. Utarbeid eksklusjonsmerknader ved reelle semantiske grenseflater.
-11. Gjennomfør språklig kvalitetssikring på bokmål og nynorsk.
-12. Etabler eller oppdater SKOS Collections.
-13. Gjennomfør teknisk validering.
-14. Dokumenter vesentlige endringer og begrunnelser.
-15. Publiser ny versjon eller Release Candidate.
-
-Strukturen bør være tilstrekkelig avklart før dokumentasjonen perfeksjoneres.
-
-Etter arkitekturfrys bør strukturendringer bare gjennomføres når det er identifisert en dokumentert feil eller et behov som ikke kan løses tilfredsstillende innenfor den etablerte modellen.
-
+Når hovedstrukturen er fastlagt, bør redaksjonen begrense strukturendringer til dokumenterte feil og behov som vanskelig kan løses innenfor den etablerte modellen.
 
 ## Teknisk kvalitetssikring
 
-Den tekniske valideringen bør som minimum kontrollere at:
+Kontroller følgende før publisering. For regler som ennå er under innføring, dokumenteres det som gjenstår for den aktuelle utgaven.
 
-
-- hvert aktivt begrep har en stabil URI
-- hvert begrep har nødvendige foretrukne termer
-- skos:prefLabel er entydige i henhold til modellreglene
-- genererte skos:altLabel samsvarer én-til-én med alternative termer i Excel-masteren, og at komma i termen er bevart
-- alle aktive begreper unntatt toppbegrepene har nøyaktig ett direkte skos:broader
-- toppbegrepene ikke har skos:broader til andre Los-begreper
-- hierarkiet ikke inneholder sirkulære relasjoner
-- skos:broader og skos:narrower brukes konsistent
-- partitive XKOS-relasjoner ikke brukes i hierarkiet i Los
-- referanser til begreper og samlinger peker til eksisterende ressurser
-- SKOS Collections ikke påvirker hierarkiet i Los
-- eventuelle mappingrelasjoner peker til gyldige ressurser og bruker riktig relasjonstype
-- begrepsstrukturen er konsistent før publisering
+- **Identitet.** Hvert aktivt tema har en unik IRI. Kontroller én unik lokal ID som tekst per tema i `dct:identifier`, med innledende nuller bevart. Sammenlign med forrige utgave.
+- **Språk.** Kontroller én foretrukket betegnelse per tema og språk, entydige navn innen hvert språk og samsvar med masteren. I en celle med flere alternative betegnelser er skilletegnet semikolon etterfulgt av mellomrom. Komma kan inngå i en betegnelse. Hver betegnelse skal bli én `skos:altLabel`.
+- **Hierarki.** Hovedtemaer har ingen overordnede temaer. Hvert øvrig tema har nøyaktig ett direkte overordnet tema. Kontroller at hierarkiet er fritt for sirkler, at `skos:broader` og `skos:narrower` samsvarer, og at hierarkiet er uten partitive XKOS-relasjoner.
+- **Referanser.** Alle interne referanser peker til eksisterende temaer eller samlinger. Kontroller direkte medlemskap uavhengig av hierarkiet. «Se også» skal være gjensidig og følge avgrensningen i prinsipp 10.
+- **Eksterne koblinger.** Kontroller mål, retning og relasjonstype. Prøv oppslag med direkte kobling, med forslag fra et overordnet tema og uten forslag. Kontroller også hvor forslaget kommer fra.
+- **Publisering.** Sammenlign de genererte filene med masteren. Prøv søk, plassering, merknader, samlinger og «Se også» i visningen og API-et når arbeidsutgaven er lastet inn.
 
 ## Åpne saker som kan påvirke dokumentet
 
-Sakene nedenfor beskriver forslag og avklaringer. De er ikke vedtatte endringer i dokumentet.
+**Vedtatte prinsipper med gjenstående oppfølging**
 
-- [#415 – Utarbeide språklege retningslinjer og kvalitetssikre Los 4](https://github.com/Informasjonsforvaltning/los/issues/415)
-- [#479 – Avklare bruk av tema og begrep i dokumentasjonen for Los 4](https://github.com/Informasjonsforvaltning/los/issues/479)
-- [#474 – Etablere Digdir-forvaltet mapping mellom Los 4 og EUs Data Theme](https://github.com/Informasjonsforvaltning/los/issues/474)
+- [#497 – Merknader](https://github.com/Informasjonsforvaltning/los/issues/497) og [#501 – Lokal ID](https://github.com/Informasjonsforvaltning/los/issues/501) følger opp publisering og kontroll.
+- [#474 – EUs datatemaer](https://github.com/Informasjonsforvaltning/los/issues/474) og [#500 – Samlinger](https://github.com/Informasjonsforvaltning/los/issues/500) følger opp koblinger og medlemskap. Behovet for en maskinlesbar samlingstype er fortsatt åpent.
+
+**Utprøving og videre vurdering**
+
+- [#415 – Språklig kvalitetssikring](https://github.com/Informasjonsforvaltning/los/issues/415) og [#749 – Balanse i hierarkiet før RC2](https://github.com/Informasjonsforvaltning/los/issues/749) følger opp navn og struktur.
+- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Innføring og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) gjelder bruk og forvaltning over tid.
