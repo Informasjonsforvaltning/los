@@ -21,7 +21,11 @@ Temahierarkiet skal være stabilt selv om virksomheter omorganiserer arbeidet. S
 
 Et hovedtema har ingen overordnede Los-temaer. Alle andre temaer har nøyaktig ett direkte overordnet tema. Dermed kan brukeren både se hvilke undertemaer som inngår i et fagområde, og følge én entydig vei fra et detaljert tema til hovedtemaet.
 
-Plasser temaet der det faglig hører hjemme. Ved behov for andre innganger kan redaksjonen bruke alternative betegnelser, «Se også» eller samlinger. Hvis plasseringen gir et feilaktig bilde av temaet, flytter redaksjonen det til den grenen som best uttrykker hva det handler om.
+Plasser temaet der det faglig hører hjemme. Ved behov for andre innganger kan redaksjonen bruke alternative betegnelser, «Se også» eller samlinger.
+
+Hvis plasseringen gir et misvisende bilde av temaet, skal redaksjonen vurdere en annen plassering. Før et publisert tema flyttes, skal redaksjonen vurdere konsekvensene for eksisterende merking, uttrekk, navigasjon og eksterne koblinger. Følg prinsipp 17 om versjonering og varsling.
+
+**Fra og med Los 4.0 skal hvert eksisterende tema beholde alle sine tidligere overordnede temaer innenfor samme hovedversjon.** Det gjelder både direkte og indirekte overordnede temaer. Et nytt mellomnivå kan gjøre en tidligere direkte forelder indirekte overordnet. Hvis temaet mister ett eller flere overordnede temaer, kreves en ny hovedversjon.
 
 ## 3. Hierarkiske relasjoner
 
@@ -217,11 +221,12 @@ Hvert tema skal ha en unik, stabil lokal ID. Temaer som videreføres fra RC1, be
 
 Den offentlige IRI-en identifiserer temaet i RDF og skal være stabil over tid. Den lokale ID-en skal publiseres med `dct:identifier` uavhengig av hvilket IRI-mønster som velges. I arbeidsutgave 4 inngår koden i IRI-en. Den er ennå ikke publisert som egen egenskap. Endelig IRI-mønster er fortsatt til avklaring.
 
-Ved flytting eller navneendring beholder temaet normalt identiteten så lenge betydningen er den samme. Ved deling, sammenslåing, avvikling eller vesentlig endret innhold skal redaksjonen avklare hva som skjer med identifikatorene og eksisterende merking.
+Et tema som skifter navn eller plassering, beholder identifikatorene når betydningen er uendret. Selv med samme ID kan en flytting endre hvilke ressurser som inngår i et uttrekk. Ved deling, sammenslåing, avvikling eller vesentlig endret innhold skal redaksjonen avklare hva som skjer med identifikatorene og eksisterende merking.
 
 [Endringsloggen for arbeidsutgave 4](https://github.com/Informasjonsforvaltning/los/blob/v4.0.0-rc.1.4/documentation/CHANGELOG.md) illustrerer forskjellen.
 
-- Etter flyttingen av «Universell utforming av IKT» kan utgiveren beholde merkingen.
+- «Universell utforming av IKT» fikk «Digital inkludering» som ny direkte forelder. «Digitalisering og IKT» er fortsatt overordnet. Utgiveren kan beholde merkingen. Et uttrekk som følger hele grenen, finner fortsatt temaet. Et uttrekk som bare henter direkte undertemaer, må kontrolleres.
+- «Museum» beholdt ID-en da temaet ble flyttet ut av grenen «Kultur» (nå «Kunst og kultur»). Et uttrekk av hele den tidligere grenen mister «Museum». Etter lanseringen av Los 4.0 ville en slik flytting krevd en ny hovedversjon.
 - Etter delingen av «Film og kino» må utgiveren vurdere hver ressurs på nytt og velge «Film», «Kino» eller begge.
 
 ## 17. Prinsipper for endringer
@@ -232,7 +237,23 @@ Utvikle Los gradvis på grunnlag av dokumenterte behov. Be om en konkret ressurs
 - **Et dekkende tema er vanskelig å finne.** Undersøk navnet, plasseringen, alternative betegnelser, merknader, samlinger og søkeløsningen.
 - **Brukerne trenger et skille som mangler.** Vurder om det kan løses med flere temaer på samme ressurs, supplerende metadata eller kobling til et annet vokabular. Bruk kriteriene i prinsipp 6 før dere oppretter et nytt tema.
 
-Gi brukerne anledning til å kommentere vesentlige endringer tidlig. Dokumenter begrunnelse, berørte temaer, utgave og konsekvenser for dem som allerede har merket ressurser. Gjør tidligere utgaver og endringshistorikken tilgjengelige.
+### Versjonering fra første stabile utgave
+
+Velg versjonsnummer ut fra konsekvensene for brukerne. Arbeidsutgavene og versjonskandidatene før Los 4.0 brukes til utprøving.
+
+- **Retting**, for eksempel `4.0.1`. Rett skrivefeil og forbedre oversettelser eller merknader uten å endre betydning, avgrensning eller struktur.
+- **Mindre versjon**, for eksempel `4.1.0`. Redaksjonen kan legge til temaer og alternative betegnelser, endre navn uten å endre betydningen, innføre mellomnivåer og flytte temaer. Eksisterende merking skal fortsatt være gyldig, og alle tidligere overordnede temaer skal være bevart etter prinsipp 2.
+- **Ny hovedversjon**, for eksempel `5.0.0`. Dette kreves når et tema mister et tidligere overordnet tema, blir avviklet, utgår ved deling eller sammenslåing eller får vesentlig endret betydning. Det samme gjelder endring av eksisterende identifikatorer og endringer i informasjonsmodellen som bryter bakoverkompatibiliteten.
+
+Redaksjonen kan endre «Se også», samlinger, medlemskap og eksterne koblinger i en mindre versjon. Vurder konsekvensene og varsle brukerne på forhånd, også når endringen påvirker forslagene i oppslagstabellen.
+
+Gi brukerne anledning til å kommentere vesentlige endringer tidlig. Dokumenter begrunnelse, berørte temaer, utgave og konsekvenser for eksisterende merking og uttrekk. Ved strukturendringer skal varselet opplyse om endringer i direkte forelder og nivå.
+
+### Tidligere utgaver
+
+Hver publisert versjon skal kunne lastes ned som en uforanderlig Turtle-fil på en permanent, versjonsspesifikk adresse. Virksomheter som trenger å etterprøve tidligere merking, bør registrere hvilken Los-versjon de brukte.
+
+Den ordinære visningen i Skosmos og tilhørende API viser gjeldende versjon. Kravet om varig tilgang til eldre versjoner gjelder nedlastingsfilene. Digdir har ingen generell plikt til å drifte egne visnings- eller oppslagstjenester for disse versjonene.
 
 ## 18. Forvaltning av prinsippene
 
@@ -276,7 +297,8 @@ Kontroller følgende før publisering. For regler som ennå er under innføring,
 
 - **Identitet.** Hvert aktivt tema har en unik IRI. Kontroller én unik lokal ID som tekst per tema i `dct:identifier`, med innledende nuller bevart. Sammenlign med forrige utgave.
 - **Språk.** Kontroller én foretrukket betegnelse per tema og språk, entydige navn innen hvert språk og samsvar med masteren. I en celle med flere alternative betegnelser er skilletegnet semikolon etterfulgt av mellomrom. Komma kan inngå i en betegnelse. Hver betegnelse skal bli én `skos:altLabel`.
-- **Hierarki.** Hovedtemaer har ingen overordnede temaer. Hvert øvrig tema har nøyaktig ett direkte overordnet tema. Kontroller at hierarkiet er fritt for sirkler, at `skos:broader` og `skos:narrower` samsvarer, og at hierarkiet er uten partitive XKOS-relasjoner.
+- **Hierarki.** Hovedtemaer har ingen overordnede temaer. Hvert øvrig tema har nøyaktig ett direkte overordnet tema. Kontroller at hierarkiet er fritt for sirkler, og at `skos:broader` og `skos:narrower` samsvarer.
+- **Sammenligning med forrige stabile utgave.** Følg `skos:broader` helt til hovedtemaet for hvert eksisterende tema i begge utgaver. Sammenlign identifikatorene, også for temaer som har samme direkte forelder. Innenfor samme hovedversjon skal alle tidligere temaer finnes, og hvert av dem skal fortsatt ligge under alle sine tidligere overordnede temaer.
 - **Referanser.** Alle interne referanser peker til eksisterende temaer eller samlinger. Kontroller direkte medlemskap uavhengig av hierarkiet. «Se også» skal være gjensidig og følge avgrensningen i prinsipp 10.
 - **Eksterne koblinger.** Kontroller mål, retning og relasjonstype. Prøv oppslag med direkte kobling, med forslag fra et overordnet tema og uten forslag. Kontroller også hvor forslaget kommer fra.
 - **Publisering.** Sammenlign de genererte filene med masteren. Prøv søk, plassering, merknader, samlinger og «Se også» i visningen og API-et når arbeidsutgaven er lastet inn.
@@ -291,4 +313,4 @@ Kontroller følgende før publisering. For regler som ennå er under innføring,
 **Utprøving og videre vurdering**
 
 - [#415 – Språklig kvalitetssikring](https://github.com/Informasjonsforvaltning/los/issues/415) og [#749 – Balanse i hierarkiet før RC2](https://github.com/Informasjonsforvaltning/los/issues/749) følger opp navn og struktur.
-- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Innføring og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) gjelder bruk og forvaltning over tid.
+- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Versjonering og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) følger opp bruk og forvaltning over tid. Varslingsrutiner og utgivelsesrytme gjenstår å avklare.
