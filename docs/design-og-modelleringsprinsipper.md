@@ -264,9 +264,23 @@ Hver publisert versjon skal kunne lastes ned som en uforanderlig Turtle-fil på 
 
 Den ordinære visningen i Skosmos og tilhørende API viser gjeldende versjon. Kravet om varig tilgang til eldre versjoner gjelder nedlastingsfilene. Digdir har ingen generell plikt til å drifte egne visnings- eller oppslagstjenester for disse versjonene.
 
-## 18. Forvaltning av prinsippene
+<a id="18-forvaltning-av-prinsippene"></a>
 
-Digdir forvalter Los. Prinsippene skal hjelpe redaksjonen å utøve faglig skjønn og begrunne valgene sine. Redaksjonen skal vurdere prinsippene på nytt når praktisk bruk avdekker gjentatte problemer. Dokumenter endringer og begrunnelsen for dem.
+## 18. Forvaltning av Los og prinsippene
+
+**Digdir har beslutningsmyndigheten for Los. Referansegruppen er rådgivende.**
+
+- **Produkteieren i Digdir** fastsetter redaksjonens mandat og har ansvar for strategisk retning og finansiering. Produkteieren beslutter vesentlige endringer i formål eller arkitektur og godkjenner nye hovedversjoner etter anbefaling fra redaksjonen og råd fra referansegruppen.
+- **Los-redaksjonen i Digdir** tar løpende faglige beslutninger og godkjenner rettinger og mindre versjoner innenfor mandatet. Redaksjonen innhenter råd fra referansegruppen før den avgjør prinsipielle spørsmål om modellering. Den har ansvar for vedlikehold, kvalitetssikring, dokumentasjon, varsling og publisering.
+- **Referansegruppen** gir råd om prioriteringer, prinsipielle spørsmål og større endringer. Berørte fagmiljøer bidrar til å kvalitetssikre innholdet. Brukere kan melde behov, kommentere forslag og prøve ut arbeidsutgaver.
+
+### Åpen behandling av endringer
+
+Faglige endringsforslag behandles som hovedregel åpent i GitHub. Redaksjonen dokumenterer hvilke råd den har fått, hvem som tok beslutningen og hva som var begrunnelsen. Det skal være mulig å følge en gjennomført endring fra forslaget til utgaven der den ble publisert.
+
+Prinsippene skal hjelpe redaksjonen å utøve faglig skjønn og begrunne valgene sine. Når praktisk bruk avdekker gjentatte problemer, skal redaksjonen vurdere prinsippene på nytt og dokumentere eventuelle endringer.
+
+### Utprøving med brukerne
 
 Ved større revisjoner prøver vi både klassifisering og gjenfinning.
 
@@ -294,7 +308,7 @@ Arbeidsprosessen kan utvikles uavhengig av prinsippene. Excel er foreløpig reda
 2. Vurder eksisterende løsninger, hvem som deler behovet og hvor varig det er. Avklar hva som hører hjemme i Los og hva som egner seg for et sektorvokabular.
 3. Foreslå plassering og avgrensning. Prøv et uttrekk på nivået over. Vurder samlinger, «Se også», eksterne koblinger og konsekvenser for eksisterende merking.
 4. Velg navn, alternative betegnelser og nødvendige merknader. Kontroller forståelighet og faglig samsvar på bokmål, nynorsk og engelsk.
-5. Dokumenter beslutningen. Oppdater Excel-masteren, generer Turtle og oppslagstabellen og valider resultatet. Samle beslektede endringer i ett endringsforslag i GitHub med lenker til sakene.
+5. Avklar hvem som beslutter etter prinsipp 18. Innhent relevante råd og dokumenter beslutningen med begrunnelse. Oppdater Excel-masteren, generer Turtle og oppslagstabellen og valider resultatet. Samle beslektede endringer i ett endringsforslag i GitHub med lenker til sakene.
 6. Fastsett versjonsnummer og planlagt publiseringsdato. Send forhåndsvarsel etter prinsipp 17.
 7. Prøv en arbeidsutgave med fagmiljøer og brukere. Noter utgave, oppgave, resultat og behov for oppfølging. Bruk erfaringene før en samlet versjonskandidat legges fram.
 8. Oppdater endringsloggen og kunngjør den stabile utgaven ved publisering. Oppgi hvilke temaer som er nye, flyttet, endret, delt, slått sammen eller tatt ut, og hva utgiverne må gjøre med eksisterende merking.
@@ -323,4 +337,4 @@ Kontroller følgende før publisering. For regler som ennå er under innføring,
 **Utprøving og videre vurdering**
 
 - [#415 – Språklig kvalitetssikring](https://github.com/Informasjonsforvaltning/los/issues/415) og [#749 – Balanse i hierarkiet før RC2](https://github.com/Informasjonsforvaltning/los/issues/749) følger opp navn og struktur.
-- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Versjonering og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) følger opp bruk og forvaltning over tid. Digdir skal avklare utgivelsesrytmen og om Los kan bruke en felles løsning for e-postabonnement.
+- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Versjonering og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) følger opp bruk og forvaltning over tid. Digdir skal avklare bemanning, utgivelsesrytme og om Los kan bruke en felles løsning for e-postabonnement.
