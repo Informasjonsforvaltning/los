@@ -150,7 +150,7 @@ Digdir forvalter koblingene fra Los til [EUs datatemaer](https://publications.eu
 
 1. **Direkte kobling.** Et mer presist Los-tema kan peke til et bredere EU-tema med `skos:broadMatch`. «Barnevern» peker til «Befolkning og samfunn» (`SOCI`).
 2. **Forslag ved oppslag.** Ved hver utgivelse genereres en [oppslagstabell](https://github.com/Informasjonsforvaltning/los/blob/v4.0.0-rc.1.4/data/los-data-theme.csv). For utvalgte grener har redaksjonen bestemt at en kobling også skal gi forslag for undertemaene. «Barnevernsinstitusjon» får `SOCI` via «Barnevern». Tabellen følger `skos:broader` og viser hvilket tema forslaget kommer fra. Samlinger og «Se også» inngår ikke i beregningen.
-3. **Merking av datasettet.** Utgiveren vurderer forslaget ut fra innholdet og kan oppgi både Los-temaet og EU-temaet i `dcat:theme`. Koblingen i Los endrer ikke datasettbeskrivelsen automatisk.
+3. **Merking av datasettet (`dcat:theme`).** Ved beskrivelse av datasett etter [DCAT-AP-NO](https://data.norge.no/specification/dcat-ap-no) skal utgiveren oppgi minst ett tema fra EUs datatemaer og bør i tillegg oppgi et Los-tema. Utgiveren vurderer om forslaget fra oppslagstabellen passer for det aktuelle datasettet. Koblingen i Los endrer ikke datasettbeskrivelsen automatisk.
 
 SKOS gir ingen automatisk arv av koblinger. I arbeidsutgave 4 har «Digital inkludering» en kobling til `SOCI`, mens «Universell utforming av IKT» står uten forslag. Når ingen fast kobling passer, vurderer utgiveren datatema for det enkelte datasettet.
 
@@ -324,10 +324,11 @@ Arbeidsprosessen kan utvikles uavhengig av prinsippene. Excel er foreløpig reda
 2. Vurder eksisterende løsninger, hvem som deler behovet og hvor varig det er. Avklar hva som hører hjemme i Los og hva som egner seg for et sektorvokabular.
 3. Foreslå plassering og avgrensning. Prøv et uttrekk på nivået over. Vurder samlinger, «Se også», eksterne koblinger og konsekvenser for eksisterende merking.
 4. Velg navn, alternative betegnelser og nødvendige merknader. Kontroller forståelighet og faglig samsvar på bokmål, nynorsk og engelsk.
-5. Avklar hvem som beslutter etter prinsipp 18. Innhent relevante råd og dokumenter beslutningen med begrunnelse. Oppdater Excel-masteren, generer Turtle og oppslagstabellen og valider resultatet. Samle beslektede endringer i ett endringsforslag i GitHub med lenker til sakene.
-6. Fastsett versjonsnummer og planlagt publiseringsdato. Send forhåndsvarsel etter prinsipp 17.
-7. Prøv en arbeidsutgave med fagmiljøer og brukere. Noter utgave, oppgave, resultat og behov for oppfølging. Bruk erfaringene før en samlet versjonskandidat legges fram.
-8. Oppdater endringsloggen og kunngjør den stabile utgaven ved publisering. Oppgi hvilke temaer som er nye, flyttet, endret, delt, slått sammen eller tatt ut, og hva utgiverne må gjøre med eksisterende merking.
+5. Avklar hvem som beslutter etter prinsipp 18. Innhent relevante råd og dokumenter beslutningen med begrunnelse. Oppdater Excel-masteren etter hvert som endringene vedtas. Generer og valider Turtle-filen og oppslagstabellen underveis. Samle beslektede endringer i ett endringsforslag i GitHub med lenker til sakene.
+6. Fastsett versjonsnummer og planlagt publiseringsdato for den stabile utgaven. Send forhåndsvarsel etter prinsipp 17.
+7. Oppdater versjonsnummer, visningsnavn og publiseringsdato i Excel-masteren for hver arbeidsutgave, versjonskandidat og stabil utgave. Generer deretter Turtle-filen og oppslagstabellen på nytt og valider begge filene før publisering.
+8. Prøv en arbeidsutgave med fagmiljøer og brukere. Noter utgave, oppgave, resultat og behov for oppfølging. Bruk erfaringene før en samlet versjonskandidat legges fram.
+9. Oppdater endringsloggen og kunngjør den stabile utgaven ved publisering. Oppgi hvilke temaer som er nye, flyttet, endret, delt, slått sammen eller tatt ut, og hva utgiverne må gjøre med eksisterende merking.
 
 Når hovedstrukturen er fastlagt, bør redaksjonen begrense strukturendringer til dokumenterte feil og behov som vanskelig kan løses innenfor den etablerte modellen.
 
