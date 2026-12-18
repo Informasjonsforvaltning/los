@@ -125,6 +125,4 @@ Forslag kan gjelde nye temaer, endringer i hierarkiet, betegnelser, merknader, s
 
 ## Åpne saker som kan påvirke dokumentet
 
-- [#479 – Tema, begrep og betegnelse](https://github.com/Informasjonsforvaltning/los/issues/479) følger opp den vedtatte ordbruken i begge dokumentene.
 - [#474 – Koblinger til EUs datatemaer](https://github.com/Informasjonsforvaltning/los/issues/474) følger opp hvilke temaer som får forslag i oppslagstabellen.
-- [#745 – Tema, handling, tjeneste og løsning](https://github.com/Informasjonsforvaltning/los/issues/745) følger opp avgrensningene i design- og modelleringsprinsippene.
