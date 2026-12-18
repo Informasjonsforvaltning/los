@@ -268,9 +268,11 @@ Den offisielle Los-siden skal vise gjeldende og planlagte utgaver. Brukerne skal
 
 ### Tidligere utgaver
 
-Hver publisert versjon skal kunne lastes ned som en uforanderlig Turtle-fil på en permanent, versjonsspesifikk adresse. Virksomheter som trenger å etterprøve tidligere merking, bør registrere hvilken Los-versjon de brukte.
+Digdir skal gjøre hver publisert versjon av Los tilgjengelig som en uforanderlig Turtle-fil på en permanent, versjonsspesifikk adresse. Digdir skal holde en samlet oversikt over utgavene med versjonsnummer, publiseringsdato, nedlastingslenke, kontrollsum og lenke til endringsloggen. Loggen skal vise hvilke temaer som er avviklet, delt eller slått sammen, og hvilke temaer som eventuelt har erstattet dem.
 
-Den ordinære visningen i Skosmos og tilhørende API viser gjeldende versjon. Kravet om varig tilgang til eldre versjoner gjelder nedlastingsfilene. Digdir har ingen generell plikt til å drifte egne visnings- eller oppslagstjenester for disse versjonene.
+Skosmos og tilhørende API viser gjeldende versjon. For tidligere utgaver gjelder kravet om varig tilgang selve nedlastingsfilene.
+
+For at merkingen skal kunne etterprøves, må virksomheten bevare koblingen mellom ressursen, temaets identifikator (IRI) og versjonsnummeret til Los-utgaven som ble brukt ved merking. Ved avlevering kan virksomheten oppgi versjonen én gang for hele materialet hvis alle ressursene er merket med samme utgave. Virksomheten bør også bevare betegnelsen med språk eller målform og tidspunktet for merkingen.
 
 <a id="18-forvaltning-av-prinsippene"></a>
 
