@@ -245,9 +245,18 @@ Velg versjonsnummer ut fra konsekvensene for brukerne. Arbeidsutgavene og versjo
 - **Mindre versjon**, for eksempel `4.1.0`. Redaksjonen kan legge til temaer og alternative betegnelser, endre navn uten å endre betydningen, innføre mellomnivåer og flytte temaer. Eksisterende merking skal fortsatt være gyldig, og alle tidligere overordnede temaer skal være bevart etter prinsipp 2.
 - **Ny hovedversjon**, for eksempel `5.0.0`. Dette kreves når et tema mister et tidligere overordnet tema, blir avviklet, utgår ved deling eller sammenslåing eller får vesentlig endret betydning. Det samme gjelder endring av eksisterende identifikatorer og endringer i informasjonsmodellen som bryter bakoverkompatibiliteten.
 
-Redaksjonen kan endre «Se også», samlinger, medlemskap og eksterne koblinger i en mindre versjon. Vurder konsekvensene og varsle brukerne på forhånd, også når endringen påvirker forslagene i oppslagstabellen.
+Redaksjonen kan endre «Se også», samlinger, medlemskap og eksterne koblinger i en mindre versjon. Vurder konsekvensene også for forslagene i oppslagstabellen.
 
-Gi brukerne anledning til å kommentere vesentlige endringer tidlig. Dokumenter begrunnelse, berørte temaer, utgave og konsekvenser for eksisterende merking og uttrekk. Ved strukturendringer skal varselet opplyse om endringer i direkte forelder og nivå.
+### Varsling av brukerne
+
+Brukerne skal ha tid til å vurdere konsekvensene, gi tilbakemelding og tilpasse egne løsninger. Skill mellom et forhåndsvarsel om en planlagt utgave og en kunngjøring når utgaven er tilgjengelig.
+
+- **Før publisering** skal Digdir varsle om mindre versjoner og nye hovedversjoner. Rettinger krever normalt ikke forhåndsvarsel. Ved ny hovedversjon bør brukerne få prøve en versjonskandidat i god tid før lansering.
+- **Ved publisering** skal Digdir kunngjøre alle stabile utgaver. Oppgi versjonsnummer og publiseringsdato, og lenk til Turtle-filen for utgaven, endringsloggen og eventuell migreringsveiledning.
+
+Forhåndsvarselet skal oppgi planlagt versjon og dato, begrunne endringene og vise hvilke temaer som berøres. Forklar hva brukerne kan beholde, hva de bør kontrollere og hva de må endre i merkingen, integrasjonene eller uttrekkene sine. Ved strukturendringer skal varselet opplyse om endringer i direkte forelder og nivå. Vis hvor brukerne kan prøve endringene og gi tilbakemelding.
+
+Den offisielle Los-siden skal vise gjeldende og planlagte utgaver. Brukerne skal kunne abonnere på varsler og kunngjøringer via e-post uten å følge arbeidet i GitHub. I GitHub kan de følge forslag, vurderinger og beslutninger. Se [varslingsfrister og kanaler i sak #623](https://github.com/Informasjonsforvaltning/los/issues/623).
 
 ### Tidligere utgaver
 
@@ -286,8 +295,9 @@ Arbeidsprosessen kan utvikles uavhengig av prinsippene. Excel er foreløpig reda
 3. Foreslå plassering og avgrensning. Prøv et uttrekk på nivået over. Vurder samlinger, «Se også», eksterne koblinger og konsekvenser for eksisterende merking.
 4. Velg navn, alternative betegnelser og nødvendige merknader. Kontroller forståelighet og faglig samsvar på bokmål, nynorsk og engelsk.
 5. Dokumenter beslutningen. Oppdater Excel-masteren, generer Turtle og oppslagstabellen og valider resultatet. Samle beslektede endringer i ett endringsforslag i GitHub med lenker til sakene.
-6. Oppdater endringsloggen ved utgivelse. Oppgi hvilke temaer som er nye, flyttet, endret, delt, slått sammen eller tatt ut, og hva utgiverne må gjøre med eksisterende merking.
+6. Fastsett versjonsnummer og planlagt publiseringsdato. Send forhåndsvarsel etter prinsipp 17.
 7. Prøv en arbeidsutgave med fagmiljøer og brukere. Noter utgave, oppgave, resultat og behov for oppfølging. Bruk erfaringene før en samlet versjonskandidat legges fram.
+8. Oppdater endringsloggen og kunngjør den stabile utgaven ved publisering. Oppgi hvilke temaer som er nye, flyttet, endret, delt, slått sammen eller tatt ut, og hva utgiverne må gjøre med eksisterende merking.
 
 Når hovedstrukturen er fastlagt, bør redaksjonen begrense strukturendringer til dokumenterte feil og behov som vanskelig kan løses innenfor den etablerte modellen.
 
@@ -313,4 +323,4 @@ Kontroller følgende før publisering. For regler som ennå er under innføring,
 **Utprøving og videre vurdering**
 
 - [#415 – Språklig kvalitetssikring](https://github.com/Informasjonsforvaltning/los/issues/415) og [#749 – Balanse i hierarkiet før RC2](https://github.com/Informasjonsforvaltning/los/issues/749) følger opp navn og struktur.
-- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Versjonering og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) følger opp bruk og forvaltning over tid. Varslingsrutiner og utgivelsesrytme gjenstår å avklare.
+- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Versjonering og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) følger opp bruk og forvaltning over tid. Digdir skal avklare utgivelsesrytmen og om Los kan bruke en felles løsning for e-postabonnement.
