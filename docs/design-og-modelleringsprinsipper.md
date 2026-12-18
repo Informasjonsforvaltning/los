@@ -247,6 +247,14 @@ Velg versjonsnummer ut fra konsekvensene for brukerne. Arbeidsutgavene og versjo
 
 Redaksjonen kan endre «Se også», samlinger, medlemskap og eksterne koblinger i en mindre versjon. Vurder konsekvensene også for forslagene i oppslagstabellen.
 
+### Utgivelsesrytme
+
+Los har to faste utgivelsesvinduer for mindre versjoner, i **mai og november**. Redaksjonen bruker et utgivelsesvindu når det er tilstrekkelig grunnlag for en ny versjon.
+
+Redaksjonen behandler innspill hele året. Rettinger kan publiseres fortløpende og arbeidsutgaver ved behov for faglig kvalitetssikring.
+
+Vesentlige behov, for eksempel en regelverksendring, kan begrunne en utgivelse utenom de faste vinduene. Kravene til varsling følger versjonstypen. Nye hovedversjoner planlegges særskilt sammen med berørte fagmiljøer.
+
 ### Varsling av brukerne
 
 Brukerne skal ha tid til å vurdere konsekvensene, gi tilbakemelding og tilpasse egne løsninger. Skill mellom et forhåndsvarsel om en planlagt utgave og en kunngjøring når utgaven er tilgjengelig.
@@ -279,6 +287,12 @@ Den ordinære visningen i Skosmos og tilhørende API viser gjeldende versjon. Kr
 Faglige endringsforslag behandles som hovedregel åpent i GitHub. Redaksjonen dokumenterer hvilke råd den har fått, hvem som tok beslutningen og hva som var begrunnelsen. Det skal være mulig å følge en gjennomført endring fra forslaget til utgaven der den ble publisert.
 
 Prinsippene skal hjelpe redaksjonen å utøve faglig skjønn og begrunne valgene sine. Når praktisk bruk avdekker gjentatte problemer, skal redaksjonen vurdere prinsippene på nytt og dokumentere eventuelle endringer.
+
+### Årlig vurdering av behovet for en større revisjon
+
+Los-redaksjonen skal hvert år vurdere om det er behov for en større revisjon av Los. Vurderingen bygger på erfaringer fra bruk, innmeldte behov og samfunnsutviklingen. Flere innspill om samme fagområde eller endringer i regelverket kan gi grunn til å ta opp spørsmålet tidligere.
+
+Redaksjonen vurderer om behovene kan dekkes innenfor gjeldende hovedversjon. Nye hovedversjoner har ingen fast utgivelsesrytme.
 
 ### Utprøving med brukerne
 
@@ -337,4 +351,4 @@ Kontroller følgende før publisering. For regler som ennå er under innføring,
 **Utprøving og videre vurdering**
 
 - [#415 – Språklig kvalitetssikring](https://github.com/Informasjonsforvaltning/los/issues/415) og [#749 – Balanse i hierarkiet før RC2](https://github.com/Informasjonsforvaltning/los/issues/749) følger opp navn og struktur.
-- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Versjonering og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) følger opp bruk og forvaltning over tid. Digdir skal avklare bemanning, utgivelsesrytme og om Los kan bruke en felles løsning for e-postabonnement.
+- [#639 – Utprøving med fagmiljøene](https://github.com/Informasjonsforvaltning/los/issues/639) og [#623 – Versjonering og langsiktig tilgjengelighet](https://github.com/Informasjonsforvaltning/los/issues/623) følger opp bruk og forvaltning over tid. Digdir skal avklare bemanning, finansiering og om Los kan bruke en felles løsning for e-postabonnement.
