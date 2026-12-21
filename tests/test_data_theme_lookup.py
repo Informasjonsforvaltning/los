@@ -43,6 +43,7 @@ class DataThemeLookupTest(unittest.TestCase):
             "HEAL": (
                 "040002", "040007", "040008", "040045", "040054",
                 "040084", "040090", "040091", "040092", "040093",
+                "040099", "040100",
             ),
         }
         for theme, codes in groups.items():
@@ -239,6 +240,19 @@ class DataThemeLookupTest(unittest.TestCase):
         for left, right in ((gp, LOS["040090"]), (LOS["040095"], LOS["040080"])):
             self.assertIn((left, SKOS.related, right), self.graph)
             self.assertIn((right, SKOS.related, left), self.graph)
+
+    def test_patient_injury_and_safety_hierarchy_memberships_and_links(self):
+        injury, safety = LOS["040099"], LOS["040100"]
+        for topic in (injury, safety):
+            with self.subTest(topic=topic):
+                self.assertEqual(set(self.graph.objects(topic, SKOS.broader)), {LOS["040001"]})
+                self.assertEqual(
+                    set(self.graph.subjects(SKOS.member, topic)),
+                    {LOS["001"], LOS["002"], LOS["003"]},
+                )
+        for related in (LOS["040008"], LOS["120056"], safety):
+            self.assertIn((injury, SKOS.related, related), self.graph)
+            self.assertIn((related, SKOS.related, injury), self.graph)
 
     def test_assistive_products_have_no_direct_or_inherited_data_theme(self):
         # Issues 763 and 764 leave the choice of EU theme to the dataset publisher.
