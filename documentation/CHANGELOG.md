@@ -6,6 +6,15 @@
 - «Utdanningsstøtte», «Utdanningsstipend» og «Studielån» har fått tydeligere merknader på bokmål og nynorsk. Bruk begge undertemaene ved omgjøring av lån til stipend. «Utdanningsstøtte» har ikke lenger en alternativ betegnelse. «Utdanningsstipend» beholder «Studiestipend» og mister «Stipend» som alternativ betegnelse. «Studielån» får «Utdanningslån» ([#791](https://github.com/Informasjonsforvaltning/los/issues/791)).
 - «Økonomiske ytelser og inntektssikring» er koblet til `SOCI` og «Utdanningsstøtte» til `EDUC` med `skos:broadMatch`. Den nærmeste koblingen har forrang i oppslagstabellen. «Utdanningsstipend» og «Studielån» får derfor bare `EDUC` som forslag ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Arbeidsrettet aktivitet og dagpenger
+
+- «Ytelser ved arbeidsrettet aktivitet» (`120045`) samler «Kvalifiseringsstønad» (`120046`), «Tilleggsstønader ved arbeidsrettet aktivitet» (`120047`) og «Tiltakspenger» (`120048`). Alle fire får `SOCI` som forslag via «Økonomiske ytelser og inntektssikring» ([#781](https://github.com/Informasjonsforvaltning/los/issues/781)).
+- Bruk «Kvalifiseringsprogram» (`010008`) for oppfølging i programmet og «Kvalifiseringsstønad» for utbetalingen. «KVP» er søkeord for programmet. Begge temaene inngår i «Kommune» og «Miste og finne jobb» ([#771](https://github.com/Informasjonsforvaltning/los/issues/771)).
+- Bruk «Tiltakspenger» for livsopphold under et tiltak og «Tilleggsstønader ved arbeidsrettet aktivitet» for ekstrautgifter som reise til tiltaket. Begge inngår i «Stat» og «Miste og finne jobb». «Se også» knytter ytelsene til hverandre og til «Arbeidsmarkedstiltak» ([#773](https://github.com/Informasjonsforvaltning/los/issues/773), [#774](https://github.com/Informasjonsforvaltning/los/issues/774)).
+- «Dagpenger» (`120030`) ligger nå direkte under «Økonomiske ytelser og inntektssikring» og har «Se også» til «Arbeidsledighet og permittering» (`010012`). Behold merking med `120030` ([#782](https://github.com/Informasjonsforvaltning/los/issues/782)).
+
+**Sjekk eksisterende merking med «Ytelser ved arbeidsledighet» (`120009`).** Temaet er avviklet. Vurder hver ressurs før ommerking. Bruk «Dagpenger» når ressursen gjelder dagpenger, og velg de aktuelle ytelsene når flere ordninger omtales. Bruk «Arbeidsledighet og permittering» når ressursen gjelder selve arbeidsledigheten eller permitteringen.
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
