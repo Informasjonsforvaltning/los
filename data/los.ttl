@@ -63,6 +63,7 @@ los:001 a skos:Collection ;
         los:040090,
         los:040091,
         los:040092,
+        los:040093,
         los:050006,
         los:050007,
         los:050016,
@@ -946,17 +947,6 @@ los:040079 a skos:Concept ;
         "Frikort for helsetenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040080 a skos:Concept ;
-    xkos:inclusionNote "Pasienters rett til å få dekket utgifter til helsetjenester, legemidler og medisinsk utstyr, blant annet individuell refusjon for legemidler og refusjon etter behandling i utlandet."@nb,
-        "Retten pasientar har til å få dekt utgifter til helsetenester, legemiddel og medisinsk utstyr, mellom anna individuell refusjon for legemiddel og refusjon etter behandling i utlandet."@nn ;
-    skos:altLabel "Health expense reimbursement"@en ;
-    skos:broader los:040050 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Reimbursement of healthcare expenses"@en,
-        "Refusjon av helseutgifter"@nb,
-        "Refusjon av helseutgifter"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040081 a skos:Concept ;
     skos:altLabel "E-prescription"@en,
         "Elektronisk resept"@nb,
@@ -1006,6 +996,16 @@ los:040089 a skos:Concept ;
     skos:prefLabel "Respite care outside institutions"@en,
         "Avlastning utenfor institusjon"@nb,
         "Avlasting utanfor institusjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040094 a skos:Concept ;
+    xkos:inclusionNote "Tilrettelagt transport til og fra behandling, reiseattest, bestilling, endring og avbestilling av organiserte pasientreiser."@nb,
+        "Tilrettelagd transport til og frå behandling, reiseattest, bestilling, endring og avbestilling av organiserte pasientreiser."@nn ;
+    skos:broader los:040049 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Organised patient travel"@en,
+        "Organisert pasientreise"@nb,
+        "Organisert pasientreise"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050020 a skos:Concept ;
@@ -4145,17 +4145,6 @@ los:040048 a skos:Concept ;
         "Innsyn i pasientjournal"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040049 a skos:Concept ;
-    skos:altLabel "Patient travel"@en,
-        "Pasientreise"@nb,
-        "Pasientreise"@nn ;
-    skos:broader los:040008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Patient transport"@en,
-        "Pasienttransport"@nb,
-        "Pasienttransport"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040055 a skos:Concept ;
     skos:broader los:040010 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -4293,6 +4282,18 @@ los:040076 a skos:Concept ;
         "Avlastingsopphald i institusjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040080 a skos:Concept ;
+    xkos:inclusionNote "Pasienters rett til å få dekket utgifter til helsetjenester, legemidler og medisinsk utstyr, blant annet individuell refusjon for legemidler og refusjon etter behandling i utlandet."@nb,
+        "Retten pasientar har til å få dekt utgifter til helsetenester, legemiddel og medisinsk utstyr, mellom anna individuell refusjon for legemiddel og refusjon etter behandling i utlandet."@nn ;
+    skos:altLabel "Health expense reimbursement"@en ;
+    skos:broader los:040050 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Reimbursement of healthcare expenses"@en,
+        "Refusjon av helseutgifter"@nb,
+        "Refusjon av helseutgifter"@nn ;
+    skos:related los:040095 ;
+    euvoc:status concept-status:CURRENT .
+
 los:040083 a skos:Concept ;
     xkos:inclusionNote "røykvarsler med lys eller vibrasjon, brannvarsling, dørvarsling, telefonvarsling, babygråtvarsling, komfyrvakt, fallsensor, epilepsialarm, bevegelsesvarsling og andre varslingshjelpemidler"@nb,
         "røykvarslar med lys eller vibrasjon, brannvarsling, dørvarsling, telefonvarsling, babygråtvarsling, komfyrvakt, fallsensor, epilepsialarm, rørslevarsling og andre varslingshjelpemiddel"@nn ;
@@ -4326,17 +4327,6 @@ los:040088 a skos:Concept ;
         "Frisklivssentral"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040090 a skos:Concept ;
-    xkos:inclusionNote "Kommunal legevakttjeneste for helsehjelp som ikke kan vente når fastlegen er utilgjengelig. Omfatter kontakt med legevaktsentralen på 116 117, vurdering av henvendelser og konsultasjoner ved legevakten."@nb,
-        "Kommunal legevaktteneste for helsehjelp som ikkje kan vente når fastlegen er utilgjengeleg. Omfattar kontakt med legevaktsentralen på 116 117, vurdering av førespurnader og konsultasjonar ved legevakta."@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
-    skos:broader los:040001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Out-of-hours medical service"@en,
-        "Legevakt"@nb,
-        "Legevakt"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040091 a skos:Concept ;
     xkos:inclusionNote "Kommuneoverlegens samfunnsmedisinske oppgaver og myndighet, blant annet medisinskfaglig rådgivning til kommunen og kommuneoverlegens rolle i folkehelsearbeid, smittevern, miljørettet helsevern og helseberedskap."@nb,
         "Samfunnsmedisinske oppgåver og mynde som ligg til kommuneoverlegen, mellom anna medisinskfagleg rådgiving til kommunen og rolla i folkehelsearbeid, smittevern, miljøretta helsevern og helseberedskap."@nn ;
@@ -4348,6 +4338,17 @@ los:040091 a skos:Concept ;
     skos:prefLabel "Role of the municipal medical officer"@en,
         "Kommuneoverlegefunksjonen"@nb,
         "Kommuneoverlegefunksjonen"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040095 a skos:Concept ;
+    xkos:inclusionNote "Dekning av reiseutgifter i forbindelse med behandling, blant annet utgifter til transport, kost og overnatting."@nb,
+        "Dekning av reiseutgifter i samband med behandling, mellom anna utgifter til transport, kost og overnatting."@nn ;
+    skos:broader los:040049 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Travel allowance for patients and companions"@en,
+        "Reisestøtte til pasienter og ledsagere"@nb,
+        "Reisestøtte til pasientar og følgjepersonar"@nn ;
+    skos:related los:040080 ;
     euvoc:status concept-status:CURRENT .
 
 los:050015 a skos:Concept ;
@@ -6356,6 +6357,30 @@ los:040084 a skos:Concept ;
         los:140037 ;
     euvoc:status concept-status:CURRENT .
 
+los:040090 a skos:Concept ;
+    xkos:inclusionNote "Kommunal legevakttjeneste for helsehjelp som ikke kan vente når fastlegen er utilgjengelig. Omfatter kontakt med legevaktsentralen på 116 117, vurdering av henvendelser og konsultasjoner ved legevakten."@nb,
+        "Kommunal legevaktteneste for helsehjelp som ikkje kan vente når fastlegen er utilgjengeleg. Omfattar kontakt med legevaktsentralen på 116 117, vurdering av førespurnader og konsultasjonar ved legevakta."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Out-of-hours medical service"@en,
+        "Legevakt"@nb,
+        "Legevakt"@nn ;
+    skos:related los:040093 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040093 a skos:Concept ;
+    xkos:inclusionNote "Fastlegeordningen, valg og bytte av fastlege, ventelister, fastlegelister, fastlegeavtaler, tilgang til fastlege og kapasitet i fastlegetjenesten."@nb,
+        "Fastlegeordninga, val og byte av fastlege, ventelister, fastlegelister, fastlegeavtalar, tilgang til fastlege og kapasitet i fastlegetenesta."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Regular general practitioner"@en,
+        "Fastlege"@nb,
+        "Fastlege"@nn ;
+    skos:related los:040090 ;
+    euvoc:status concept-status:CURRENT .
+
 los:050004 a skos:Concept ;
     skos:broader los:050001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7308,6 +7333,21 @@ los:040046 a skos:Concept ;
         "Samtykke til helsehjelp"@nn ;
     skos:related los:040045,
         los:040047 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040049 a skos:Concept ;
+    xkos:inclusionNote "Reiser til og fra behandling, organisert pasienttransport og økonomisk støtte til reiseutgifter for pasienter og ledsagere."@nb,
+        "Reiser til og frå behandling, organisert pasienttransport og økonomisk støtte til reiseutgifter for pasientar og følgjepersonar."@nn ;
+    skos:altLabel "Patient transport"@en,
+        "Pasienttransport"@nb,
+        "Pasienttransport"@nn ;
+    skos:broader los:040008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040094,
+        los:040095 ;
+    skos:prefLabel "Patient travel"@en,
+        "Pasientreise"@nb,
+        "Pasientreise"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040051 a skos:Concept ;
@@ -9893,7 +9933,8 @@ los:040001 a skos:Concept ;
         los:040084,
         los:040090,
         los:040091,
-        los:040092 ;
+        los:040092,
+        los:040093 ;
     skos:prefLabel "Health and care"@en,
         "Helse og omsorg"@nb,
         "Helse og omsorg"@nn ;

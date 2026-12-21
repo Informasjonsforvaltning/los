@@ -178,6 +178,21 @@ Eksisterende merking kan beholdes. Alle temaene beholder ID og samlingsmedlemska
 
 Oppslagstabellen foreslår `GOVE` for «Demokratisk medvirkning» og undertemaene. «Pasientrettigheter» og undertemaene får `HEAL`. «Pasient- og brukermedvirkning» har en egen direkte kobling til `HEAL`. «Se også» overfører ingen forslag mellom grenene ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Fastlege og pasientreiser
+
+«Fastlege» (`040093`) er et nytt tema direkte under «Helse og omsorg» og i samlingen «Kommune». Bruk det for blant annet bytte av fastlege, kommunale fastlegeavtaler og statistikk over ledige plasser på fastlegelister. «Fastlege» og «Legevakt» har gjensidig «Se også» ([#761](https://github.com/Informasjonsforvaltning/los/issues/761)).
+
+«Pasienttransport» heter nå «Pasientreise» (`040049`). Temaet beholder plasseringen under «Pasientrettigheter» og medlemskapet i «Alvorlig sykt barn». «Pasienttransport» er beholdt som alternativ betegnelse på begge målformer. Eksisterende merking kan beholdes. Velg ett av de to nye undertemaene når ressursen bare gjelder én av ordningene ([#762](https://github.com/Informasjonsforvaltning/los/issues/762)).
+
+| Ressurs | Los-tema | ID |
+| --- | --- | --- |
+| Oversikt over begge reiseordningene | Pasientreise | `040049` |
+| Tjeneste for å bestille eller endre en reise til sykehuset | Organisert pasientreise | `040094` |
+| Søknad om dekning av reiseutgifter eller klage på vedtaket | Reisestøtte til pasienter og ledsagere | `040095` |
+| Søknad om refusjon av utgifter til selve behandlingen i utlandet | Refusjon av helseutgifter | `040080` |
+
+De to siste temaene i tabellen har gjensidig «Se også». Oppslagstabellen foreslår `HEAL` direkte for «Fastlege». «Pasientreise» og begge undertemaene får `HEAL` via «Pasientrettigheter» ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.

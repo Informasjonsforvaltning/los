@@ -42,7 +42,7 @@ class DataThemeLookupTest(unittest.TestCase):
             "AGRI": ("140011",),
             "HEAL": (
                 "040002", "040007", "040008", "040045", "040054",
-                "040084", "040090", "040091", "040092",
+                "040084", "040090", "040091", "040092", "040093",
             ),
         }
         for theme, codes in groups.items():
@@ -213,7 +213,7 @@ class DataThemeLookupTest(unittest.TestCase):
             ("020002", EU.GOVE, {"020007", "020008", "020009", "020010"}),
             ("040008", EU.HEAL, {
                 "040046", "040047", "040048", "040049", "040050",
-                "040078", "040079", "040080",
+                "040078", "040079", "040080", "040094", "040095",
             }),
             ("040045", EU.HEAL, set()),
         )
@@ -226,6 +226,19 @@ class DataThemeLookupTest(unittest.TestCase):
                     self.assertEqual(self.suggestions(code), {(str(theme), source)})
                 for code in descendants:
                     self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
+
+    def test_gp_and_patient_travel_hierarchy_and_links(self):
+        gp, travel = LOS["040093"], LOS["040049"]
+        self.assertEqual(set(self.graph.objects(gp, SKOS.broader)), {LOS["040001"]})
+        self.assertIn((LOS["001"], SKOS.member, gp), self.graph)
+        self.assertEqual(set(self.graph.objects(travel, SKOS.broader)), {LOS["040008"]})
+        self.assertIn((LOS["005"], SKOS.member, travel), self.graph)
+        self.assertEqual(set(self.graph.objects(travel, SKOS.narrower)), {LOS["040094"], LOS["040095"]})
+        for code in ("040094", "040095"):
+            self.assertEqual(set(self.graph.objects(LOS[code], SKOS.broader)), {travel})
+        for left, right in ((gp, LOS["040090"]), (LOS["040095"], LOS["040080"])):
+            self.assertIn((left, SKOS.related, right), self.graph)
+            self.assertIn((right, SKOS.related, left), self.graph)
 
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)
