@@ -87,19 +87,27 @@ class DataThemeLookupTest(unittest.TestCase):
         self.assertCountEqual(actual, expected)
         self.assertNotIn((str(EU.SOCI), "120002"), self.suggestions("010013"))  # Arbeidsevne
 
-    def test_work_topics_do_not_inherit_soci_from_related_benefits(self):
+    def test_related_topics_do_not_inherit_soci_from_benefits(self):
+        source = (str(EU.SOCI), "120002")
         pairs = (
             ("010008", "120046"),  # Kvalifiseringsprogram og kvalifiseringsstønad
             ("010007", "120047"),  # Arbeidsmarkedstiltak og tilleggsstønader
             ("010007", "120048"),  # Arbeidsmarkedstiltak og tiltakspenger
-            ("010012", "120030"),  # Arbeidsledighet og permittering og dagpenger
+            ("010012", "120030"),  # Arbeidsledighet og permittering ↔ Dagpenger
+            ("080015", "120051"),  # Barnehageplass og kontantstøtte
+            ("030038", "120052"),  # Barnebidrag og bidragsforskudd
         )
-        for work, benefit in pairs:
-            with self.subTest(work=work, benefit=benefit):
-                self.assertIn((LOS[work], SKOS.related, LOS[benefit]), self.graph)
-                self.assertIn((LOS[benefit], SKOS.related, LOS[work]), self.graph)
-                self.assertEqual(self.suggestions(benefit), {(str(EU.SOCI), "120002")})
-                self.assertNotIn((str(EU.SOCI), "120002"), self.suggestions(work))
+        for related, benefit in pairs:
+            with self.subTest(benefit=benefit, related=related):
+                self.assertIn((LOS[benefit], SKOS.related, LOS[related]), self.graph)
+                self.assertIn((LOS[related], SKOS.related, LOS[benefit]), self.graph)
+                self.assertEqual(self.suggestions(benefit), {source})
+                self.assertNotIn(source, self.suggestions(related))
+
+    def test_retired_benefit_groups_have_no_suggestions(self):
+        for code in ("120008", "120009"):  # Issues 780 and 782
+            with self.subTest(code=code):
+                self.assertEqual(self.suggestions(code), set())
 
     def test_individual_plan_has_no_fixed_data_theme(self):
         self.assertIn((LOS["050036"], SKOS.broader, LOS["050001"]), self.graph)
