@@ -95,6 +95,7 @@ los:001 a skos:Collection ;
         los:070028,
         los:070038,
         los:070039,
+        los:070055,
         los:080002,
         los:080003,
         los:080012,
@@ -117,6 +118,7 @@ los:001 a skos:Collection ;
         los:100005,
         los:100027,
         los:100052,
+        los:100057,
         los:110004,
         los:120003,
         los:120005,
@@ -4695,18 +4697,6 @@ los:070013 a skos:Concept ;
         "Vatn- og vassdragsforvaltning"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:070024 a skos:Concept ;
-    xkos:inclusionNote "henting av husholdningsavfall, renovasjonsordning, avfallsbeholder, renovasjonsgebyr, avfallsgebyr, abonnement, beholder, fritak og gebyrsats"@nb,
-        "henting av hushaldsavfall, renovasjonsordning, avfallsbehaldar, renovasjonsgebyr, avfallsgebyr, abonnement, behaldar, fritak og gebyrsats"@nn ;
-    skos:altLabel "Renovasjon"@nb,
-        "Renovasjon"@nn ;
-    skos:broader los:070004 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Waste collection"@en,
-        "Avfallsinnsamling"@nb,
-        "Avfallsinnsamling"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:070025 a skos:Concept ;
     xkos:inclusionNote "kildesortering, sortering av husholdningsavfall, sorteringsveiledning"@nb,
         "kjeldesortering, sortering av hushaldsavfall, sorteringsrettleiing"@nn ;
@@ -5248,18 +5238,6 @@ los:100018 a skos:Concept ;
     skos:related los:100036 ;
     euvoc:status concept-status:CURRENT .
 
-los:100027 a skos:Concept ;
-    xkos:inclusionNote "feiing, tilsyn med skorstein, ildsted, fyringsanlegg og fyringsforbud, feiegebyr og gebyr for tilsyn med fyringsanlegg"@nb,
-        "feiing, tilsyn med skorstein, eldstad, fyringsanlegg og fyringsforbod, feiegebyr og gebyr for tilsyn med fyringsanlegg"@nn ;
-    skos:altLabel "Feiing"@nb,
-        "Feiing"@nn ;
-    skos:broader los:100005 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Chimney sweeping and inspection of heating systems"@en,
-        "Feiing og tilsyn med fyringsanlegg"@nb,
-        "Feiing og tilsyn med fyringsanlegg"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:100036 a skos:Concept ;
     xkos:exclusionNote "Evakuering på grunn av for eksempel brann eller flom hører til Evakuering, også når hendelsen skjer under en krig."@nb,
         "Evakuering på grunn av til dømes brann eller flaum høyrer til Evakuering, også når hendinga skjer under ein krig."@nn ;
@@ -5271,6 +5249,16 @@ los:100036 a skos:Concept ;
         "Krigsutflytting"@nb,
         "Krigsutflytting"@nn ;
     skos:related los:100018 ;
+    euvoc:status concept-status:CURRENT .
+
+los:100057 a skos:Concept ;
+    xkos:inclusionNote "Fastsettelse og beregning av gebyr for feiing og tilsyn med fyringsanlegg, gebyrsatser, reduksjon og fritak."@nb,
+        "Fastsetjing og utrekning av gebyr for feiing og tilsyn med fyringsanlegg, gebyrsatsar, reduksjon og fritak."@nn ;
+    skos:broader los:100027 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Chimney sweeping and heating system inspection fees"@en,
+        "Feie- og tilsynsgebyr"@nb,
+        "Feie- og tilsynsgebyr"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:110004 a skos:Concept ;
@@ -6604,6 +6592,32 @@ los:060031 a skos:Concept ;
         "Tilrettelagd idrett"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:070024 a skos:Concept ;
+    xkos:inclusionNote "Henting av husholdningsavfall, renovasjonsordning, avfallsbeholder og abonnement."@nb,
+        "Henting av hushaldsavfall, renovasjonsordning, avfallsbehaldar og abonnement."@nn ;
+    skos:altLabel "Renovasjon"@nb,
+        "Renovasjon"@nn ;
+    skos:broader los:070004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Waste collection"@en,
+        "Avfallsinnsamling"@nb,
+        "Avfallsinnsamling"@nn ;
+    skos:related los:070055 ;
+    euvoc:status concept-status:CURRENT .
+
+los:070055 a skos:Concept ;
+    xkos:inclusionNote "Fastsettelse og beregning av gebyr for håndtering av husholdningsavfall, gebyrsatser, differensiering, reduksjon og fritak."@nb,
+        "Fastsetjing og utrekning av gebyr for handtering av hushaldsavfall, gebyrsatsar, differensiering, reduksjon og fritak."@nn ;
+    skos:altLabel "Avfallsgebyr"@nb,
+        "Avfallsgebyr"@nn ;
+    skos:broader los:070004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Household waste management fees"@en,
+        "Renovasjonsgebyr"@nb,
+        "Renovasjonsgebyr"@nn ;
+    skos:related los:070024 ;
+    euvoc:status concept-status:CURRENT .
+
 los:080008 a skos:Concept ;
     skos:broader los:080001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -6728,6 +6742,19 @@ los:090038 a skos:Concept ;
         "Grunnbok"@nn ;
     skos:related los:090013,
         los:090014 ;
+    euvoc:status concept-status:CURRENT .
+
+los:100027 a skos:Concept ;
+    xkos:inclusionNote "Feiing og tilsyn med skorstein, ildsted og fyringsanlegg. Omfatter også fyringsforbud."@nb,
+        "Feiing og tilsyn med skorstein, eldstad og fyringsanlegg. Omfattar òg fyringsforbod."@nn ;
+    skos:altLabel "Feiing"@nb,
+        "Feiing"@nn ;
+    skos:broader los:100005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:100057 ;
+    skos:prefLabel "Chimney sweeping and inspection of heating systems"@en,
+        "Feiing og tilsyn med fyringsanlegg"@nb,
+        "Feiing og tilsyn med fyringsanlegg"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:110009 a skos:Concept ;
@@ -8882,24 +8909,6 @@ los:050005 a skos:Concept ;
         "Fullmakt og verjemål"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:070004 a skos:Concept ;
-    xkos:exclusionNote "Fysiske avfallsanlegg, som gjenvinningsstasjoner, deponi og forbrenningsanlegg, hører til Infrastruktur."@nb,
-        "Fysiske avfallsanlegg, som gjenvinningsstasjonar, deponi og forbrenningsanlegg, høyrer til Infrastruktur."@nn ;
-    skos:altLabel "Avfallshåndtering"@nb,
-        "Avfallshandtering"@nn ;
-    skos:broader los:070001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:070024,
-        los:070025,
-        los:070026,
-        los:070027,
-        los:070028,
-        los:070029 ;
-    skos:prefLabel "Waste and recycling"@en,
-        "Avfall og gjenvinning"@nb,
-        "Avfall og attvinning"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:080007 a skos:Concept ;
     skos:altLabel "Voksenopplæring"@nb,
         "Vaksenopplæring"@nn ;
@@ -9145,6 +9154,25 @@ los:070002 a skos:Concept ;
     skos:prefLabel "Nature management"@en,
         "Naturforvaltning"@nb,
         "Naturforvaltning"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:070004 a skos:Concept ;
+    xkos:exclusionNote "Fysiske avfallsanlegg, som gjenvinningsstasjoner, deponi og forbrenningsanlegg, hører til Infrastruktur."@nb,
+        "Fysiske avfallsanlegg, som gjenvinningsstasjonar, deponi og forbrenningsanlegg, høyrer til Infrastruktur."@nn ;
+    skos:altLabel "Avfallshåndtering"@nb,
+        "Avfallshandtering"@nn ;
+    skos:broader los:070001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:070024,
+        los:070025,
+        los:070026,
+        los:070027,
+        los:070028,
+        los:070029,
+        los:070055 ;
+    skos:prefLabel "Waste and recycling"@en,
+        "Avfall og gjenvinning"@nb,
+        "Avfall og attvinning"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080002 a skos:Concept ;

@@ -237,6 +237,15 @@ Begge temaene inngår direkte i «Stat», «Fylkeskommune» og «Kommune». Hver
 
 Oppslagstabellen foreslår `JUST` for alle seks undertemaene. «Arv og skifte» er kilde til alle forslagene og har den eneste direkte koblingen til `JUST` i grenen ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Renovasjonsgebyr og feie- og tilsynsgebyr
+
+To nye temaer i «Kommune» gjør det mulig å finne gebyrsatser, reduksjoner og fritak særskilt. Omtalen av gebyrer er flyttet fra de to tjenestenes «Omfatter» på bokmål og nynorsk ([#779](https://github.com/Informasjonsforvaltning/los/issues/779)).
+
+- «Renovasjonsgebyr» (`070055`) ligger under «Avfall og gjenvinning» og har gjensidig «Se også» til «Avfallsinnsamling» (`070024`). «Avfallsgebyr» er alternativ betegnelse på begge målformer. Bruk «Avfallsinnsamling» for en tømmekalender og «Renovasjonsgebyr» for en søknad om gebyrfritak.
+- «Feie- og tilsynsgebyr» (`100057`) ligger under «Feiing og tilsyn med fyringsanlegg» (`100027`). Bruk undertemaet for en oversikt over årets priser og forelderen for bestilling av feiing.
+
+Bruk begge temaene når et datasett sammenligner de to gebyrene på tvers av kommuner. Utgiveren kan da velge `ECON` som EU-datatema. Oppslagstabellen gir ingen automatiske forslag for de to gebyrene ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
