@@ -85,7 +85,6 @@ class DataThemeLookupTest(unittest.TestCase):
             for r in self.rows if LOS[r["los_id"]] in benefits
         ]
         self.assertCountEqual(actual, expected)
-        self.assertNotIn((str(EU.SOCI), "120002"), self.suggestions("010013"))  # Arbeidsevne
 
     def test_related_topics_do_not_inherit_soci_from_benefits(self):
         source = (str(EU.SOCI), "120002")
@@ -94,6 +93,9 @@ class DataThemeLookupTest(unittest.TestCase):
             ("010007", "120047"),  # Arbeidsmarkedstiltak og tilleggsstønader
             ("010007", "120048"),  # Arbeidsmarkedstiltak og tiltakspenger
             ("010012", "120030"),  # Arbeidsledighet og permittering ↔ Dagpenger
+            ("010013", "120032"),  # Arbeidsevne og arbeidsavklaringspenger
+            ("010015", "120056"),  # Yrkesskade og yrkessykdom ↔ Menerstatning
+            ("040077", "120055"),  # Omsorgsstønad og hjelpestønad
             ("080015", "120051"),  # Barnehageplass og kontantstøtte
             ("030038", "120052"),  # Barnebidrag og bidragsforskudd
         )
@@ -103,6 +105,11 @@ class DataThemeLookupTest(unittest.TestCase):
                 self.assertIn((LOS[related], SKOS.related, LOS[benefit]), self.graph)
                 self.assertEqual(self.suggestions(benefit), {source})
                 self.assertNotIn(source, self.suggestions(related))
+
+    def test_occupational_injury_has_no_fixed_data_theme(self):
+        self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)
+        self.assertEqual(set(self.graph.objects(LOS["010015"], SKOS.broadMatch)), set())
+        self.assertEqual(self.suggestions("010015"), set())
 
     def test_retired_benefit_groups_have_no_suggestions(self):
         for code in ("120008", "120009"):  # Issues 780 and 782

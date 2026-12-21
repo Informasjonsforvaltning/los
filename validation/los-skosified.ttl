@@ -218,6 +218,7 @@ los:003 a skos:Collection ;
     skos:member los:010004,
         los:010010,
         los:010011,
+        los:010015,
         los:020004,
         los:020014,
         los:020015,
@@ -286,6 +287,9 @@ los:003 a skos:Collection ;
         los:120050,
         los:120051,
         los:120052,
+        los:120054,
+        los:120055,
+        los:120056,
         los:130008,
         los:130009,
         los:130013,
@@ -402,6 +406,8 @@ los:005 a skos:Collection ;
         los:120034,
         los:120035,
         los:120042,
+        los:120054,
+        los:120055,
         los:130029 ;
     skos:prefLabel "Seriously ill child"@en,
         "Alvorlig sykt barn"@nb,
@@ -3767,16 +3773,6 @@ los:010003 a skos:Concept ;
         "Arbeidsinntekt"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:010005 a skos:Concept ;
-    xkos:inclusionNote "fysisk arbeidsmiljø, psykososialt arbeidsmiljø (blant annet mobbing, trakassering og andre krenkelser i arbeidslivet), organisatorisk arbeidsmiljø, ergonomi, vernearbeid, sikkerhet på arbeidsplassen, truckførerbevis som dokumentasjon på sikkerhetsopplæring i bruk av arbeidsutstyr"@nb,
-        "fysisk arbeidsmiljø, psykososialt arbeidsmiljø (mellom anna mobbing, trakassering og andre krenkingar i arbeidslivet), organisatorisk arbeidsmiljø, ergonomi, vernearbeid, tryggleik på arbeidsplassen, truckførarbevis som dokumentasjon på tryggleiksopplæring i bruk av arbeidsutstyr"@nn ;
-    skos:broader los:010001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Work environment"@en,
-        "Arbeidsmiljø"@nb,
-        "Arbeidsmiljø"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:010009 a skos:Concept ;
     xkos:inclusionNote "tilrettelegging i ordinært arbeid, tilpassede arbeidsoppgaver, varig tilrettelagt arbeid"@nb,
         "tilrettelegging i ordinært arbeid, tilpassa arbeidsoppgåver, varig tilrettelagt arbeid"@nn ;
@@ -3787,16 +3783,6 @@ los:010009 a skos:Concept ;
     skos:prefLabel "Workplace accommodation"@en,
         "Tilrettelegging i arbeidslivet"@nb,
         "Tilrettelegging i arbeidslivet"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:010013 a skos:Concept ;
-    xkos:inclusionNote "nedsatt arbeidsevne, arbeidsevnevurdering, restarbeidsevne, redusert arbeidskapasitet, tilbakeføring til arbeid"@nb,
-        "nedsett arbeidsevne, arbeidsevnevurdering, restarbeidsevne, redusert arbeidskapasitet, tilbakeføring til arbeid"@nn ;
-    skos:broader los:010001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Work ability"@en,
-        "Arbeidsevne"@nb,
-        "Arbeidsevne"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:020004 a skos:Concept ;
@@ -6200,6 +6186,17 @@ los:010004 a skos:Concept ;
         "Rettar og plikter i arbeidslivet"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:010005 a skos:Concept ;
+    xkos:inclusionNote "fysisk arbeidsmiljø, psykososialt arbeidsmiljø (blant annet mobbing, trakassering og andre krenkelser i arbeidslivet), organisatorisk arbeidsmiljø, ergonomi, vernearbeid, sikkerhet på arbeidsplassen, truckførerbevis som dokumentasjon på sikkerhetsopplæring i bruk av arbeidsutstyr"@nb,
+        "fysisk arbeidsmiljø, psykososialt arbeidsmiljø (mellom anna mobbing, trakassering og andre krenkingar i arbeidslivet), organisatorisk arbeidsmiljø, ergonomi, vernearbeid, tryggleik på arbeidsplassen, truckførarbevis som dokumentasjon på tryggleiksopplæring i bruk av arbeidsutstyr"@nn ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Work environment"@en,
+        "Arbeidsmiljø"@nb,
+        "Arbeidsmiljø"@nn ;
+    skos:related los:010015 ;
+    euvoc:status concept-status:CURRENT .
+
 los:010010 a skos:Concept ;
     skos:altLabel "Work permit"@en,
         "Arbeidstillatelse"@nb,
@@ -6220,6 +6217,17 @@ los:010012 a skos:Concept ;
         "Arbeidsledighet og permittering"@nb,
         "Arbeidsløyse og permittering"@nn ;
     skos:related los:120030 ;
+    euvoc:status concept-status:CURRENT .
+
+los:010013 a skos:Concept ;
+    xkos:inclusionNote "nedsatt arbeidsevne, arbeidsevnevurdering, restarbeidsevne, redusert arbeidskapasitet, tilbakeføring til arbeid"@nb,
+        "nedsett arbeidsevne, arbeidsevnevurdering, restarbeidsevne, redusert arbeidskapasitet, tilbakeføring til arbeid"@nn ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Work ability"@en,
+        "Arbeidsevne"@nb,
+        "Arbeidsevne"@nn ;
+    skos:related los:120032 ;
     euvoc:status concept-status:CURRENT .
 
 los:010014 a skos:Concept ;
@@ -6348,17 +6356,6 @@ los:040064 a skos:Concept ;
         "Assistert befruktning"@nb,
         "Assistert befruktning"@nn ;
     skos:related los:040084 ;
-    euvoc:status concept-status:CURRENT .
-
-los:040077 a skos:Concept ;
-    skos:altLabel "Care allowance"@en,
-        "Omsorgslønn"@nb,
-        "Omsorgsløn"@nn ;
-    skos:broader los:040042 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Caregiver allowance"@en,
-        "Omsorgsstønad"@nb,
-        "Omsorgsstønad"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040084 a skos:Concept ;
@@ -6611,8 +6608,8 @@ los:110023 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:120031 a skos:Concept ;
-    xkos:inclusionNote "sykmelding, søknad, arbeidsgiverperiode, beregning, gradering og utbetaling av sykepenger"@nb,
-        "sjukmelding, søknad, arbeidsgjevarperiode, berekning, gradering og utbetaling av sjukepengar"@nn ;
+    xkos:inclusionNote "Inntektssikring ved arbeidsuførhet som følge av egen sykdom eller skade. Omfatter blant annet sykmelding, arbeidsgiverperiode, graderte sykepenger og frivillig sykepengeforsikring for selvstendig næringsdrivende, frilansere og arbeidsgivere."@nb,
+        "Inntektssikring når ein er arbeidsufør på grunn av eigen sjukdom eller skade. Omfattar mellom anna sjukmelding, arbeidsgjevarperiode, graderte sjukepengar og frivillig sjukepengeforsikring for sjølvstendig næringsdrivande, frilansarar og arbeidsgjevarar."@nn ;
     skos:broader los:120010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Sickness benefit"@en,
@@ -6620,21 +6617,9 @@ los:120031 a skos:Concept ;
         "Sjukepengar"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120032 a skos:Concept ;
-    xkos:inclusionNote "søknad, arbeidsevnevurdering, aktivitetsplan, vilkår, meldekort og utbetaling"@nb,
-        "søknad, arbeidsevnevurdering, aktivitetsplan, vilkår, meldekort og utbetaling"@nn ;
-    skos:altLabel "AAP"@nb,
-        "AAP"@nn ;
-    skos:broader los:120010 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Work assessment allowance"@en,
-        "Arbeidsavklaringspenger"@nb,
-        "Arbeidsavklaringspengar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120033 a skos:Concept ;
-    xkos:inclusionNote "søknad, uføregrad, inntektsgrense, beregning, barnetillegg og utbetaling av uføretrygd"@nb,
-        "søknad, uføregrad, inntektsgrense, berekning, barnetillegg og utbetaling av uføretrygd"@nn ;
+    xkos:inclusionNote "Inntektssikring ved varig nedsatt inntektsevne som følge av sykdom eller skade. Omfatter blant annet uføregrad, gradert uføretrygd, barnetillegg og kombinasjon av uføretrygd og arbeidsinntekt."@nb,
+        "Inntektssikring ved varig nedsett inntektsevne som følgje av sjukdom eller skade. Omfattar mellom anna uføregrad, gradert uføretrygd, barnetillegg og kombinasjon av uføretrygd og arbeidsinntekt."@nn ;
     skos:broader los:120010 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Disability benefit"@en,
@@ -6671,6 +6656,29 @@ los:120052 a skos:Concept ;
         "Bidragsforskudd"@nb,
         "Bidragsforskot"@nn ;
     skos:related los:030038 ;
+    euvoc:status concept-status:CURRENT .
+
+los:120054 a skos:Concept ;
+    xkos:inclusionNote "Økonomisk støtte til nødvendige ekstrautgifter ved varig sykdom, skade eller funksjonsnedsettelse, blant annet drift av tekniske hjelpemidler, transport, drift av bil, spesialdiett og slitasje på klær og sengetøy."@nb,
+        "Økonomisk støtte til nødvendige ekstrautgifter ved varig sjukdom, skade eller funksjonsnedsetjing, mellom anna drift av tekniske hjelpemiddel, transport, drift av bil, spesialdiett og slitasje på klede og sengetøy."@nn ;
+    skos:broader los:120010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Basic benefit"@en,
+        "Grunnstønad"@nb,
+        "Grunnstønad"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120056 a skos:Concept ;
+    xkos:exclusionNote "Erstatning for tap av inntekt eller dekning av merutgifter."@nb,
+        "Erstatning for tap av inntekt eller dekning av meirutgifter."@nn ;
+    xkos:inclusionNote "Økonomisk kompensasjon for varige og betydelige ulemper som følge av fysisk eller psykisk skade eller sykdom, blant annet ved yrkesskade, yrkessykdom og pasientskade."@nb,
+        "Økonomisk kompensasjon for varige og vesentlege ulemper som følgje av fysisk eller psykisk skade eller sjukdom, mellom anna ved yrkesskade, yrkessjukdom og pasientskade."@nn ;
+    skos:broader los:120010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Compensation for permanent injury"@en,
+        "Menerstatning"@nb,
+        "Meinerstatning"@nn ;
+    skos:related los:010015 ;
     euvoc:status concept-status:CURRENT .
 
 los:130009 a skos:Concept ;
@@ -6978,6 +6986,18 @@ los:010011 a skos:Concept ;
         "Yrkesautorisasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:010015 a skos:Concept ;
+    xkos:inclusionNote "Skader som følge av arbeidsulykker og sykdommer som følge av skadelig påvirkning i arbeid. Omfatter blant annet yrkesskadedekning, melding, dokumentasjon og godkjenning av yrkesskader og yrkessykdommer."@nb,
+        "Skadar som følgje av arbeidsulykker og sjukdommar som følgje av skadeleg påverknad i arbeid. Omfattar mellom anna yrkesskadedekning, melding, dokumentasjon og godkjenning av yrkesskadar og yrkessjukdommar."@nn ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Occupational injury and illness"@en,
+        "Yrkesskade og yrkessykdom"@nb,
+        "Yrkesskade og yrkessjukdom"@nn ;
+    skos:related los:010005,
+        los:120056 ;
+    euvoc:status concept-status:CURRENT .
+
 los:020016 a skos:Concept ;
     xkos:inclusionNote "Retten til innsyn i offentlige saksdokumenter og journaler, og hvordan man ber om innsyn."@nb,
         "Retten til innsyn i offentlege saksdokument og journalar, og korleis ein ber om innsyn."@nn ;
@@ -7057,6 +7077,18 @@ los:040051 a skos:Concept ;
     skos:prefLabel "Prescription"@en,
         "Resept"@nb,
         "Resept"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040077 a skos:Concept ;
+    skos:altLabel "Care allowance"@en,
+        "Omsorgslønn"@nb,
+        "Omsorgsløn"@nn ;
+    skos:broader los:040042 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Caregiver allowance"@en,
+        "Omsorgsstønad"@nb,
+        "Omsorgsstønad"@nn ;
+    skos:related los:120055 ;
     euvoc:status concept-status:CURRENT .
 
 los:040092 a skos:Concept ;
@@ -7398,6 +7430,19 @@ los:120030 a skos:Concept ;
     skos:related los:010012 ;
     euvoc:status concept-status:CURRENT .
 
+los:120032 a skos:Concept ;
+    xkos:inclusionNote "Inntektssikring ved nedsatt arbeidsevne som følge av sykdom eller skade, blant annet under behandling, arbeidsrettede tiltak eller annen oppfølging for å komme i eller beholde arbeid."@nb,
+        "Inntektssikring ved nedsett arbeidsevne som følgje av sjukdom eller skade, mellom anna under behandling, arbeidsretta tiltak eller anna oppfølging for å kome i eller halde på arbeid."@nn ;
+    skos:altLabel "AAP"@nb,
+        "AAP"@nn ;
+    skos:broader los:120010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Work assessment allowance"@en,
+        "Arbeidsavklaringspenger"@nb,
+        "Arbeidsavklaringspengar"@nn ;
+    skos:related los:010013 ;
+    euvoc:status concept-status:CURRENT .
+
 los:120045 a skos:Concept ;
     xkos:inclusionNote "Økonomiske ytelser til livsopphold og dekning av ekstrautgifter ved deltakelse i arbeidsrettede tiltak, kvalifiseringsprogram, utdanning og andre aktiviteter for å komme i eller beholde arbeid."@nb,
         "Økonomiske ytingar til livsopphald og dekking av ekstrautgifter ved deltaking i arbeidsretta tiltak, kvalifiseringsprogram, utdanning og andre aktivitetar for å kome i eller halde på arbeid."@nn ;
@@ -7431,6 +7476,17 @@ los:120051 a skos:Concept ;
         "Kontantstøtte"@nb,
         "Kontantstøtte"@nn ;
     skos:related los:080015 ;
+    euvoc:status concept-status:CURRENT .
+
+los:120055 a skos:Concept ;
+    xkos:inclusionNote "Økonomisk støtte ved behov for langvarig privat pleie og tilsyn som følge av sykdom, skade eller funksjonsnedsettelse. Omfatter også forhøyet hjelpestønad til barn."@nb,
+        "Økonomisk støtte ved behov for langvarig privat pleie og tilsyn som følgje av sjukdom, skade eller funksjonsnedsetjing. Omfattar òg forhøgd hjelpestønad til barn."@nn ;
+    skos:broader los:120010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Assistance allowance"@en,
+        "Hjelpestønad"@nb,
+        "Hjelpestønad"@nn ;
+    skos:related los:040077 ;
     euvoc:status concept-status:CURRENT .
 
 los:130013 a skos:Concept ;
@@ -7815,23 +7871,6 @@ los:120003 a skos:Concept ;
     skos:prefLabel "Financial social assistance"@en,
         "Økonomisk sosialhjelp"@nb,
         "Økonomisk sosialhjelp"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120010 a skos:Concept ;
-    xkos:exclusionNote "Dette begrepet gjelder økonomiske ytelser."@nb,
-        "Dette begrepet gjeld økonomiske ytingar."@nn ;
-    xkos:inclusionNote "sykepenger, arbeidsavklaringspenger, uføretrygd og yrkesskadeytelser"@nb,
-        "sjukepengar, arbeidsavklaringspengar, uføretrygd og yrkesskadeytingar"@nn ;
-    skos:altLabel "Inntektssikring og utgiftsdekning ved egen sykdom og skade"@nb,
-        "Inntektssikring og utgiftsdekking ved eigen sjukdom og skade"@nn ;
-    skos:broader los:120002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120031,
-        los:120032,
-        los:120033 ;
-    skos:prefLabel "Sickness and injury benefits"@en,
-        "Ytelser ved sykdom og skade"@nb,
-        "Ytingar ved sjukdom og skade"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:120011 a skos:Concept ;
@@ -8604,6 +8643,22 @@ los:120005 a skos:Concept ;
         "Bustadsosial støtte"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:120010 a skos:Concept ;
+    xkos:inclusionNote "Økonomiske ytelser som følge av egen sykdom, skade eller funksjonsnedsettelse. Omfatter blant annet inntektssikring, støtte til ekstrautgifter, støtte ved behov for privat pleie og tilsyn, yrkesskadeytelser og menerstatning."@nb,
+        "Økonomiske ytingar som følgje av eigen sjukdom, skade eller funksjonsnedsetjing. Omfattar mellom anna inntektssikring, støtte til ekstrautgifter, støtte ved behov for privat pleie og tilsyn, yrkesskadeytingar og meinerstatning."@nn ;
+    skos:broader los:120002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120031,
+        los:120032,
+        los:120033,
+        los:120054,
+        los:120055,
+        los:120056 ;
+    skos:prefLabel "Sickness, injury and disability benefits"@en,
+        "Ytelser ved sykdom, skade og funksjonsnedsettelse"@nb,
+        "Ytingar ved sjukdom, skade og funksjonsnedsetjing"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:130025 a skos:Concept ;
     xkos:inclusionNote "rutesatt persontransport, bestillingstransport i det offentlige kollektivtilbudet, billetter og takster, ruteinformasjon, reisegaranti og kollektivknutepunkt"@nb,
         "rutesett persontransport, bestillingstransport i det offentlege kollektivtilbodet, billettar og takstar, ruteinformasjon, reisegaranti og kollektivknutepunkt"@nn ;
@@ -8844,23 +8899,6 @@ los:150065 a skos:Concept ;
         "Overvassinfrastruktur"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:010001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:010002,
-        los:010003,
-        los:010005,
-        los:010006,
-        los:010007,
-        los:010009,
-        los:010011,
-        los:010012,
-        los:010013 ;
-    skos:prefLabel "Work and employment"@en,
-        "Arbeid"@nb,
-        "Arbeid"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:status concept-status:CURRENT .
-
 los:070006 a skos:Concept ;
     skos:altLabel "Vær og klima"@nb,
         "Vêr og klima"@nn ;
@@ -8914,6 +8952,24 @@ los:150022 a skos:Concept ;
     skos:prefLabel "Wastewater infrastructure"@en,
         "Spillvannsinfrastruktur"@nb,
         "Spillvassinfrastruktur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:010001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:010002,
+        los:010003,
+        los:010005,
+        los:010006,
+        los:010007,
+        los:010009,
+        los:010011,
+        los:010012,
+        los:010013,
+        los:010015 ;
+    skos:prefLabel "Work and employment"@en,
+        "Arbeid"@nb,
+        "Arbeid"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;

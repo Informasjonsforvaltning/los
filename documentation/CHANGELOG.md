@@ -34,6 +34,13 @@
 - Velg den eller de ytelsene ressursen gjelder. Bruk `120049` for en samlet omtale av forsørgelsesytelsene. Oppgi «enslig mor eller far» som målgruppe der det er relevant.
 - Bruk «Stønad til barnetilsyn» for støtte til SFO mens forsørgeren er i arbeid. Bruk «Tilleggsstønader ved arbeidsrettet aktivitet» (`120047`) for dekning av SFO som ekstrautgift ved deltakelse i et arbeidsmarkedstiltak ([#773](https://github.com/Informasjonsforvaltning/los/issues/773)).
 
+### Sykdom, skade og funksjonsnedsettelse
+
+- «Ytelser ved sykdom og skade» (`120010`) heter nå «Ytelser ved sykdom, skade og funksjonsnedsettelse». «Omfatter» beskriver hvilke behov ytelsene dekker. Den tidligere alternative betegnelsen og «Omfatter ikke» er fjernet på begge målformer. Behold eksisterende merking ([#765](https://github.com/Informasjonsforvaltning/los/issues/765)).
+- «Grunnstønad» (`120054`) gjelder nødvendige ekstrautgifter, for eksempel til drift av bil. «Hjelpestønad» (`120055`) gjelder behov for langvarig privat pleie og tilsyn. Begge ligger under `120010` og inngår direkte i «Stat» og «Alvorlig sykt barn». «Se også» knytter «Hjelpestønad» til «Omsorgsstønad», som gjelder den som gir omsorg ([#765](https://github.com/Informasjonsforvaltning/los/issues/765)).
+- «Sykepenger», «Arbeidsavklaringspenger» og «Uføretrygd» har fått presiserte merknader på bokmål og nynorsk. Sykepengeforsikring er omtalt under «Sykepenger». «Arbeidsavklaringspenger» beholder «AAP» som alternativ betegnelse og har fått «Se også» til «Arbeidsevne» ([#772](https://github.com/Informasjonsforvaltning/los/issues/772)).
+- «Yrkesskade og yrkessykdom» (`010015`) ligger under «Arbeid» og har «Se også» til «Arbeidsmiljø» og «Menerstatning» (`120056`). «Menerstatning» ligger under `120010` og dekker også menerstatning ved pasientskade. Begge de nye temaene inngår i «Stat». Bruk «Yrkesskade og yrkessykdom» for en skademelding og begge temaene for en søknad om menerstatning ved yrkesskade ([#775](https://github.com/Informasjonsforvaltning/los/issues/775)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
