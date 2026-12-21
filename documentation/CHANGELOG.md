@@ -59,6 +59,16 @@
 
 Behold «Ytelser ved svangerskap, fødsel og adopsjon» (`120012`) for samlede oversikter. Ressurser som bare gjelder svangerskapspenger, kan merkes med `120059`. Merknadene for `120012`, «Foreldrepenger» (`120036`) og «Engangsstønad ved fødsel og adopsjon» (`120037`) er presisert. Velg tema ut fra hvorfor ytelsen gis. Foreldrepenger kan også tas ut før fødselen ([#788](https://github.com/Informasjonsforvaltning/los/issues/788)).
 
+### Pensjon og supplerende stønad
+
+- «Avtalefestet pensjon» (`120060`) dekker både offentlig og privat sektor. «AFP» er søkeord på bokmål og nynorsk. Temaet ligger under «Pensjon og ytelser ved høy alder» og har «Se også» til «Alderspensjon». Bruk begge temaene for en pensjonskalkulator som beregner både AFP og alderspensjon ([#768](https://github.com/Informasjonsforvaltning/los/issues/768)).
+- «Supplerende stønad til eldre med kort botid» (`120061`) ligger under «Pensjon og ytelser ved høy alder» og har «Se også» til «Alderspensjon». «Supplerende stønad til uføre flyktninger» (`120062`) ligger under «Ytelser ved sykdom, skade og funksjonsnedsettelse» og har «Se også» til «Uføretrygd». Velg den ordningen ressursen gjelder. Bruk begge temaene for en sammenligning av ordningene ([#769](https://github.com/Informasjonsforvaltning/los/issues/769)).
+- Alle de tre nye temaene og «Pensjon og ytelser ved høy alder» (`120014`) inngår direkte i «Stat». Garantipensjon er nå omtalt under «Alderspensjon» (`120039`). Behold eksisterende merking med `120014` og `120039` ([#790](https://github.com/Informasjonsforvaltning/los/issues/790)).
+
+### Ytelser ved dødsfall
+
+«Ytelser ved dødsfall» (`120013`), «Barnepensjon» (`120043`) og «Ytelser til gjenlevende ektefelle, partner eller samboer» (`120044`) inngår nå direkte i både «Stat» og «Dødsfall og arv». Bruk både «Ytelser ved dødsfall» og «Gravferd» (`050016`) for ressurser om gravferdsstønad eller stønad ved båretransport. Merknaden for «Barnepensjon» er uendret ([#789](https://github.com/Informasjonsforvaltning/los/issues/789)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
