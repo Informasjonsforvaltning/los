@@ -84,6 +84,22 @@ Behold «Ytelser ved svangerskap, fødsel og adopsjon» (`120012`) for samlede o
 
 «Fullmakt og vergemål» har en direkte `skos:broadMatch` til «Justis, rettssystem og offentlig sikkerhet» (`JUST`). Oppslagstabellen foreslår `JUST` for de fire undertemaene via `050005` ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Postadresse og digital kommunikasjon
+
+«Postadresse i Folkeregisteret» (`050046`) ligger ved siden av «Bosted og flytting» (`050009`) under «Identitet og folkeregistrering». Bruk «Postadresse i Folkeregisteret» når en person vil få brev på papir til en annen adresse. Bruk «Bosted og flytting» når personen melder flytting. Kommunens tildeling av husnummer hører til «Adresse og adressetildeling» (`090029`). De to eksisterende temaene har fått tydeligere avgrensninger på bokmål og nynorsk ([#742](https://github.com/Informasjonsforvaltning/los/issues/742)).
+
+«Digital kommunikasjon med det offentlige» (`050047`) ligger direkte under «Innbygger». Det har «Se også» til «Digital inkludering» og tre direkte undertemaer ([#743](https://github.com/Informasjonsforvaltning/los/issues/743)).
+
+| Når ressursen handler om å … | Los-tema | ID |
+| --- | --- | --- |
+| endre mobilnummer for varsling | Digital kontaktinformasjon for innbyggere | `050048` |
+| velge, bytte eller avslutte en digital postkasse | Digital postkasse | `050049` |
+| reservere seg mot å få viktige brev digitalt | Reservasjon mot digital kommunikasjon | `050050` |
+
+Merk selve brevet etter innholdet. Et vedtak om bostøtte beholder temaet «Bostøtte» også når det kommer i en digital postkasse.
+
+Oppslagstabellen foreslår `GOVE` for postadressen via `050002` og for de tre digitale undertemaene via `050047`. De øvrige temaene under «Identitet og folkeregistrering» beholder tidligere oppslag ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.

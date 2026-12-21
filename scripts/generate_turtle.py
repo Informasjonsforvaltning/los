@@ -130,7 +130,8 @@ def _add_source_rows(graph, sheets, scheme, prefixes):
     collection_members = defaultdict(set)
     concepts = set()
     collections = set()
-    inheritable = set()
+    # A rule covers all descendants (None) or only the named direct children.
+    inheritance = {}
 
     for sheet_name, rows in sheets:
         if not rows:
@@ -159,9 +160,16 @@ def _add_source_rows(graph, sheets, scheme, prefixes):
                 if not raw_value or header_name in {"URI", "xkos:belongsTo"}:
                     continue
                 if header_name == INHERIT_COLUMN:
-                    if raw_value.casefold() != "ja":
-                        raise ValueError(f"{sheet_name}!rad {row_number}: bruk «ja» eller tom celle for datatemaforslag")
-                    inheritable.add(subject)
+                    if raw_value.casefold() == "ja":
+                        inheritance[subject] = None
+                    else:
+                        references = _split_references(raw_value)
+                        if not references or not all(ref.startswith("los:") for ref in references):
+                            raise ValueError(
+                                f"{sheet_name}!rad {row_number}: bruk «ja», referanser til direkte "
+                                "undertemaer (los:…) eller tom celle for datatemaforslag"
+                            )
+                        inheritance[subject] = {_resource(ref, prefixes) for ref in references}
                     continue
                 if header_name == "rdf:type":
                     row_type = _resource(raw_value, prefixes)
@@ -243,7 +251,7 @@ def _add_source_rows(graph, sheets, scheme, prefixes):
             details.append("ukjente samlingsmedlemmer: " + ", ".join(map(str, invalid_members)))
         raise SystemExit("Ugyldige referanser i Excel-kilden: " + "; ".join(details))
 
-    return concepts, collections, inheritable
+    return concepts, collections, inheritance
 
 
 def generate_release(source_xlsx=SOURCE_XLSX):
@@ -253,8 +261,8 @@ def generate_release(source_xlsx=SOURCE_XLSX):
     for prefix, namespace in prefixes.items():
         graph.bind(prefix, Namespace(namespace), replace=True)
     scheme = _add_scheme_metadata(graph, header, prefixes)
-    concepts, collections, inheritable = _add_source_rows(graph, sheets, scheme, prefixes)
-    lookup = data_theme_csv(graph, concepts, inheritable, prefixes["los"])
+    concepts, collections, inheritance = _add_source_rows(graph, sheets, scheme, prefixes)
+    lookup = data_theme_csv(graph, concepts, inheritance, prefixes["los"])
     return graph, scheme, concepts, collections, lookup
 
 

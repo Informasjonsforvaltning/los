@@ -4425,18 +4425,6 @@ los:040091 a skos:Concept ;
         "Kommuneoverlegefunksjonen"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050009 a skos:Concept ;
-    xkos:inclusionNote "adresseendring, flyttemelding, innflytting til Norge, utvandring, registrering som bosatt"@nb,
-        "adresseendring, flyttemelding, innflytting til Noreg, utvandring, registrering som busett"@nn ;
-    skos:altLabel "Bostedsadresse"@nb,
-        "Bustadadresse"@nn ;
-    skos:broader los:050002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Residence and moving"@en,
-        "Bosted og flytting"@nb,
-        "Bustad og flytting"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:050015 a skos:Concept ;
     xkos:exclusionNote "Attester og utskrifter fra Folkeregisteret hører til Folkeregisterattester under Identitet og folkeregistrering."@nb,
         "Attestar og utskrifter frå Folkeregisteret høyrer til Folkeregisterattestar under Identitet og folkeregistrering."@nn ;
@@ -5216,6 +5204,10 @@ los:090027 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:090029 a skos:Concept ;
+    xkos:exclusionNote "Registrering av personers bostedsadresse og postadresse i Folkeregisteret."@nb,
+        "Registrering av bustadadresse og postadresse for personar i Folkeregisteret."@nn ;
+    xkos:inclusionNote "Fastsetting, tildeling og endring av offisielle adresser, blant annet vegnavn, adressenummer, bruksenhetsnummer og registrering av adresser i matrikkelen."@nb,
+        "Fastsetjing, tildeling og endring av offisielle adresser, mellom anna vegnamn, adressenummer, brukseiningsnummer og registrering av adresser i matrikkelen."@nn ;
     skos:altLabel "Adressering"@nb,
         "Adressering"@nn ;
     skos:broader los:090006 ;
@@ -6359,6 +6351,21 @@ los:050004 a skos:Concept ;
         "Statsborgarskap"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:050009 a skos:Concept ;
+    xkos:exclusionNote "Registrering og endring av postadresse i Folkeregisteret."@nb,
+        "Registrering og endring av postadresse i Folkeregisteret."@nn ;
+    xkos:inclusionNote "Registrering som bosatt, fastsettelse og endring av bostedsadresse, flyttemelding, innflytting til Norge og utvandring."@nb,
+        "Registrering som busett, fastsetjing og endring av bustadadresse, flyttemelding, innflytting til Noreg og utvandring."@nn ;
+    skos:altLabel "Bostedsadresse"@nb,
+        "Bustadadresse"@nn ;
+    skos:broader los:050002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Residence and moving"@en,
+        "Bosted og flytting"@nb,
+        "Bustad og flytting"@nn ;
+    skos:related los:050046 ;
+    euvoc:status concept-status:CURRENT .
+
 los:050011 a skos:Concept ;
     skos:broader los:050002 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -6431,6 +6438,50 @@ los:050037 a skos:Concept ;
     skos:prefLabel "Consumer rights and protection"@en,
         "Forbrukerrettigheter og forbrukervern"@nb,
         "Forbrukarrettar og forbrukarvern"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050046 a skos:Concept ;
+    xkos:exclusionNote "Registrering av bostedsadresse, melding om flytting og registrering av digital kontaktinformasjon som e-postadresse og mobilnummer."@nb,
+        "Registrering av bustadadresse, melding om flytting og registrering av digital kontaktinformasjon som e-postadresse og mobilnummer."@nn ;
+    xkos:inclusionNote "Registrering og endring av adressen en person ønsker å motta fysisk post fra offentlige myndigheter på, i Norge eller i utlandet."@nb,
+        "Registrering og endring av adressa ein person ønskjer å få fysisk post frå offentlege styresmakter på, i Noreg eller i utlandet."@nn ;
+    skos:altLabel "Postadresse"@nb,
+        "Postadresse"@nn ;
+    skos:broader los:050002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Postal address in the National Population Register"@en,
+        "Postadresse i Folkeregisteret"@nb,
+        "Postadresse i Folkeregisteret"@nn ;
+    skos:related los:050009,
+        los:050048 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050049 a skos:Concept ;
+    xkos:exclusionNote "Registrering av e-postadresse og mobilnummer for varsling eller reservasjon mot digital kommunikasjon."@nb,
+        "Registrering av e-postadresse og mobilnummer for varsling eller reservasjon mot digital kommunikasjon."@nn ;
+    xkos:inclusionNote "Opprettelse, valg, bruk, bytte og avslutning av digital postkasse for mottak og oppbevaring av post fra offentlige virksomheter. Omfatter også tilgang til digital postkasse på vegne av andre."@nb,
+        "Oppretting, val, bruk, byte og avslutning av digital postkasse for mottak og oppbevaring av post frå offentlege verksemder. Omfattar òg tilgang til digital postkasse på vegner av andre."@nn ;
+    skos:broader los:050047 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Digital mailbox"@en,
+        "Digital postkasse"@nb,
+        "Digital postkasse"@nn ;
+    skos:related los:050048,
+        los:050050 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050050 a skos:Concept ;
+    xkos:exclusionNote "Valg eller avslutning av digital postkasse og reservasjon mot reklame og telefonsalg."@nb,
+        "Val eller avslutning av digital postkasse og reservasjon mot reklame og telefonsal."@nn ;
+    xkos:inclusionNote "Reservasjon mot å motta viktige brev og vedtak fra offentlige virksomheter digitalt, oppheving av reservasjon og informasjon om hvilke meldinger reservasjonen gjelder."@nb,
+        "Reservasjon mot å få viktige brev og vedtak frå offentlege verksemder digitalt, oppheving av reservasjon og informasjon om kva meldingar reservasjonen gjeld."@nn ;
+    skos:broader los:050047 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Opting out of digital communication"@en,
+        "Reservasjon mot digital kommunikasjon"@nb,
+        "Reservasjon mot digital kommunikasjon"@nn ;
+    skos:related los:050048,
+        los:050049 ;
     euvoc:status concept-status:CURRENT .
 
 los:060009 a skos:Concept ;
@@ -7004,19 +7055,6 @@ los:160001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
-los:160004 a skos:Concept ;
-    xkos:inclusionNote "Tiltak for at alle skal kunne delta i det digitale samfunnet. Omfatter blant annet tilgang til teknologi, digital kompetanse, universell utforming av digitale løsninger, brukervennlighet, forståelig språk, digital veiledning og alternative måter å få tilgang til tjenester på."@nb,
-        "Tiltak for at alle skal kunne delta i det digitale samfunnet. Omfattar mellom anna tilgang til teknologi, digital kompetanse, universell utforming av digitale løysingar, brukarvennlegheit, forståeleg språk, digital rettleiing og alternative måtar å få tilgang til tenester på."@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
-    skos:broader los:160001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:160002 ;
-    skos:prefLabel "Digital inclusion"@en,
-        "Digital inkludering"@nb,
-        "Digital inkludering"@nn ;
-    skos:related los:120006 ;
-    euvoc:status concept-status:CURRENT .
-
 los:010006 a skos:Concept ;
     xkos:inclusionNote "CV, jobbsøknad, søknadsbrev, jobbintervju"@nb,
         "CV, jobbsøknad, søknadsbrev, jobbintervju"@nn ;
@@ -7236,6 +7274,21 @@ los:050029 a skos:Concept ;
     skos:prefLabel "Bank account for payments from public authorities"@en,
         "Konto for offentlige utbetalinger"@nb,
         "Konto for offentlege utbetalingar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050048 a skos:Concept ;
+    xkos:exclusionNote "Registrering av postadresse og bostedsadresse i Folkeregisteret."@nb,
+        "Registrering av postadresse og bustadadresse i Folkeregisteret."@nn ;
+    xkos:inclusionNote "Registrering, kontroll og endring av e-postadresse og mobilnummer som offentlige virksomheter kan bruke til å kontakte og varsle innbyggere. Omfatter også oppslag i og bruk av digitale kontaktopplysninger fra Kontakt- og reservasjonsregisteret (KRR)."@nb,
+        "Registrering, kontroll og endring av e-postadresse og mobilnummer som offentlege verksemder kan bruke til å kontakte og varsle innbyggjarar. Omfattar òg oppslag i og bruk av digitale kontaktopplysningar frå Kontakt- og reservasjonsregisteret (KRR)."@nn ;
+    skos:broader los:050047 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Digital contact details for residents"@en,
+        "Digital kontaktinformasjon for innbyggere"@nb,
+        "Digital kontaktinformasjon for innbyggjarar"@nn ;
+    skos:related los:050046,
+        los:050049,
+        los:050050 ;
     euvoc:status concept-status:CURRENT .
 
 los:060002 a skos:Concept ;
@@ -7682,6 +7735,20 @@ los:150042 a skos:Concept ;
         "Elektroniske kommunikasjonsnett"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:160004 a skos:Concept ;
+    xkos:inclusionNote "Tiltak for at alle skal kunne delta i det digitale samfunnet. Omfatter blant annet tilgang til teknologi, digital kompetanse, universell utforming av digitale løsninger, brukervennlighet, forståelig språk, digital veiledning og alternative måter å få tilgang til tjenester på."@nb,
+        "Tiltak for at alle skal kunne delta i det digitale samfunnet. Omfattar mellom anna tilgang til teknologi, digital kompetanse, universell utforming av digitale løysingar, brukarvennlegheit, forståeleg språk, digital rettleiing og alternative måtar å få tilgang til tenester på."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    skos:broader los:160001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:160002 ;
+    skos:prefLabel "Digital inclusion"@en,
+        "Digital inkludering"@nb,
+        "Digital inkludering"@nn ;
+    skos:related los:050047,
+        los:120006 ;
+    euvoc:status concept-status:CURRENT .
+
 los:020002 a skos:Concept ;
     xkos:inclusionNote "ungdomsråd, eldreråd, medvirkningsråd"@nb,
         "ungdomsråd, eldreråd, medverkningsråd"@nn ;
@@ -7777,6 +7844,23 @@ los:040050 a skos:Concept ;
     skos:prefLabel "Payment and reimbursement"@en,
         "Betaling og refusjon"@nb,
         "Betaling og refusjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050047 a skos:Concept ;
+    xkos:exclusionNote "Teknisk infrastruktur for elektronisk kommunikasjon, elektronisk identifikasjon og retten til innsyn i offentlige saksdokumenter."@nb,
+        "Teknisk infrastruktur for elektronisk kommunikasjon, elektronisk identifikasjon og retten til innsyn i offentlege saksdokument."@nn ;
+    xkos:inclusionNote "Digital utveksling av meldinger, brev og dokumenter mellom innbyggere og offentlige virksomheter. Omfatter også tilgang til egne meldinger, digital korrespondanse, elektronisk varsling, valg av kommunikasjonsform og sikker innsending av dokumenter."@nb,
+        "Digital utveksling av meldingar, brev og dokument mellom innbyggjarar og offentlege verksemder. Omfattar òg tilgang til eigne meldingar, digital korrespondanse, elektronisk varsling, val av kommunikasjonsform og sikker innsending av dokument."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050048,
+        los:050049,
+        los:050050 ;
+    skos:prefLabel "Digital communication with public authorities"@en,
+        "Digital kommunikasjon med det offentlige"@nb,
+        "Digital kommunikasjon med det offentlege"@nn ;
+    skos:related los:160004 ;
     euvoc:status concept-status:CURRENT .
 
 los:060003 a skos:Concept ;
@@ -9215,26 +9299,6 @@ los:030017 a skos:Concept ;
         "Barnevern"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050002,
-        los:050003,
-        los:050004,
-        los:050005,
-        los:050006,
-        los:050007,
-        los:050008,
-        los:050029,
-        los:050035,
-        los:050036,
-        los:050037 ;
-    skos:prefLabel "Personal status and citizenship"@en,
-        "Innbygger"@nb,
-        "Innbyggjar"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
-    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
-    euvoc:status concept-status:CURRENT .
-
 los:060001 a skos:Concept ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:060002,
@@ -9317,27 +9381,25 @@ los:040002 a skos:Concept ;
         "Helsefremming og førebygging"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050002 a skos:Concept ;
-    xkos:inclusionNote "folkeregister, personopplysninger, registrert adresse, identitetsopplysninger, navn og navneendring, sivilstand"@nb,
-        "folkeregister, personopplysningar, registrert adresse, identitetsopplysningar, namn og namneendring, sivilstand"@nn ;
-    skos:altLabel "Folkeregistrering"@nb,
-        "Folkeregistrering"@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
-    skos:broader los:050001 ;
+los:050001 a skos:Concept ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050009,
-        los:050010,
-        los:050011,
-        los:050018,
-        los:050019,
-        los:050020,
-        los:050021,
-        los:050022,
-        los:050030,
-        los:050031 ;
-    skos:prefLabel "Identity and population registration"@en,
-        "Identitet og folkeregistrering"@nb,
-        "Identitet og folkeregistrering"@nn ;
+    skos:narrower los:050002,
+        los:050003,
+        los:050004,
+        los:050005,
+        los:050006,
+        los:050007,
+        los:050008,
+        los:050029,
+        los:050035,
+        los:050036,
+        los:050037,
+        los:050047 ;
+    skos:prefLabel "Personal status and citizenship"@en,
+        "Innbygger"@nb,
+        "Innbyggjar"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:comment "Temaet omfattar formelle forhold mellom personar og offentleg sektor, også for personar som ikkje er norske statsborgarar eller fast busette." ;
     euvoc:status concept-status:CURRENT .
 
 los:150003 a skos:Concept ;
@@ -9358,6 +9420,30 @@ los:150003 a skos:Concept ;
     skos:prefLabel "Road infrastructure"@en,
         "Veginfrastruktur"@nb,
         "Veginfrastruktur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050002 a skos:Concept ;
+    xkos:inclusionNote "folkeregister, personopplysninger, registrert adresse, identitetsopplysninger, navn og navneendring, sivilstand"@nb,
+        "folkeregister, personopplysningar, registrert adresse, identitetsopplysningar, namn og namneendring, sivilstand"@nn ;
+    skos:altLabel "Folkeregistrering"@nb,
+        "Folkeregistrering"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050009,
+        los:050010,
+        los:050011,
+        los:050018,
+        los:050019,
+        los:050020,
+        los:050021,
+        los:050022,
+        los:050030,
+        los:050031,
+        los:050046 ;
+    skos:prefLabel "Identity and population registration"@en,
+        "Identitet og folkeregistrering"@nb,
+        "Identitet og folkeregistrering"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060004 a skos:Concept ;

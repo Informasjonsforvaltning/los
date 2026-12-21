@@ -1,11 +1,14 @@
 """Check the published lookup against the decisions in issue 474."""
 
 import csv
+from io import StringIO
 from pathlib import Path
 import unittest
 
 from rdflib import Graph, Namespace
 from rdflib.namespace import SKOS
+
+from scripts.data_theme_lookup import data_theme_csv
 
 
 DATA = Path(__file__).resolve().parents[1] / "data"
@@ -27,7 +30,7 @@ class DataThemeLookupTest(unittest.TestCase):
         groups = {
             "GOVE": (
                 "020023", "020024", "020025", "020026",
-                "050002", "050029", "110011", "110022", "110015",
+                "050002", "050029", "050047", "110011", "110022", "110015",
             ),
             "SOCI": ("010003", "030003", "030017", "120002", "160004"),
             "JUST": ("050005", "050008", "050035", "050037"),
@@ -49,6 +52,7 @@ class DataThemeLookupTest(unittest.TestCase):
         groups = (
             ("050005", "JUST", ("050042", "050043", "050044", "050045")),
             ("050037", "JUST", ("050038", "050039")),
+            ("050047", "GOVE", ("050048", "050049", "050050")),
             ("140011", "AGRI", ("140012", "140037", "140038", "140039")),
             ("040007", "HEAL", ("040074", "040075", "040076", "040085", "040086", "040089")),
             ("040002", "HEAL", ("040020", "040021", "040087", "040088")),
@@ -58,6 +62,31 @@ class DataThemeLookupTest(unittest.TestCase):
                 with self.subTest(code=code):
                     self.assertEqual(self.suggestions(code), {(str(EU[theme]), source)})
                     self.assertNotIn((LOS[code], SKOS.broadMatch, EU[theme]), self.graph)
+
+    def test_only_postal_address_inherits_from_population_registration(self):
+        self.assertEqual(set(self.graph.objects(LOS["050046"], SKOS.broader)), {LOS["050002"]})
+        self.assertFalse(list(self.graph.objects(LOS["050046"], SKOS.broadMatch)))
+        self.assertEqual(self.suggestions("050046"), {(str(EU.GOVE), "050002")})
+        self.assertEqual(
+            {row["los_id"] for row in self.rows if row["kilde_los_id"] == "050002"},
+            {"050002", "050046"},
+        )
+        self.assertIn((LOS["050046"], SKOS.related, LOS["050009"]), self.graph)
+        self.assertEqual(self.suggestions("050009"), set())  # Bosted og flytting
+
+    def test_selected_children_do_not_extend_the_rule_to_their_children(self):
+        graph = Graph()
+        parent, first, second, grandchild = (LOS[code] for code in ("01", "02", "03", "04"))
+        concepts = {parent, first, second, grandchild}
+        graph.add((parent, SKOS.broadMatch, EU.GOVE))
+        graph.add((first, SKOS.broader, parent))
+        graph.add((second, SKOS.broader, parent))
+        graph.add((grandchild, SKOS.broader, second))
+        result = data_theme_csv(graph, concepts, {parent: {first, second}}, str(LOS))
+        self.assertEqual([row["los_id"] for row in csv.DictReader(StringIO(result))], ["01", "02", "03"])
+        for invalid in (grandchild, LOS["05"]):
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, "direkte undertema"):
+                data_theme_csv(graph, concepts, {parent: {invalid}}, str(LOS))
 
     def test_child_welfare_suggestions(self):
         parent = LOS["030017"]
@@ -135,6 +164,9 @@ class DataThemeLookupTest(unittest.TestCase):
 
     def test_ict_accessibility_does_not_inherit_soci_from_digital_inclusion(self):
         # Issue 736 leaves the choice of EU theme for accessibility data to the publisher.
+        self.assertIn((LOS["050047"], SKOS.related, LOS["160004"]), self.graph)
+        self.assertEqual(self.suggestions("050047"), {(str(EU.GOVE), "050047")})
+        self.assertEqual(self.suggestions("160004"), {(str(EU.SOCI), "160004")})
         self.assertEqual(set(self.graph.objects(LOS["160002"], SKOS.broader)), {LOS["160004"]})
         self.assertNotIn((LOS["160002"], SKOS.broadMatch, EU.SOCI), self.graph)
         self.assertEqual(self.suggestions("160002"), set())

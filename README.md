@@ -133,7 +133,17 @@ Før en kobling til et bredere tema i et eksternt vokabular i kolonnen `skos:bro
 
 [Oppslagstabellen](data/los-data-theme.csv) genereres fra Excel sammen med Turtle. Slå opp temaets lokale ID i `los_id` (tekst med innledende nuller). `data_theme_uri` er et forslag til datasettets `dcat:theme`. `kilde_los_id` viser hvilket Los-tema som har den direkte koblingen i Turtle. Mangler en ID i tabellen, har utgaven ingen forslag for den.
 
-Skriv `ja` i Excel-kolonnen «Foreslå datatema for undertemaer» når oppslagstabellen også skal foreslå det tilknyttede EU-temaet for etterkommerne. Et eget treff har forrang. Ellers brukes nærmeste overordnede tema med en slik regel langs `skos:broader`. «Se også» og samlingsmedlemskap gir ingen forslag. Bare de direkte koblingene publiseres som `skos:broadMatch` i Turtle.
+Bruk Excel-kolonnen «Foreslå datatema for undertemaer» på raden som har den direkte EU-koblingen.
+
+| Verdi i cellen | Hvem får forslaget fra denne raden? |
+| --- | --- |
+| Tom celle | Bare temaet selv |
+| `ja` | Temaet og alle temaer under det i hierarkiet |
+| Én eller flere referanser skilt med semikolon | Temaet og bare de oppførte direkte undertemaene |
+
+På raden for «Identitet og folkeregistrering» står `los:050046`. Dermed får «Postadresse i Folkeregisteret» forslaget `GOVE` fra denne raden. Generatoren kontrollerer at hver oppført referanse peker på et direkte undertema.
+
+En egen kobling har forrang. Ellers brukes nærmeste overordnede tema med en regel som gjelder for oppslaget langs `skos:broader`. «Se også» og samlingsmedlemskap gir ingen forslag. Bare de direkte koblingene publiseres som `skos:broadMatch` i Turtle.
 
 Eksempel: Oppslag på «Dagaktivitetstilbud» gir `HEAL` via «Omsorg». For et datasett om kommunens tid fra søknad til vedtak kan utgiveren velge `GOVE` alene. Et datasett som måler tiden fra vedtak til mottatt omsorgstjeneste, passer under `HEAL`. Tilsvarende kan utgiveren velge `GOVE` alene for saksbehandlingstid ved skatteoppgjør eller utstedelse av prøvingsattester. Tabellen endrer ingen datasettbeskrivelser.
 

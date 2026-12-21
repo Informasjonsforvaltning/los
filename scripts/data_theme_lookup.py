@@ -10,7 +10,7 @@ INHERIT_COLUMN = "Foreslå datatema for undertemaer"
 DATA_THEME = "http://publications.europa.eu/resource/authority/data-theme/"
 
 
-def data_theme_csv(graph, concepts, inheritable, los_namespace):
+def data_theme_csv(graph, concepts, inheritance, los_namespace):
     direct = {
         concept: sorted(
             target for target in graph.objects(concept, SKOS.broadMatch)
@@ -18,9 +18,13 @@ def data_theme_csv(graph, concepts, inheritable, los_namespace):
         )
         for concept in concepts
     }
-    for concept in inheritable:
-        if not direct.get(concept):
-            raise ValueError(f"Arv av datatemaforslag krever en direkte EU-kobling på {concept}")
+    for source, children in inheritance.items():
+        if not direct.get(source):
+            raise ValueError(f"Arv av datatemaforslag krever en direkte EU-kobling på {source}")
+        if children is not None:
+            for child in children:
+                if child not in concepts or (child, SKOS.broader, source) not in graph:
+                    raise ValueError(f"Ugyldig datatemaforslag: {child} er ikke et direkte undertema av {source}")
 
     # RC1 uses the stable local code in the Los URI.
     identifiers = {}
@@ -44,7 +48,9 @@ def data_theme_csv(graph, concepts, inheritable, los_namespace):
             if source in visited:
                 raise ValueError(f"Syklus i Los-hierarkiet ved {source}")
             visited.add(source)
-            if direct[source] and (source == concept or source in inheritable):
+            # Missing rule: no inheritance. None: all descendants. Otherwise: exact matches only.
+            children = inheritance.get(source, ())
+            if direct[source] and (source == concept or children is None or concept in children):
                 for target in direct[source]:
                     writer.writerow((identifiers[concept], str(target), identifiers[source]))
                 break
