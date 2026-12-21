@@ -253,6 +253,10 @@ los:003 a skos:Collection ;
         los:050014,
         los:050018,
         los:050021,
+        los:050051,
+        los:050052,
+        los:050053,
+        los:050054,
         los:060022,
         los:060038,
         los:060052,
@@ -486,6 +490,10 @@ los:007 a skos:Collection ;
         los:050029,
         los:050033,
         los:050034,
+        los:050051,
+        los:050052,
+        los:050053,
+        los:050054,
         los:060007,
         los:060036,
         los:060037,
@@ -4429,26 +4437,6 @@ los:050028 a skos:Concept ;
         "Introduksjonsprogram for innvandrarar"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050033 a skos:Concept ;
-    xkos:inclusionNote "oversikt over og håndtering av avdødes eiendeler, gjeld og andre forpliktelser, blant annet bruk av formuesfullmakt for å få oversikt før valg av skifteform"@nb,
-        "oversikt over og handtering av eigedelane, gjelda og andre skyldnader etter den avdøde, mellom anna bruk av formuesfullmakt for å få oversikt før ein vel skifteform"@nn ;
-    skos:broader los:050008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Deceased person's estate"@en,
-        "Dødsbo"@nb,
-        "Dødsbu"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:050034 a skos:Concept ;
-    xkos:inclusionNote "utstedelse og bruk av skifteattest som dokumentasjon på hvem som kan opptre på vegne av dødsboet ved privat skifte"@nb,
-        "utferding og bruk av skifteattest som dokumentasjon på kven som kan handle på vegner av dødsbuet ved privat skifte"@nn ;
-    skos:broader los:050008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Certificate of probate"@en,
-        "Skifteattest"@nb,
-        "Skifteattest"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:050035 a skos:Concept ;
     xkos:inclusionNote "vern av personopplysninger, rettigheter ved behandling og virksomheters ansvar, blant annet informasjon om brudd på personopplysningssikkerheten"@nb,
         "vern av personopplysningar, rettar ved behandling og ansvaret verksemdene har, mellom anna informasjon om brot på personopplysningstryggleiken"@nn ;
@@ -6503,6 +6491,28 @@ los:050021 a skos:Concept ;
         "Personopplysningar i Folkeregisteret"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:050033 a skos:Concept ;
+    xkos:inclusionNote "oversikt over og håndtering av avdødes eiendeler, gjeld og andre forpliktelser, blant annet bruk av formuesfullmakt for å få oversikt før valg av skifteform"@nb,
+        "oversikt over og handtering av eigedelane, gjelda og andre skyldnader etter den avdøde, mellom anna bruk av formuesfullmakt for å få oversikt før ein vel skifteform"@nn ;
+    skos:broader los:050008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Deceased person's estate"@en,
+        "Dødsbo"@nb,
+        "Dødsbu"@nn ;
+    skos:related los:050053 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050034 a skos:Concept ;
+    xkos:inclusionNote "utstedelse og bruk av skifteattest som dokumentasjon på hvem som kan opptre på vegne av dødsboet ved privat skifte"@nb,
+        "utferding og bruk av skifteattest som dokumentasjon på kven som kan handle på vegner av dødsbuet ved privat skifte"@nn ;
+    skos:broader los:050008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Certificate of probate"@en,
+        "Skifteattest"@nb,
+        "Skifteattest"@nn ;
+    skos:related los:050051 ;
+    euvoc:status concept-status:CURRENT .
+
 los:050037 a skos:Concept ;
     xkos:inclusionNote "Rettigheter ved kjøp av varer og tjenester, beskyttelse mot urimelige vilkår og behandling av forbrukertvister."@nb,
         "Rettar ved kjøp av varer og tenester, vern mot urimelege vilkår og behandling av forbrukartvistar."@nn ;
@@ -6562,6 +6572,16 @@ los:050050 a skos:Concept ;
         "Reservasjon mot digital kommunikasjon"@nn ;
     skos:related los:050048,
         los:050049 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050052 a skos:Concept ;
+    xkos:inclusionNote "Tingrettens behandling av dødsbo, blant annet begjæring om offentlig skifte, oppnevning av bostyrer, bobehandling, skifteomkostninger og booppgjør."@nb,
+        "Behandling av dødsbu i tingretten, mellom anna krav om offentleg skifte, oppnemning av bustyrar, bubehandling, skiftekostnader og buoppgjer."@nn ;
+    skos:broader los:050008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Judicial administration of a deceased person's estate"@en,
+        "Offentlig skifte av dødsbo"@nb,
+        "Offentleg skifte av dødsbu"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060009 a skos:Concept ;
@@ -7426,19 +7446,6 @@ los:050006 a skos:Concept ;
         "Tolking og språkstøtte"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050008 a skos:Concept ;
-    skos:altLabel "Arv og skifte ved dødsfall"@nb,
-        "Arv og skifte ved dødsfall"@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
-    skos:broader los:050001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:050033,
-        los:050034 ;
-    skos:prefLabel "Inheritance and estate settlement"@en,
-        "Arv og skifte"@nb,
-        "Arv og skifte"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:050010 a skos:Concept ;
     skos:broader los:050002 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7483,6 +7490,28 @@ los:050048 a skos:Concept ;
     skos:related los:050046,
         los:050049,
         los:050050 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050051 a skos:Concept ;
+    xkos:inclusionNote "Arvingenes overtakelse og gjennomføring av skifte av dødsbo, blant annet erklæring om privat skifte, gjeldsansvar, skiftefullmakt og fordeling av arv."@nb,
+        "Overtaking og gjennomføring av skifte av dødsbu ved arvingane, mellom anna fråsegn om privat skifte, gjeldsansvar, skiftefullmakt og fordeling av arv."@nn ;
+    skos:broader los:050008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Private administration of a deceased person's estate"@en,
+        "Privat skifte av dødsbo"@nb,
+        "Privat skifte av dødsbu"@nn ;
+    skos:related los:050034 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050054 a skos:Concept ;
+    xkos:inclusionNote "Utstedelse og bruk av uskifteattest som dokumentasjon på retten til å disponere et uskiftet bo."@nb,
+        "Utferding og bruk av uskifteattest som dokumentasjon på retten til å disponere eit uskifta bu."@nn ;
+    skos:broader los:050008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Certificate of undivided estate"@en,
+        "Uskifteattest"@nb,
+        "Uskifteattest"@nn ;
+    skos:related los:050053 ;
     euvoc:status concept-status:CURRENT .
 
 los:060002 a skos:Concept ;
@@ -8143,6 +8172,18 @@ los:050047 a skos:Concept ;
         "Digital kommunikasjon med det offentlige"@nb,
         "Digital kommunikasjon med det offentlege"@nn ;
     skos:related los:160004 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050053 a skos:Concept ;
+    xkos:inclusionNote "Rett til å sitte i uskiftet bo, melding om uskifte, rådighet over uskifteboet og senere skifte av uskifteboet."@nb,
+        "Rett til å sitje i uskifta bu, melding om uskifte, råderett over uskiftebuet og seinare skifte av uskiftebuet."@nn ;
+    skos:broader los:050008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Undivided estate"@en,
+        "Uskifte"@nb,
+        "Uskifte"@nn ;
+    skos:related los:050033,
+        los:050054 ;
     euvoc:status concept-status:CURRENT .
 
 los:060003 a skos:Concept ;
@@ -9057,6 +9098,23 @@ los:040004 a skos:Concept ;
     skos:prefLabel "Mental health"@en,
         "Psykisk helse"@nb,
         "Psykisk helse"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050008 a skos:Concept ;
+    skos:altLabel "Arv og skifte ved dødsfall"@nb,
+        "Arv og skifte ved dødsfall"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050033,
+        los:050034,
+        los:050051,
+        los:050052,
+        los:050053,
+        los:050054 ;
+    skos:prefLabel "Inheritance and estate settlement"@en,
+        "Arv og skifte"@nb,
+        "Arv og skifte"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:060015 a skos:Concept ;

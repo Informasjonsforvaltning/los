@@ -220,6 +220,23 @@ Merk statistikk over avverget feilmedisinering med «Pasient- og brukersikkerhet
 
 Begge temaene inngår direkte i «Stat», «Fylkeskommune» og «Kommune». Hvert tema har en egen kobling til `HEAL` med `skos:broadMatch` og er selv kilde til forslaget i oppslagstabellen ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Arv og skifte
+
+«Arv og skifte» (`050008`) har fått fire nye undertemaer ved siden av «Dødsbo» og «Skifteattest». Alle fire inngår direkte i «Stat» og «Dødsfall og arv» ([#778](https://github.com/Informasjonsforvaltning/los/issues/778)).
+
+| Ressurs | Los-tema | ID |
+| --- | --- | --- |
+| Veiledning om formuesfullmakt før valg av skifteform | Dødsbo | `050033` |
+| Veiledning om bruk av skifteattest overfor banken | Skifteattest | `050034` |
+| Erklæring om privat skifte eller veiledning om skiftefullmakt | Privat skifte av dødsbo | `050051` |
+| Statistikk over åpning av offentlig skifte av dødsbo | Offentlig skifte av dødsbo | `050052` |
+| Melding om uskifte eller begjæring om senere skifte av uskifteboet | Uskifte | `050053` |
+| Veiledning om bruk av uskifteattest ved overføring av et kjøretøy | Uskifteattest | `050054` |
+
+«Privat skifte av dødsbo» har gjensidig «Se også» til «Skifteattest». «Uskifte» har gjensidig «Se også» til «Uskifteattest» og «Dødsbo».
+
+Oppslagstabellen foreslår `JUST` for alle seks undertemaene. «Arv og skifte» er kilde til alle forslagene og har den eneste direkte koblingen til `JUST` i grenen ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
