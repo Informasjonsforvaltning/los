@@ -1,5 +1,11 @@
 # Endringslogg
 
+## Endringer etter arbeidsutgave 4
+
+- «Økonomiske ytelser og inntektssikring» beskriver nå hva ytelsene skal dekke. «Omfatter ikke» viser til «Økonomisk sosialhjelp» og «Boligsosial støtte». Den tidligere alternative betegnelsen er fjernet på begge målformer ([#792](https://github.com/Informasjonsforvaltning/los/issues/792)).
+- «Utdanningsstøtte», «Utdanningsstipend» og «Studielån» har fått tydeligere merknader på bokmål og nynorsk. Bruk begge undertemaene ved omgjøring av lån til stipend. «Utdanningsstøtte» har ikke lenger en alternativ betegnelse. «Utdanningsstipend» beholder «Studiestipend» og mister «Stipend» som alternativ betegnelse. «Studielån» får «Utdanningslån» ([#791](https://github.com/Informasjonsforvaltning/los/issues/791)).
+- «Økonomiske ytelser og inntektssikring» er koblet til `SOCI` og «Utdanningsstøtte» til `EDUC` med `skos:broadMatch`. Den nærmeste koblingen har forrang i oppslagstabellen. «Utdanningsstipend» og «Studielån» får derfor bare `EDUC` som forslag ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.

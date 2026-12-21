@@ -5530,11 +5530,9 @@ los:120039 a skos:Concept ;
 los:120040 a skos:Concept ;
     xkos:exclusionNote "Stipend til kunstnerisk arbeid hører under «Tilskudd til kultur»."@nb,
         "Stipend til kunstnarleg arbeid høyrer under «Tilskot til kultur»."@nn ;
-    xkos:inclusionNote "Stipend som skal gjøre det mulig å ta eller gjennomføre utdanning, blant annet borteboerstipend. Omfatter søknad og vilkår, inntekts- og formuesgrenser der de gjelder, og omgjøring av utdanningslån til stipend."@nb,
-        "Stipend som skal gjere det mogleg å ta eller gjennomføre utdanning, mellom anna bortebuarstipend. Omfattar søknad og vilkår, inntekts- og formuesgrenser der dei gjeld, og omgjering av utdanningslån til stipend."@nn ;
-    skos:altLabel "Stipend"@nb,
-        "Studiestipend"@nb,
-        "Stipend"@nn,
+    xkos:inclusionNote "Stipend som skal gjøre det mulig å ta eller gjennomføre utdanning, blant annet borteboerstipend og utstyrsstipend. Omfatter også omgjøring av utdanningslån til stipend."@nb,
+        "Stipend som skal gjere det mogleg å ta eller gjennomføre utdanning, mellom anna bortebuarstipend og utstyrsstipend. Omfattar òg omgjering av utdanningslån til stipend."@nn ;
+    skos:altLabel "Studiestipend"@nb,
         "Studiestipend"@nn ;
     skos:broader los:120015 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -5544,8 +5542,10 @@ los:120040 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:120041 a skos:Concept ;
-    xkos:inclusionNote "søknad, utbetaling, renter, tilbakebetaling, betalingsutsettelse og sletting av studielån"@nb,
-        "søknad, utbetaling, renter, tilbakebetaling, betalingsutsetjing og sletting av studielån"@nn ;
+    xkos:inclusionNote "Lån til finansiering av utdanning, blant annet basislån og skolepengelån. Omfatter også renter, tilbakebetaling, betalingsutsettelse, sletting av studiegjeld og omgjøring av lån til stipend."@nb,
+        "Lån til finansiering av utdanning, mellom anna basislån og skulepengelån. Omfattar òg renter, tilbakebetaling, betalingsutsetjing, sletting av studiegjeld og omgjering av lån til stipend."@nn ;
+    skos:altLabel "Utdanningslån"@nb,
+        "Utdanningslån"@nn ;
     skos:broader los:120015 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Student loan"@en,
@@ -7371,10 +7371,9 @@ los:120013 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:120015 a skos:Concept ;
-    xkos:inclusionNote "stipend, studielån, omgjøring av lån til stipend og støtte under utdanning"@nb,
-        "stipend, studielån, omgjering av lån til stipend og støtte under utdanning"@nn ;
-    skos:altLabel "Inntektssikring og utgiftsdekning ved utdanning"@nb,
-        "Inntektssikring og utgiftsdekking ved utdanning"@nn ;
+    xkos:inclusionNote "Økonomisk støtte til å ta eller gjennomføre utdanning, blant annet stipend og lån til livsopphold, skolepenger og andre utdanningsutgifter."@nb,
+        "Økonomisk støtte til å ta eller gjennomføre utdanning, mellom anna stipend og lån til livsopphald, skulepengar og andre utdanningsutgifter."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/EDUC> ;
     skos:broader los:120002 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:120040,
@@ -8784,10 +8783,11 @@ los:080003 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:120002 a skos:Concept ;
-    xkos:inclusionNote "ytelser ved arbeidsledighet, sykdom, skade, omsorg, svangerskap, fødsel, adopsjon, dødsfall, alder og utdanning"@nb,
-        "ytingar ved arbeidsløyse, sjukdom, skade, omsorg, svangerskap, fødsel, adopsjon, dødsfall, alder og utdanning"@nn ;
-    skos:altLabel "Inntektssikring og utgiftsdekning"@nb,
-        "Inntektssikring og utgiftsdekking"@nn ;
+    xkos:exclusionNote "Økonomisk sosialhjelp til livsopphold og akutt økonomisk hjelp hører under «Økonomisk sosialhjelp». Bostøtte hører under «Boligsosial støtte»."@nb,
+        "Økonomisk sosialhjelp til livsopphald og akutt økonomisk hjelp høyrer under «Økonomisk sosialhjelp». Bustøtte høyrer under «Bustadsosial støtte»."@nn ;
+    xkos:inclusionNote "Trygdeytelser, pensjoner og andre økonomiske ytelser som skal sikre inntekt, bidra til forsørgelse av barn eller dekke ekstrautgifter i bestemte livssituasjoner. Omfatter også menerstatning og støtte til utdanning i form av stipend og lån."@nb,
+        "Trygdeytingar, pensjonar og andre økonomiske ytingar som skal sikre inntekt, bidra til å forsørgje barn eller dekkje ekstrautgifter i bestemte livssituasjonar. Omfattar òg meinerstatning og støtte til utdanning i form av stipend og lån."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
     skos:broader los:120001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:120008,

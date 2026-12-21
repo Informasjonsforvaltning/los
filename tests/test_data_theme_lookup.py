@@ -29,11 +29,11 @@ class DataThemeLookupTest(unittest.TestCase):
                 "020023", "020024", "020025", "020026",
                 "050002", "050029", "110011", "110022", "110015",
             ),
-            "SOCI": ("010003", "030003", "030017", "160004"),
+            "SOCI": ("010003", "030003", "030017", "120002", "160004"),
             "JUST": ("050008", "050035", "050037"),
             "EDUC": (
                 "060021", "060045", "060046", "060047",
-                "060048", "060049", "060050", "060051", "060052", "060053",
+                "060048", "060049", "060050", "060051", "060052", "060053", "120015",
             ),
             "ECON": ("110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),
@@ -67,6 +67,25 @@ class DataThemeLookupTest(unittest.TestCase):
             with self.subTest(code=code):
                 self.assertEqual(self.suggestions(code), {(str(EU.SOCI), "030017")})
                 self.assertNotIn((topic, SKOS.broadMatch, EU.SOCI), self.graph)
+
+    def test_education_support_takes_precedence_over_social_benefits(self):
+        benefits = set(self.graph.transitive_subjects(SKOS.broader, LOS["120002"]))
+        education = set(self.graph.transitive_subjects(SKOS.broader, LOS["120015"]))
+        self.assertTrue({LOS["120040"], LOS["120041"]} <= education <= benefits)
+        self.assertIn(LOS["120032"], benefits - education)  # Arbeidsavklaringspenger
+        expected = []
+        for topic in benefits:
+            code = str(topic).removeprefix(str(LOS))
+            theme, source = (EU.EDUC, "120015") if topic in education else (EU.SOCI, "120002")
+            expected.append((code, str(theme), source))
+            if code != source:
+                self.assertFalse(list(self.graph.objects(topic, SKOS.broadMatch)), code)
+        actual = [
+            (r["los_id"], r["data_theme_uri"], r["kilde_los_id"])
+            for r in self.rows if LOS[r["los_id"]] in benefits
+        ]
+        self.assertCountEqual(actual, expected)
+        self.assertNotIn((str(EU.SOCI), "120002"), self.suggestions("010013"))  # Arbeidsevne
 
     def test_individual_plan_has_no_fixed_data_theme(self):
         self.assertIn((LOS["050036"], SKOS.broader, LOS["050001"]), self.graph)
