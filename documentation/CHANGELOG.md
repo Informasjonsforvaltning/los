@@ -100,6 +100,12 @@ Merk selve brevet etter innholdet. Et vedtak om bostøtte beholder temaet «Bost
 
 Oppslagstabellen foreslår `GOVE` for postadressen via `050002` og for de tre digitale undertemaene via `050047`. De øvrige temaene under «Identitet og folkeregistrering» beholder tidligere oppslag ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Boligfinansiering, leie og midlertidige botilbud
+
+- «Startlån» (`120063`) ligger under «Boligsosial støtte», ved siden av «Bostøtte». «Boligfinansiering» (`090037`) ligger under «Bolig». De to nye temaene har gjensidig «Se også». Bruk «Startlån» for kommunens søknad om startlån og «Boligfinansiering» for statistikk over renter på boliglån. Oppslagstabellen foreslår `ECON` for «Boligfinansiering». For «Startlån» velger utgiveren datatema etter hva datasettet beskriver ([#744](https://github.com/Informasjonsforvaltning/los/issues/744)).
+- «Leie av bolig» (`090008`) dekker både inngåelse, endring og avslutning av leieavtaler. Fullmaktsløsningen må vise hvilke av handlingene en representant kan utføre ([#746](https://github.com/Informasjonsforvaltning/los/issues/746)).
+- «Midlertidig botilbud» (`120021`) og «Akuttovernatting» (`120022`) har fått gjensidig «Se også». Begge kan dekke akutte behov. Bruk «Midlertidig botilbud» for hjelp til å skaffe et midlertidig sted å bo og «Akuttovernatting» når plass tildeles for én natt om gangen. De tidligere «Omfatter ikke»-merknadene er fjernet på begge målformer ([#770](https://github.com/Informasjonsforvaltning/los/issues/770)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
