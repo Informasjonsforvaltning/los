@@ -73,6 +73,8 @@ los_id,data_theme_uri,kilde_los_id
 050005,http://publications.europa.eu/resource/authority/data-theme/JUST,050005
 050008,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
 050029,http://publications.europa.eu/resource/authority/data-theme/GOVE,050029
+050033,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
+050034,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
 050035,http://publications.europa.eu/resource/authority/data-theme/JUST,050035
 050037,http://publications.europa.eu/resource/authority/data-theme/JUST,050037
 050038,http://publications.europa.eu/resource/authority/data-theme/JUST,050037
@@ -86,6 +88,10 @@ los_id,data_theme_uri,kilde_los_id
 050048,http://publications.europa.eu/resource/authority/data-theme/GOVE,050047
 050049,http://publications.europa.eu/resource/authority/data-theme/GOVE,050047
 050050,http://publications.europa.eu/resource/authority/data-theme/GOVE,050047
+050051,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
+050052,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
+050053,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
+050054,http://publications.europa.eu/resource/authority/data-theme/JUST,050008
 060021,http://publications.europa.eu/resource/authority/data-theme/EDUC,060021
 060045,http://publications.europa.eu/resource/authority/data-theme/EDUC,060045
 060046,http://publications.europa.eu/resource/authority/data-theme/EDUC,060046

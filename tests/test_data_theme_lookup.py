@@ -67,6 +67,24 @@ class DataThemeLookupTest(unittest.TestCase):
                     self.assertEqual(self.suggestions(code), {(str(EU[theme]), source)})
                     self.assertNotIn((LOS[code], SKOS.broadMatch, EU[theme]), self.graph)
 
+    def test_estate_topics_share_one_direct_just_mapping(self):
+        source = "050008"
+        parent = LOS[source]
+        children = {"050033", "050034", "050051", "050052", "050053", "050054"}
+        self.assertEqual(set(self.graph.objects(parent, SKOS.narrower)), {LOS[c] for c in children})
+        self.assertEqual(set(self.graph.objects(parent, SKOS.broadMatch)), {EU.JUST})
+        for code in children:
+            with self.subTest(code=code):
+                self.assertEqual(set(self.graph.objects(LOS[code], SKOS.broader)), {parent})
+                self.assertNotIn((LOS[code], SKOS.broadMatch, EU.JUST), self.graph)
+
+        branch = children | {source}
+        rows = [
+            (row["los_id"], row["data_theme_uri"], row["kilde_los_id"])
+            for row in self.rows if row["los_id"] in branch or row["kilde_los_id"] == source
+        ]
+        self.assertCountEqual(rows, [(code, str(EU.JUST), source) for code in branch])
+
     def test_only_postal_address_inherits_from_population_registration(self):
         self.assertEqual(set(self.graph.objects(LOS["050046"], SKOS.broader)), {LOS["050002"]})
         self.assertFalse(list(self.graph.objects(LOS["050046"], SKOS.broadMatch)))
