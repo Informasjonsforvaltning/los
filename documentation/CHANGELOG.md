@@ -142,6 +142,24 @@ Oppslagstabellen foreslår `ECON` for «Privatøkonomi», «Bankkonto og betalin
 
 Oppslagstabellen foreslår `JUST` direkte for «Tvangsfullbyrdelse», «Tvangsinnkreving» og «Sivile tvister». For «Inkasso» og «Utkastelse fra bolig» velger utgiveren datatema ut fra innholdet i datasettet ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Grunnbok, tinglysing, eiendomsgrenser og oppmåling
+
+«Grunnbok» (`090038`) og «Deling og sammenslåing av eiendom» (`090039`) er nye temaer direkte under «Fast eiendom». Fem eksisterende temaer har fått tydeligere merknader på bokmål og nynorsk. De beholder ID og plassering ([#755](https://github.com/Informasjonsforvaltning/los/issues/755) og [#756](https://github.com/Informasjonsforvaltning/los/issues/756)).
+
+| Ressurs eller oppgave | Los-tema |
+| --- | --- |
+| Tinglyse et eierskifte for en borettslagsandel eller slette et pant | Tinglysing |
+| Hente en grunnboksutskrift for å se hvem som har pant i boligen | Grunnbok |
+| Kontrollere registrert areal eller bestille matrikkelbrev | Matrikkel |
+| Hente en kommunal meglerpakke med opplysninger om tomt, bygninger og reguleringsplaner | Eiendomsopplysninger |
+| Søke om fradeling av tomt eller sammenslåing av eiendommer | Deling og sammenslåing av eiendom |
+| Bestille grensepåvisning eller hente et datasett med eiendomsgrenser | Eiendomsgrenser |
+| Finne teknisk veiledning om innmåling av grensepunkter | Oppmåling |
+
+Grunnboksutskrift er flyttet fra «Omfatter» for «Tinglysing» til «Grunnbok». Matrikkelopplysninger og matrikkelbrev står i «Omfatter» for «Matrikkel», og grensepåvisning står i «Omfatter» for «Eiendomsgrenser». Disse tre uttrykkene er fjernet som alternative betegnelser på begge målformer.
+
+«Grunnbok» har gjensidig «Se også» til «Tinglysing» og «Matrikkel». «Eiendomsgrenser» har gjensidig «Se også» til «Deling og sammenslåing av eiendom» og «Oppmåling». Oppslagstabellen foreslår `JUST` for «Grunnbok». For «Deling og sammenslåing av eiendom» velger utgiveren datatema ut fra innholdet i datasettet ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.

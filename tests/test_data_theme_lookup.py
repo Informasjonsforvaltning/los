@@ -33,7 +33,7 @@ class DataThemeLookupTest(unittest.TestCase):
                 "050002", "050029", "050047", "110011", "110022", "110015",
             ),
             "SOCI": ("010003", "030003", "030017", "120002", "160004"),
-            "JUST": ("020028", "020029", "020031", "050005", "050008", "050035", "050037"),
+            "JUST": ("020028", "020029", "020031", "050005", "050008", "050035", "050037", "090038"),
             "EDUC": (
                 "060021", "060045", "060046", "060047",
                 "060048", "060049", "060050", "060051", "060052", "060053", "120015",
@@ -186,6 +186,18 @@ class DataThemeLookupTest(unittest.TestCase):
         self.assertIn((LOS["020031"], SKOS.related, LOS["050039"]), self.graph)
         self.assertEqual(self.suggestions("050039"), {(str(EU.JUST), "050037")})
         self.assertFalse(list(self.graph.objects(LOS["050039"], SKOS.broadMatch)))
+
+    def test_land_register_does_not_extend_just_to_other_property_topics(self):
+        register = LOS["090038"]
+        self.assertEqual(set(self.graph.objects(register, SKOS.broader)), {LOS["090003"]})
+        self.assertEqual(set(self.graph.objects(LOS["090039"], SKOS.broader)), {LOS["090003"]})
+        for code in ("090013", "090014"):  # Land registration and cadastre
+            self.assertIn((register, SKOS.related, LOS[code]), self.graph)
+            self.assertIn((LOS[code], SKOS.related, register), self.graph)
+        for code in ("090013", "090014", "090015", "090031", "090032", "090039"):
+            with self.subTest(code=code):
+                self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
+                self.assertEqual(self.suggestions(code), set())
 
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)

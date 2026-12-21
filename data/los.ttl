@@ -2103,28 +2103,6 @@ los:090011 a skos:Concept ;
         "Bustadstandard"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090014 a skos:Concept ;
-    xkos:inclusionNote "Registrerte opplysninger om fast eiendom, blant annet gårds- og bruksnummer, eiendomsgrenser, bygninger og adresser. Omfatter også matrikkelbrev."@nb,
-        "Registrerte opplysningar om fast eigedom, mellom anna gards- og bruksnummer, eigedomsgrenser, bygningar og adresser. Omfattar òg matrikkelbrev."@nn ;
-    skos:altLabel "Matrikkelbrev"@nb,
-        "Matrikkelbrev"@nn ;
-    skos:broader los:090003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Cadastre"@en,
-        "Matrikkel"@nb,
-        "Matrikkel"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:090015 a skos:Concept ;
-    skos:altLabel "Grensepåvisning"@nb,
-        "Grensepåvising"@nn ;
-    skos:broader los:090003 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Property boundaries"@en,
-        "Eiendomsgrenser"@nb,
-        "Eigedomsgrenser"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:090016 a skos:Concept ;
     xkos:inclusionNote "eierseksjon, reseksjonering, seksjoneringssøknad og oppdeling i bruksenheter, seksjoneringsgebyr"@nb,
         "eigarseksjon, reseksjonering, seksjoneringssøknad og oppdeling i brukseiningar, seksjoneringsgebyr"@nn ;
@@ -2196,8 +2174,8 @@ los:090028 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:090032 a skos:Concept ;
-    skos:altLabel "Matrikkelopplysninger"@nb,
-        "Matrikkelopplysningar"@nn ;
+    xkos:inclusionNote "Samlet informasjon om en eiendom, blant annet om tomt, bygninger, eierforhold, heftelser og gjeldende reguleringsplaner."@nb,
+        "Samla informasjon om ein eigedom, mellom anna om tomt, bygningar, eigartilhøve, hefte og gjeldande reguleringsplanar."@nn ;
     skos:broader los:090006 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Property information"@en,
@@ -5109,14 +5087,15 @@ los:090012 a skos:Concept ;
         "Eigedomsrett"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090013 a skos:Concept ;
-    xkos:inclusionNote "skjøte, grunnboksutskrift, tinglysing av rettighet, pant og heftelse"@nb,
-        "skøyte, grunnboksutskrift, tinglysing av rett, pant og hefte"@nn ;
+los:090014 a skos:Concept ;
+    xkos:inclusionNote "Registrering, retting av og innsyn i matrikkelopplysninger om fast eiendom, blant annet gårds- og bruksnummer, eiendomsgrenser, bygninger og adresser. Omfatter også matrikkelbrev."@nb,
+        "Registrering, retting av og innsyn i matrikkelopplysningar om fast eigedom, mellom anna gards- og bruksnummer, eigedomsgrenser, bygningar og adresser. Omfattar òg matrikkelbrev."@nn ;
     skos:broader los:090003 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Land registration"@en,
-        "Tinglysing"@nb,
-        "Tinglysing"@nn ;
+    skos:prefLabel "Cadastre"@en,
+        "Matrikkel"@nb,
+        "Matrikkel"@nn ;
+    skos:related los:090038 ;
     euvoc:status concept-status:CURRENT .
 
 los:090018 a skos:Concept ;
@@ -5212,6 +5191,17 @@ los:090030 a skos:Concept ;
     skos:prefLabel "Maps"@en,
         "Kart"@nb,
         "Kart"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090039 a skos:Concept ;
+    xkos:inclusionNote "Fradeling av tomt, opprettelse av ny eiendom ved deling og sammenslåing av eksisterende eiendommer."@nb,
+        "Frådeling av tomt, oppretting av ny eigedom ved deling og samanslåing av eksisterande eigedomar."@nn ;
+    skos:broader los:090003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Subdivision and merger of properties"@en,
+        "Deling og sammenslåing av eiendom"@nb,
+        "Deling og samanslåing av eigedom"@nn ;
+    skos:related los:090015 ;
     euvoc:status concept-status:CURRENT .
 
 los:100013 a skos:Concept ;
@@ -6617,17 +6607,27 @@ los:090008 a skos:Concept ;
     skos:related los:020030 ;
     euvoc:status concept-status:CURRENT .
 
-los:090031 a skos:Concept ;
-    xkos:exclusionNote "Omfatter ikke Tinglysing."@nb,
-        "Omfatter ikkje Tinglysing."@nn ;
-    xkos:inclusionNote "oppmålingsforretning, grensepåvisning, klarlegging av grense og grensejustering, oppmålingsgebyr"@nb,
-        "oppmålingsforretning, grensepåvising, klarlegging av grense og grensejustering, oppmålingsgebyr"@nn ;
-    skos:broader los:090006 ;
+los:090013 a skos:Concept ;
+    xkos:inclusionNote "Registrering, endring og sletting av rettigheter og heftelser i fast eiendom og borettslagsandeler. Omfatter blant annet tinglysing av eierskifte ved kjøp, salg, gave og arv, skjøte, hjemmelserklæring, pant og servitutter."@nb,
+        "Registrering, endring og sletting av rettar og hefte i fast eigedom og burettslagsandelar. Omfattar mellom anna tinglysing av eigarskifte ved kjøp, sal, gåve og arv, skøyte, heimelserklæring, pant og servituttar."@nn ;
+    skos:broader los:090003 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:090035 ;
-    skos:prefLabel "Surveying"@en,
-        "Oppmåling"@nb,
-        "Oppmåling"@nn ;
+    skos:prefLabel "Land registration"@en,
+        "Tinglysing"@nb,
+        "Tinglysing"@nn ;
+    skos:related los:090038 ;
+    euvoc:status concept-status:CURRENT .
+
+los:090015 a skos:Concept ;
+    xkos:inclusionNote "Fastsetting, klarlegging og endring av eiendomsgrenser, blant annet grensepåvisning, grensemerking, grensejustering og arealoverføring."@nb,
+        "Fastsetjing, klarlegging og endring av eigedomsgrenser, mellom anna grensepåvising, grensemerking, grensejustering og arealoverføring."@nn ;
+    skos:broader los:090003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Property boundaries"@en,
+        "Eiendomsgrenser"@nb,
+        "Eigedomsgrenser"@nn ;
+    skos:related los:090031,
+        los:090039 ;
     euvoc:status concept-status:CURRENT .
 
 los:090037 a skos:Concept ;
@@ -6641,6 +6641,19 @@ los:090037 a skos:Concept ;
         "Bustadfinansiering"@nn ;
     skos:related los:120063,
         los:180003 ;
+    euvoc:status concept-status:CURRENT .
+
+los:090038 a skos:Concept ;
+    xkos:inclusionNote "Grunnboksopplysninger om hjemmelshavere, rettigheter og heftelser i fast eiendom og borettslagsandeler. Omfatter også innsyn i grunnboken, grunnboksutskrift og historiske grunnboksopplysninger."@nb,
+        "Grunnboksopplysningar om heimelshavarar, rettar og hefte i fast eigedom og burettslagsandelar. Omfattar òg innsyn i grunnboka, grunnboksutskrift og historiske grunnboksopplysningar."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:090003 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Land register"@en,
+        "Grunnbok"@nb,
+        "Grunnbok"@nn ;
+    skos:related los:090013,
+        los:090014 ;
     euvoc:status concept-status:CURRENT .
 
 los:110009 a skos:Concept ;
@@ -7566,6 +7579,20 @@ los:080104 a skos:Concept ;
     skos:prefLabel "Internationalisation of education and training"@en,
         "Internasjonalisering av utdanning"@nb,
         "Internasjonalisering av utdanning"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090031 a skos:Concept ;
+    xkos:exclusionNote "Omfatter ikke Tinglysing."@nb,
+        "Omfatter ikkje Tinglysing."@nn ;
+    xkos:inclusionNote "Måling, stedfesting og dokumentasjon av geografiske objekter og grenser, blant annet landmåling, oppmålingsforretning, målemetoder, måleutstyr og oppmålingsgebyr."@nb,
+        "Måling, stadfesting og dokumentasjon av geografiske objekt og grenser, mellom anna landmåling, oppmålingsforretning, målemetodar, måleutstyr og oppmålingsgebyr."@nn ;
+    skos:broader los:090006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:090035 ;
+    skos:prefLabel "Surveying"@en,
+        "Oppmåling"@nb,
+        "Oppmåling"@nn ;
+    skos:related los:090015 ;
     euvoc:status concept-status:CURRENT .
 
 los:100002 a skos:Concept ;
@@ -8737,24 +8764,6 @@ los:080014 a skos:Concept ;
         "Språk- og kommunikasjonsopplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090003 a skos:Concept ;
-    xkos:inclusionNote "eiendomsrett, tinglysing, matrikkel, grenser, seksjonering og tomtefeste"@nb,
-        "eigedomsrett, tinglysing, matrikkel, grenser, seksjonering og tomtefeste"@nn ;
-    skos:altLabel "Eiendom"@nb,
-        "Eigedom"@nn ;
-    skos:broader los:090001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:090012,
-        los:090013,
-        los:090014,
-        los:090015,
-        los:090016,
-        los:090017 ;
-    skos:prefLabel "Property"@en,
-        "Fast eiendom"@nb,
-        "Fast eigedom"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:090005 a skos:Concept ;
     xkos:inclusionNote "kommuneplan, regional plan, reguleringsplan, privat planforslag, dispensasjon fra plan og medvirkning i planlegging, plangebyr"@nb,
         "kommuneplan, regional plan, reguleringsplan, privat planforslag, dispensasjon frå plan og medverknad i planlegging, plangebyr"@nn ;
@@ -9180,6 +9189,26 @@ los:090002 a skos:Concept ;
     skos:prefLabel "Housing"@en,
         "Bolig"@nb,
         "Bustad"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090003 a skos:Concept ;
+    xkos:inclusionNote "eiendomsrett, tinglysing, matrikkel, grenser, seksjonering og tomtefeste"@nb,
+        "eigedomsrett, tinglysing, matrikkel, grenser, seksjonering og tomtefeste"@nn ;
+    skos:altLabel "Eiendom"@nb,
+        "Eigedom"@nn ;
+    skos:broader los:090001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:090012,
+        los:090013,
+        los:090014,
+        los:090015,
+        los:090016,
+        los:090017,
+        los:090038,
+        los:090039 ;
+    skos:prefLabel "Property"@en,
+        "Fast eiendom"@nb,
+        "Fast eigedom"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:100010 a skos:Concept ;
