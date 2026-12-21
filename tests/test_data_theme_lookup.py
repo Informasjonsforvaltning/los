@@ -33,7 +33,7 @@ class DataThemeLookupTest(unittest.TestCase):
                 "050002", "050029", "050047", "110011", "110022", "110015",
             ),
             "SOCI": ("010003", "030003", "030017", "120002", "160004"),
-            "JUST": ("050005", "050008", "050035", "050037"),
+            "JUST": ("020028", "020029", "020031", "050005", "050008", "050035", "050037"),
             "EDUC": (
                 "060021", "060045", "060046", "060047",
                 "060048", "060049", "060050", "060051", "060052", "060053", "120015",
@@ -172,6 +172,20 @@ class DataThemeLookupTest(unittest.TestCase):
                 matches = {EU.ECON} if code in direct else set()
                 self.assertEqual(set(self.graph.objects(LOS[code], SKOS.broadMatch)), matches)
                 self.assertEqual(self.suggestions(code), {(str(theme), code) for theme in matches})
+
+    def test_enforcement_and_civil_disputes_keep_distinct_suggestion_sources(self):
+        # Issues 754 and 757. A related topic never supplies the suggestion.
+        for code, parent in (("020027", "020006"), ("020030", "020028")):
+            with self.subTest(code=code):
+                self.assertEqual(set(self.graph.objects(LOS[code], SKOS.broader)), {LOS[parent]})
+                self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
+                self.assertEqual(self.suggestions(code), set())
+
+        self.assertIn((LOS["020029"], SKOS.related, LOS["020023"]), self.graph)
+        self.assertEqual(self.suggestions("020023"), {(str(EU.GOVE), "020023")})
+        self.assertIn((LOS["020031"], SKOS.related, LOS["050039"]), self.graph)
+        self.assertEqual(self.suggestions("050039"), {(str(EU.JUST), "050037")})
+        self.assertFalse(list(self.graph.objects(LOS["050039"], SKOS.broadMatch)))
 
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)

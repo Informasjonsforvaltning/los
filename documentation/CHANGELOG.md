@@ -125,6 +125,23 @@ Oppslagstabellen foreslår `GOVE` for postadressen via `050002` og for de tre di
 
 Oppslagstabellen foreslår `ECON` for «Privatøkonomi», «Bankkonto og betaling», «Lån og kreditt», «Sparing og investering» og «Forsikring». De fem øvrige temaene har ingen faste forslag. Utgiveren velger datatema ut fra innholdet i datasettet ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Inkasso, tvangsfullbyrdelse og sivile tvister
+
+«Inkasso» (`020027`) og «Tvangsfullbyrdelse» (`020028`) ligger direkte under «Justis og rettsvesen». «Tvangsfullbyrdelse» har fått to undertemaer, «Tvangsinnkreving» (`020029`) og «Utkastelse fra bolig» (`020030`). «Fravikelse av bolig» er en alternativ betegnelse for «Utkastelse fra bolig» ([#754](https://github.com/Informasjonsforvaltning/los/issues/754)).
+
+«Sivile tvister» (`020031`) ligger under «Rettsvesen» og har «Sivile tvistesaker» som alternativ betegnelse. «Omfatter» skiller nå rettslig behandling av en tvist fra behandling i utenrettslige klageordninger for forbrukere ([#757](https://github.com/Informasjonsforvaltning/los/issues/757)).
+
+| Ressurs | Los-tema |
+| --- | --- |
+| Oversikt over kommunale krav som har gått til inkasso | Innkreving av offentlige krav og Inkasso |
+| Begjæring om utlegg for ubetalt husleie | Tvangsinnkreving |
+| Begjæring om utkastelse på grunn av den samme ubetalte husleien | Utkastelse fra bolig |
+| Tjeneste for å be Forbrukertilsynet om mekling etter et bruktbilkjøp | Forbrukerklager og tvisteløsning |
+| Tjeneste for å sende eller svare på en forliksklage om bilkjøpet | Sivile tvister |
+| Kombinert skjema for utlegg og forliksklage | Tvangsinnkreving og Sivile tvister |
+
+Oppslagstabellen foreslår `JUST` direkte for «Tvangsfullbyrdelse», «Tvangsinnkreving» og «Sivile tvister». For «Inkasso» og «Utkastelse fra bolig» velger utgiveren datatema ut fra innholdet i datasettet ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.

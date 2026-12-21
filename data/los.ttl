@@ -1099,16 +1099,6 @@ los:050038 a skos:Concept ;
         "Forbrukarkjøp og avtalevilkår"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050039 a skos:Concept ;
-    xkos:inclusionNote "Å bringe en uløst klage inn for en klageinstans, mekling og utenrettslig avgjørelse av tvister om kjøp. Omfatter også tvister mellom privatpersoner når klageordningen dekker kjøpet."@nb,
-        "Å bringe ei uløyst klage inn for ein klageinstans, mekling og utanrettsleg avgjerd av tvistar om kjøp. Omfattar òg tvistar mellom privatpersonar når klageordninga dekkjer kjøpet."@nn ;
-    skos:broader los:050037 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Consumer complaints and dispute resolution"@en,
-        "Forbrukerklager og tvisteløsning"@nb,
-        "Forbrukarklager og tvisteløysing"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:050040 a skos:Concept ;
     xkos:inclusionNote "Veiledning og søknad om assistert retur, praktisk og økonomisk støtte til hjemreisen og hjelp til å etablere seg på nytt etter retur."@nb,
         "Rettleiing og søknad om assistert retur, praktisk og økonomisk støtte til heimreisa og hjelp til å etablere seg på nytt etter retur."@nn ;
@@ -3903,16 +3893,6 @@ los:020018 a skos:Concept ;
         "Lovbrot og straffereaksjonar"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:020019 a skos:Concept ;
-    xkos:inclusionNote "domstol, tingrett, lagmannsrett, Høyesterett, rettssak, dom, rettshjelp"@nb,
-        "domstol, tingrett, lagmannsrett, Høgsterett, rettssak, dom, rettshjelp"@nn ;
-    skos:broader los:020006 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Judiciary"@en,
-        "Rettsvesen"@nb,
-        "Rettsvesen"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:020020 a skos:Concept ;
     xkos:inclusionNote "Behandling av saker og søknader i offentlig forvaltning, blant annet utredning, vedtak om innvilgelse eller avslag, begrunnelse og klagebehandling."@nb,
         "Behandling av saker og søknader i offentleg forvaltning, mellom anna utgreiing, vedtak om innvilging eller avslag, grunngiving og klagebehandling."@nn ;
@@ -4498,6 +4478,17 @@ los:050035 a skos:Concept ;
         "Personvern og behandling av personopplysninger"@nb,
         "Personvern og behandling av personopplysningar"@nn ;
     skos:related los:180004 ;
+    euvoc:status concept-status:CURRENT .
+
+los:050039 a skos:Concept ;
+    xkos:inclusionNote "Behandling av klager gjennom utenrettslige klageordninger for forbrukere, blant annet mekling og avgjørelse av tvister om kjøp av varer og tjenester. Omfatter også tvister mellom privatpersoner når klageordningen dekker kjøpet."@nb,
+        "Behandling av klager gjennom utanrettslege klageordningar for forbrukarar, mellom anna mekling og avgjerd av tvistar om kjøp av varer og tenester. Omfattar òg tvistar mellom privatpersonar når klageordninga dekkjer kjøpet."@nn ;
+    skos:broader los:050037 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Consumer complaints and dispute resolution"@en,
+        "Forbrukerklager og tvisteløsning"@nb,
+        "Forbrukarklager og tvisteløysing"@nn ;
+    skos:related los:020031 ;
     euvoc:status concept-status:CURRENT .
 
 los:060010 a skos:Concept ;
@@ -5106,20 +5097,6 @@ los:080110 a skos:Concept ;
         "Karriereveiledning"@nb,
         "Karriererettleiing"@nn ;
     skos:related los:010014 ;
-    euvoc:status concept-status:CURRENT .
-
-los:090008 a skos:Concept ;
-    xkos:inclusionNote "Inngåelse, endring og avslutning av leieavtaler for bolig, husleie, depositum og rettigheter og plikter for leietakere og utleiere."@nb,
-        "Inngåing, endring og avslutning av leigeavtalar for bustad, husleige, depositum og rettar og plikter for leigetakarar og utleigarar."@nn ;
-    skos:altLabel "Husleie"@nb,
-        "leiebolig"@nb,
-        "Husleige"@nn,
-        "leigebustad"@nn ;
-    skos:broader los:090002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Housing rental"@en,
-        "Leie av bolig"@nb,
-        "Leige av bustad"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:090012 a skos:Concept ;
@@ -6232,27 +6209,69 @@ los:020005 a skos:Concept ;
         "Openheit og innsyn"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:020006 a skos:Concept ;
-    skos:altLabel "Lov og rett"@nb,
-        "Lov og rett"@nn ;
-    skos:broader los:020001 ;
+los:020019 a skos:Concept ;
+    xkos:inclusionNote "domstol, tingrett, lagmannsrett, Høyesterett, rettssak, dom, rettshjelp"@nb,
+        "domstol, tingrett, lagmannsrett, Høgsterett, rettssak, dom, rettshjelp"@nn ;
+    skos:broader los:020006 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:020018,
-        los:020019 ;
-    skos:prefLabel "Justice and judiciary"@en,
-        "Justis og rettsvesen"@nb,
-        "Justis og rettsvesen"@nn ;
+    skos:narrower los:020031 ;
+    skos:prefLabel "Judiciary"@en,
+        "Rettsvesen"@nb,
+        "Rettsvesen"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:020023 a skos:Concept ;
-    xkos:inclusionNote "innkreving av penger som skyldes det offentlige, blant annet oppfølging av ubetalte skatter, avgifter, gebyrer og tilbakebetalingskrav, betalingsavtaler og tvangsinnkreving."@nb,
-        "innkrevjing av pengar som nokon skuldar det offentlege, mellom anna oppfølging av ubetalte skattar, avgifter, gebyr og tilbakebetalingskrav, betalingsavtalar og tvangsinnkrevjing."@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
-    skos:broader los:020001 ;
+los:020027 a skos:Concept ;
+    xkos:inclusionNote "Utenrettslig inndriving av forfalte pengekrav, blant annet egeninkasso, inkassovarsel, betalingsoppfordring, inkassosalær, god inkassoskikk og innsigelser mot inkassokrav."@nb,
+        "Utanrettsleg inndriving av forfalne pengekrav, mellom anna eigeninkasso, inkassovarsel, betalingsoppmoding, inkassosalær, god inkassoskikk og motsegner mot inkassokrav."@nn ;
+    skos:broader los:020006 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Collection of debts owed to public authorities"@en,
-        "Innkreving av offentlige krav"@nb,
-        "Innkrevjing av offentlege krav"@nn ;
+    skos:prefLabel "Out-of-court debt collection"@en,
+        "Inkasso"@nb,
+        "Inkasso"@nn ;
+    skos:related los:020029,
+        los:180007 ;
+    euvoc:status concept-status:CURRENT .
+
+los:020028 a skos:Concept ;
+    xkos:inclusionNote "Gjennomføring av krav ved bruk av offentlige tvangsmidler, blant annet tvangsinnkreving av pengekrav, fravikelse av fast eiendom og tvungen utlevering av eiendeler."@nb,
+        "Gjennomføring av krav ved bruk av offentlege tvangsmiddel, mellom anna tvangsinnkrevjing av pengekrav, fråviking av fast eigedom og tvungen utlevering av eigedelar."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:020006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:020029,
+        los:020030 ;
+    skos:prefLabel "Enforcement of claims"@en,
+        "Tvangsfullbyrdelse"@nb,
+        "Tvangsfullføring"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020030 a skos:Concept ;
+    xkos:inclusionNote "Varsel om utkastelse, begjæring om fravikelse av bolig, behandling hos namsmyndighetene og gjennomføring av utkastelse."@nb,
+        "Varsel om utkasting, kravsmål om fråviking av bustad, behandling hos namsstyresmaktene og gjennomføring av utkasting."@nn ;
+    skos:altLabel "Fravikelse av bolig"@nb,
+        "Fråviking av bustad"@nn ;
+    skos:broader los:020028 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Residential eviction"@en,
+        "Utkastelse fra bolig"@nb,
+        "Utkasting frå bustad"@nn ;
+    skos:related los:090008,
+        los:120005 ;
+    euvoc:status concept-status:CURRENT .
+
+los:020031 a skos:Concept ;
+    xkos:inclusionNote "Rettslig behandling av sivile tvister, blant annet behandling i forliksrådet, forliksklage, tilsvar, stevning, småkravsprosess, rettsmekling, rettsforlik, dom og anke."@nb,
+        "Rettsleg behandling av sivile tvistar, mellom anna behandling i forliksrådet, forliksklage, tilsvar, stemning, småkravsprosess, rettsmekling, rettsforlik, dom og anke."@nn ;
+    skos:altLabel "Sivile tvistesaker"@nb,
+        "Sivile tvistesaker"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:020019 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Civil disputes"@en,
+        "Sivile tvister"@nb,
+        "Sivile tvistar"@nn ;
+    skos:related los:020029,
+        los:050039 ;
     euvoc:status concept-status:CURRENT .
 
 los:030006 a skos:Concept ;
@@ -6581,6 +6600,21 @@ los:080064 a skos:Concept ;
     skos:prefLabel "School transport"@en,
         "Skoleskyss"@nb,
         "Skuleskyss"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090008 a skos:Concept ;
+    xkos:inclusionNote "Inngåelse, endring og avslutning av leieavtaler for bolig, husleie, depositum og rettigheter og plikter for leietakere og utleiere."@nb,
+        "Inngåing, endring og avslutning av leigeavtalar for bustad, husleige, depositum og rettar og plikter for leigetakarar og utleigarar."@nn ;
+    skos:altLabel "Husleie"@nb,
+        "leiebolig"@nb,
+        "Husleige"@nn,
+        "leigebustad"@nn ;
+    skos:broader los:090002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Housing rental"@en,
+        "Leie av bolig"@nb,
+        "Leige av bustad"@nn ;
+    skos:related los:020030 ;
     euvoc:status concept-status:CURRENT .
 
 los:090031 a skos:Concept ;
@@ -7122,20 +7156,6 @@ los:180002 a skos:Concept ;
         los:180005 ;
     euvoc:status concept-status:CURRENT .
 
-los:180007 a skos:Concept ;
-    xkos:inclusionNote "Vansker med å betale regninger, renter og avdrag, misligholdt gjeld, gjeldsproblemer og registrering og sletting av betalingsanmerkninger."@nb,
-        "Vanskar med å betale rekningar, renter og avdrag, misleghalden gjeld, gjeldsproblem og registrering og sletting av betalingsmerknader."@nn ;
-    skos:altLabel "Betalingsproblemer"@nb,
-        "Betalingsproblem"@nn ;
-    skos:broader los:180001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Payment difficulties"@en,
-        "Betalingsvansker"@nb,
-        "Betalingsvanskar"@nn ;
-    skos:related los:120018,
-        los:180004 ;
-    euvoc:status concept-status:CURRENT .
-
 los:010006 a skos:Concept ;
     xkos:inclusionNote "CV, jobbsøknad, søknadsbrev, jobbintervju"@nb,
         "CV, jobbsøknad, søknadsbrev, jobbintervju"@nn ;
@@ -7191,6 +7211,32 @@ los:020016 a skos:Concept ;
     skos:prefLabel "Right of access"@en,
         "Innsynsrett"@nb,
         "Innsynsrett"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020023 a skos:Concept ;
+    xkos:inclusionNote "innkreving av penger som skyldes det offentlige, blant annet oppfølging av ubetalte skatter, avgifter, gebyrer og tilbakebetalingskrav, betalingsavtaler og tvangsinnkreving."@nb,
+        "innkrevjing av pengar som nokon skuldar det offentlege, mellom anna oppfølging av ubetalte skattar, avgifter, gebyr og tilbakebetalingskrav, betalingsavtalar og tvangsinnkrevjing."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Collection of debts owed to public authorities"@en,
+        "Innkreving av offentlige krav"@nb,
+        "Innkrevjing av offentlege krav"@nn ;
+    skos:related los:020029 ;
+    euvoc:status concept-status:CURRENT .
+
+los:020029 a skos:Concept ;
+    xkos:inclusionNote "Tvangsfullbyrdelse av pengekrav, blant annet utleggsbegjæring, utleggsforretning, utleggspant, utleggstrekk, intet til utlegg og tvangssalg for å dekke pengekrav."@nb,
+        "Tvangsfullføring av pengekrav, mellom anna kravsmål om utlegg, utleggsforretning, utleggspant, utleggstrekk, inkje til utlegg og tvangssal for å dekkje pengekrav."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:020028 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Debt enforcement"@en,
+        "Tvangsinnkreving"@nb,
+        "Tvangsinnkrevjing"@nn ;
+    skos:related los:020023,
+        los:020027,
+        los:020031 ;
     euvoc:status concept-status:CURRENT .
 
 los:030002 a skos:Concept ;
@@ -7818,6 +7864,21 @@ los:180003 a skos:Concept ;
         los:180004 ;
     euvoc:status concept-status:CURRENT .
 
+los:180007 a skos:Concept ;
+    xkos:inclusionNote "Vansker med å betale regninger, renter og avdrag, misligholdt gjeld, gjeldsproblemer og registrering og sletting av betalingsanmerkninger."@nb,
+        "Vanskar med å betale rekningar, renter og avdrag, misleghalden gjeld, gjeldsproblem og registrering og sletting av betalingsmerknader."@nn ;
+    skos:altLabel "Betalingsproblemer"@nb,
+        "Betalingsproblem"@nn ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Payment difficulties"@en,
+        "Betalingsvansker"@nb,
+        "Betalingsvanskar"@nn ;
+    skos:related los:020027,
+        los:120018,
+        los:180004 ;
+    euvoc:status concept-status:CURRENT .
+
 los:020002 a skos:Concept ;
     xkos:inclusionNote "ungdomsråd, eldreråd, medvirkningsråd"@nb,
         "ungdomsråd, eldreråd, medverkningsråd"@nn ;
@@ -7830,6 +7891,20 @@ los:020002 a skos:Concept ;
     skos:prefLabel "Public participation"@en,
         "Medvirkning"@nb,
         "Medverknad"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:020006 a skos:Concept ;
+    skos:altLabel "Lov og rett"@nb,
+        "Lov og rett"@nn ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:020018,
+        los:020019,
+        los:020027,
+        los:020028 ;
+    skos:prefLabel "Justice and judiciary"@en,
+        "Justis og rettsvesen"@nb,
+        "Justis og rettsvesen"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:030004 a skos:Concept ;
@@ -9127,29 +9202,6 @@ los:100010 a skos:Concept ;
         "Digital tryggleik og beredskap"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120005 a skos:Concept ;
-    xkos:exclusionNote "Dette begrepet gjelder sosial hjelp knyttet til bolig."@nb,
-        "Dette begrepet gjeld sosial hjelp knytt til bustad."@nn ;
-    xkos:inclusionNote "kommunal bolig, midlertidig botilbud, bostøtte og boligsosial veiledning"@nb,
-        "kommunal bustad, mellombels butilbod, bustøtte og bustadsosial rettleiing"@nn ;
-    skos:altLabel "Boligsosial hjelp"@nb,
-        "Botilbud"@nb,
-        "Bustadsosial hjelp"@nn,
-        "Butilbod"@nn ;
-    skos:broader los:120001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120020,
-        los:120021,
-        los:120022,
-        los:120023,
-        los:120024,
-        los:120025,
-        los:120063 ;
-    skos:prefLabel "Housing-related social support"@en,
-        "Boligsosial støtte"@nb,
-        "Bustadsosial støtte"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120010 a skos:Concept ;
     xkos:inclusionNote "Økonomiske ytelser som følge av egen sykdom, skade eller funksjonsnedsettelse. Omfatter blant annet inntektssikring, støtte til ekstrautgifter, støtte ved behov for privat pleie og tilsyn, yrkesskadeytelser og menerstatning."@nb,
         "Økonomiske ytingar som følgje av eigen sjukdom, skade eller funksjonsnedsetjing. Omfattar mellom anna inntektssikring, støtte til ekstrautgifter, støtte ved behov for privat pleie og tilsyn, yrkesskadeytingar og meinerstatning."@nn ;
@@ -9274,6 +9326,30 @@ los:080003 a skos:Concept ;
     skos:prefLabel "Primary and lower secondary education"@en,
         "Grunnskoleopplæring"@nb,
         "Grunnskuleopplæring"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120005 a skos:Concept ;
+    xkos:exclusionNote "Dette begrepet gjelder sosial hjelp knyttet til bolig."@nb,
+        "Dette begrepet gjeld sosial hjelp knytt til bustad."@nn ;
+    xkos:inclusionNote "kommunal bolig, midlertidig botilbud, bostøtte og boligsosial veiledning"@nb,
+        "kommunal bustad, mellombels butilbod, bustøtte og bustadsosial rettleiing"@nn ;
+    skos:altLabel "Boligsosial hjelp"@nb,
+        "Botilbud"@nb,
+        "Bustadsosial hjelp"@nn,
+        "Butilbod"@nn ;
+    skos:broader los:120001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120020,
+        los:120021,
+        los:120022,
+        los:120023,
+        los:120024,
+        los:120025,
+        los:120063 ;
+    skos:prefLabel "Housing-related social support"@en,
+        "Boligsosial støtte"@nb,
+        "Bustadsosial støtte"@nn ;
+    skos:related los:020030 ;
     euvoc:status concept-status:CURRENT .
 
 los:150022 a skos:Concept ;
