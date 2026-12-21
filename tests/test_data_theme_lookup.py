@@ -286,6 +286,21 @@ class DataThemeLookupTest(unittest.TestCase):
                 self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
                 self.assertEqual(self.suggestions(code), set())
 
+    def test_municipal_fees_have_no_automatic_data_theme(self):
+        for code, parent in (("070055", "070004"), ("100057", "100027")):
+            with self.subTest(code=code):
+                topic = LOS[code]
+                self.assertEqual(set(self.graph.objects(topic, SKOS.broader)), {LOS[parent]})
+                self.assertIn((LOS["001"], SKOS.member, topic), self.graph)
+                self.assertFalse(list(self.graph.objects(topic, SKOS.broadMatch)))
+                self.assertEqual(self.suggestions(code), set())
+        # Waste collection is a sibling. Chimney sweeping is the fee's parent.
+        self.assertIn((LOS["070024"], SKOS.broader, LOS["070004"]), self.graph)
+        self.assertIn((LOS["070055"], SKOS.related, LOS["070024"]), self.graph)
+        self.assertIn((LOS["070024"], SKOS.related, LOS["070055"]), self.graph)
+        self.assertNotIn((LOS["100057"], SKOS.related, LOS["100027"]), self.graph)
+        self.assertNotIn((LOS["100027"], SKOS.related, LOS["100057"]), self.graph)
+
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)
         self.assertEqual(set(self.graph.objects(LOS["010015"], SKOS.broadMatch)), set())
