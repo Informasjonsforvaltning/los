@@ -1,6 +1,16 @@
 # Endringslogg
 
-## Endringer etter arbeidsutgave 4
+## Los 4.0 – arbeidsutgave 5 (4.0.0-rc.1.5), 2026-12-21
+
+Arbeidsutgave 5 omfatter hele Los med endringene til og med [#811](https://github.com/Informasjonsforvaltning/los/pull/811). Vokabularet har 812 temaer, hvorav 18 er hovedtemaer, og 10 samlinger. «Privatøkonomi» er nytt hovedtema. Siden arbeidsutgave 4 har 60 temaer kommet til og fire er avviklet. Av temaene som er videreført, har 11 fått nytt navn på bokmål og fem har byttet direkte overordnet tema.
+
+**Vurder tidligere merking på nytt.** Fire ID-er er avviklet. Følg rådene for den enkelte ressurs under [Økonomisk rådgivning og gjeld](#privatøkonomi), [Ytelser til enslig mor eller far](#ytelser-til-forsørgelse-av-barn-og-barnebidrag), [Ytelser ved arbeidsledighet](#arbeidsrettet-aktivitet-og-dagpenger) og [Pleiepenger](#pleie-og-omsorg).
+
+**Oppslag i EUs datatemaer.** [Oppslagstabellen](../data/los-data-theme.csv) gir nå forslag for 268 Los-temaer. Av disse har 61 en direkte kobling i Turtle og 207 får forslaget fra et overordnet tema. Hele transportgrenen gir nå `TRAN`. Se [#474](https://github.com/Informasjonsforvaltning/los/issues/474).
+
+[Arbeidssiden](../docs/index.md) viser hvilken utgave som er lastet inn i Skosmos.
+
+### Økonomiske ytelser og utdanningsstøtte
 
 - «Økonomiske ytelser og inntektssikring» beskriver nå hva ytelsene skal dekke. «Omfatter ikke» viser til «Økonomisk sosialhjelp» og «Boligsosial støtte». Den tidligere alternative betegnelsen er fjernet på begge målformer ([#792](https://github.com/Informasjonsforvaltning/los/issues/792)).
 - «Utdanningsstøtte», «Utdanningsstipend» og «Studielån» har fått tydeligere merknader på bokmål og nynorsk. Bruk begge undertemaene ved omgjøring av lån til stipend. «Utdanningsstøtte» har ikke lenger en alternativ betegnelse. «Utdanningsstipend» beholder «Studiestipend» og mister «Stipend» som alternativ betegnelse. «Studielån» får «Utdanningslån» ([#791](https://github.com/Informasjonsforvaltning/los/issues/791)).
