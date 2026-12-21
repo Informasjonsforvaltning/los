@@ -209,6 +209,17 @@ De to siste temaene i tabellen har gjensidig «Se også». Oppslagstabellen fore
 
 «Hjelpemidler» og de ni undertemaene får ingen automatiske forslag til EUs datatema. Utgiveren kan for eksempel velge `HEAL` for data om tilgang til hjelpemidler og `SOCI` for data om arbeidsdeltakelse etter type hjelpemiddel ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Pasientskade og pasient- og brukersikkerhet
+
+«Helse og omsorg» har fått to sidestilte temaer med gjensidig «Se også».
+
+- Bruk «Pasientskade» (`040099`) for skader og oppfølging av skader, også når ingen har søkt om erstatning. Temaet har også gjensidig «Se også» til «Pasientrettigheter» og «Menerstatning» ([#776](https://github.com/Informasjonsforvaltning/los/issues/776)).
+- Bruk «Pasient- og brukersikkerhet» (`040100`) for forebygging, risiko og læring av uønskede hendelser. «Pasientsikkerhet» og «Pasienttryggleik» er alternative betegnelser på henholdsvis bokmål og nynorsk ([#777](https://github.com/Informasjonsforvaltning/los/issues/777)).
+
+Merk statistikk over avverget feilmedisinering med «Pasient- og brukersikkerhet» og statistikk over skader ved feilmedisinering med «Pasientskade». Bruk begge temaene for en rapport som beskriver skadene og foreslår forebyggende tiltak.
+
+Begge temaene inngår direkte i «Stat», «Fylkeskommune» og «Kommune». Hvert tema har en egen kobling til `HEAL` med `skos:broadMatch` og er selv kilde til forslaget i oppslagstabellen ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
