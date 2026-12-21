@@ -924,35 +924,37 @@ los:040069 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040078 a skos:Concept ;
-    skos:altLabel "Co-payment"@en,
-        "Egenbetaling"@nb,
-        "Eigenbetaling"@nn ;
+    xkos:inclusionNote "Egenandeler for helsetjenester, legemidler og medisinsk forbruksmateriell, satser, registrering av egenandeler og fritak for egenandel."@nb,
+        "Eigendelar for helsetenester, legemiddel og medisinsk forbruksmateriell, satsar, registrering av eigendelar og fritak for eigendel."@nn ;
+    skos:altLabel "Co-payment"@en ;
     skos:broader los:040050 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "User fee"@en,
-        "Egenandel"@nb,
-        "Eigenandel"@nn ;
+    skos:prefLabel "User fees for healthcare services"@en,
+        "Egenandel for helsetjenester"@nb,
+        "Eigendel for helsetenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040079 a skos:Concept ;
+    xkos:inclusionNote "Egenandelstak, opptjening og utstedelse av frikort, kontroll av frikortstatus og tilbakebetaling av egenandeler over egenandelstaket."@nb,
+        "Eigendelstak, opptening og utferding av frikort, kontroll av frikortstatus og tilbakebetaling av eigendelar over eigendelstaket."@nn ;
     skos:altLabel "Frikort"@nb,
         "Frikort"@nn ;
     skos:broader los:040050 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Exemption card"@en,
+    skos:prefLabel "Exemption card for healthcare services"@en,
         "Frikort for helsetjenester"@nb,
         "Frikort for helsetenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040080 a skos:Concept ;
-    skos:altLabel "Health expense reimbursement"@en,
-        "Refusjon av helseutgifter"@nb,
-        "Refusjon av helseutgifter"@nn ;
+    xkos:inclusionNote "Pasienters rett til å få dekket utgifter til helsetjenester, legemidler og medisinsk utstyr, blant annet individuell refusjon for legemidler og refusjon etter behandling i utlandet."@nb,
+        "Retten pasientar har til å få dekt utgifter til helsetenester, legemiddel og medisinsk utstyr, mellom anna individuell refusjon for legemiddel og refusjon etter behandling i utlandet."@nn ;
+    skos:altLabel "Health expense reimbursement"@en ;
     skos:broader los:040050 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Reimbursement"@en,
-        "Refusjon"@nb,
-        "Refusjon"@nn ;
+    skos:prefLabel "Reimbursement of healthcare expenses"@en,
+        "Refusjon av helseutgifter"@nb,
+        "Refusjon av helseutgifter"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040081 a skos:Concept ;
@@ -4128,32 +4130,6 @@ los:040044 a skos:Concept ;
         "Velferdsteknologi"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040045 a skos:Concept ;
-    skos:broader los:040008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "User involvement"@en,
-        "Brukermedvirkning"@nb,
-        "Brukarmedverknad"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:040046 a skos:Concept ;
-    skos:broader los:040008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Consent"@en,
-        "Samtykke"@nb,
-        "Samtykke"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:040047 a skos:Concept ;
-    xkos:inclusionNote "vern av pasientens opplysninger, helsepersonells taushetsplikt og når opplysninger om pasienten kan deles, blant annet med pårørende"@nb,
-        "vern av opplysningane om pasienten, teieplikta til helsepersonell og når opplysningar om pasienten kan delast, mellom anna med pårørande"@nn ;
-    skos:broader los:040008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Confidentiality and privacy in healthcare"@en,
-        "Taushetsplikt og personvern i helsetjenesten"@nb,
-        "Teieplikt og personvern i helsetenesta"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040048 a skos:Concept ;
     xkos:exclusionNote "Journalsystemer og virksomhetens plikt til å føre journal."@nb,
         "Journalsystem og plikta verksemda har til å føre journal."@nn ;
@@ -6311,6 +6287,17 @@ los:040043 a skos:Concept ;
         "Pårørande"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040047 a skos:Concept ;
+    xkos:inclusionNote "vern av pasientens opplysninger, helsepersonells taushetsplikt og når opplysninger om pasienten kan deles, blant annet med pårørende"@nb,
+        "vern av opplysningane om pasienten, teieplikta til helsepersonell og når opplysningar om pasienten kan delast, mellom anna med pårørande"@nn ;
+    skos:broader los:040008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Confidentiality and privacy in healthcare"@en,
+        "Taushetsplikt og personvern i helsetjenesten"@nb,
+        "Teieplikt og personvern i helsetenesta"@nn ;
+    skos:related los:040046 ;
+    euvoc:status concept-status:CURRENT .
+
 los:040054 a skos:Concept ;
     xkos:inclusionNote "Tilgang til apotek og apotektjenester, drift av apotek, utlevering av legemidler og farmasøytisk veiledning i apotek."@nb,
         "Tilgang til apotek og apotektenester, drift av apotek, utlevering av legemiddel og farmasøytisk rettleiing i apotek."@nn ;
@@ -7311,6 +7298,18 @@ los:040039 a skos:Concept ;
         "Heimetenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040046 a skos:Concept ;
+    xkos:inclusionNote "Retten til å gi, nekte og trekke tilbake samtykke til helsehjelp, informert samtykke, beslutningskompetanse og hvem som kan samtykke på vegne av andre."@nb,
+        "Retten til å gi, nekte og trekkje tilbake samtykke til helsehjelp, informert samtykke, avgjerdskompetanse og kven som kan samtykkje på vegner av andre."@nn ;
+    skos:broader los:040008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Consent to healthcare"@en,
+        "Samtykke til helsehjelp"@nb,
+        "Samtykke til helsehjelp"@nn ;
+    skos:related los:040045,
+        los:040047 ;
+    euvoc:status concept-status:CURRENT .
+
 los:040051 a skos:Concept ;
     skos:broader los:040009 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -7906,20 +7905,6 @@ los:180007 a skos:Concept ;
         los:180004 ;
     euvoc:status concept-status:CURRENT .
 
-los:020002 a skos:Concept ;
-    xkos:inclusionNote "ungdomsråd, eldreråd, medvirkningsråd"@nb,
-        "ungdomsråd, eldreråd, medverkningsråd"@nn ;
-    skos:broader los:020001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:020007,
-        los:020008,
-        los:020009,
-        los:020010 ;
-    skos:prefLabel "Public participation"@en,
-        "Medvirkning"@nb,
-        "Medverknad"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:020006 a skos:Concept ;
     skos:altLabel "Lov og rett"@nb,
         "Lov og rett"@nn ;
@@ -8004,17 +7989,31 @@ los:040013 a skos:Concept ;
         "Behandling og rehabilitering"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040045 a skos:Concept ;
+    xkos:inclusionNote "Pasienters, brukeres og pårørendes medvirkning i utforming, gjennomføring og evaluering av helse- og omsorgstjenester på individ-, tjeneste- og systemnivå. Omfatter blant annet samvalg, brukerråd, brukerutvalg, brukerrepresentasjon og deltakelse i tjenesteutvikling og kvalitetsforbedring."@nb,
+        "Medverknad frå pasientar, brukarar og pårørande i utforming, gjennomføring og evaluering av helse- og omsorgstenester på individ-, teneste- og systemnivå. Omfattar mellom anna samval, brukarråd, brukarutval, brukarrepresentasjon og deltaking i tenesteutvikling og kvalitetsforbetring."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Patient and service user involvement"@en,
+        "Pasient- og brukermedvirkning"@nb,
+        "Pasient- og brukarmedverknad"@nn ;
+    skos:related los:020002,
+        los:040008,
+        los:040046 ;
+    euvoc:status concept-status:CURRENT .
+
 los:040050 a skos:Concept ;
-    xkos:exclusionNote "Omfatter ikke Brann- og eksplosjonsvern."@nb,
-        "Omfattar ikkje Brann- og eksplosjonsvern."@nn ;
+    xkos:inclusionNote "Pasienters utgifter til helsetjenester, legemidler og medisinsk utstyr, blant annet egenandeler, annen egenbetaling, frikort og refusjon av helseutgifter."@nb,
+        "Utgifter pasientar har til helsetenester, legemiddel og medisinsk utstyr, mellom anna eigendelar, anna eigenbetaling, frikort og refusjon av helseutgifter."@nn ;
     skos:broader los:040008 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:040078,
         los:040079,
         los:040080 ;
-    skos:prefLabel "Payment and reimbursement"@en,
-        "Betaling og refusjon"@nb,
-        "Betaling og refusjon"@nn ;
+    skos:prefLabel "Payment and reimbursement of healthcare expenses"@en,
+        "Betaling og refusjon av helseutgifter"@nb,
+        "Betaling og refusjon av helseutgifter"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050029 a skos:Concept ;
@@ -8381,6 +8380,22 @@ los:010007 a skos:Concept ;
         "Arbeidsmarknadstiltak"@nn ;
     skos:related los:120047,
         los:120048 ;
+    euvoc:status concept-status:CURRENT .
+
+los:020002 a skos:Concept ;
+    xkos:inclusionNote "Innbyggeres og organisasjoners muligheter til å påvirke offentlige beslutninger og politiske prioriteringer, blant annet gjennom høringer, folkemøter, innbyggerforslag, folkeavstemninger, ungdomsråd, eldreråd og andre medvirkningsråd."@nb,
+        "Høva innbyggjarar og organisasjonar har til å påverke offentlege avgjerder og politiske prioriteringar, mellom anna gjennom høyringar, folkemøte, innbyggjarforslag, folkerøystingar, ungdomsråd, eldreråd og andre medverknadsråd."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:020001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:020007,
+        los:020008,
+        los:020009,
+        los:020010 ;
+    skos:prefLabel "Democratic participation"@en,
+        "Demokratisk medvirkning"@nb,
+        "Demokratisk medverknad"@nn ;
+    skos:related los:040045 ;
     euvoc:status concept-status:CURRENT .
 
 los:020003 a skos:Concept ;
@@ -9110,10 +9125,10 @@ los:040007 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040008 a skos:Concept ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
     skos:broader los:040001 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040045,
-        los:040046,
+    skos:narrower los:040046,
         los:040047,
         los:040048,
         los:040049,
@@ -9121,6 +9136,7 @@ los:040008 a skos:Concept ;
     skos:prefLabel "Patient rights"@en,
         "Pasientrettigheter"@nb,
         "Pasientrettar"@nn ;
+    skos:related los:040045 ;
     euvoc:status concept-status:CURRENT .
 
 los:050003 a skos:Concept ;
@@ -9872,6 +9888,7 @@ los:040001 a skos:Concept ;
         los:040011,
         los:040012,
         los:040013,
+        los:040045,
         los:040054,
         los:040084,
         los:040090,

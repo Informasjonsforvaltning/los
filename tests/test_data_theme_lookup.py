@@ -29,7 +29,7 @@ class DataThemeLookupTest(unittest.TestCase):
     def test_direct_mappings(self):
         groups = {
             "GOVE": (
-                "020023", "020024", "020025", "020026",
+                "020002", "020023", "020024", "020025", "020026",
                 "050002", "050029", "050047", "110011", "110022", "110015",
             ),
             "SOCI": ("010003", "030003", "030017", "120002", "160004"),
@@ -40,7 +40,10 @@ class DataThemeLookupTest(unittest.TestCase):
             ),
             "ECON": ("090037", "110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),
-            "HEAL": ("040002", "040007", "040054", "040084", "040090", "040091", "040092"),
+            "HEAL": (
+                "040002", "040007", "040008", "040045", "040054",
+                "040084", "040090", "040091", "040092",
+            ),
         }
         for theme, codes in groups.items():
             for code in codes:
@@ -198,6 +201,31 @@ class DataThemeLookupTest(unittest.TestCase):
             with self.subTest(code=code):
                 self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
                 self.assertEqual(self.suggestions(code), set())
+
+    def test_participation_and_patient_rights_keep_separate_sources(self):
+        participation = LOS["040045"]
+        self.assertEqual(set(self.graph.objects(participation, SKOS.broader)), {LOS["040001"]})
+        for code in ("020002", "040008", "040046"):
+            self.assertIn((participation, SKOS.related, LOS[code]), self.graph)
+            self.assertIn((LOS[code], SKOS.related, participation), self.graph)
+
+        groups = (
+            ("020002", EU.GOVE, {"020007", "020008", "020009", "020010"}),
+            ("040008", EU.HEAL, {
+                "040046", "040047", "040048", "040049", "040050",
+                "040078", "040079", "040080",
+            }),
+            ("040045", EU.HEAL, set()),
+        )
+        for source, theme, descendants in groups:
+            with self.subTest(source=source):
+                expected = descendants | {source}
+                actual = [row["los_id"] for row in self.rows if row["kilde_los_id"] == source]
+                self.assertCountEqual(actual, expected)
+                for code in expected:
+                    self.assertEqual(self.suggestions(code), {(str(theme), source)})
+                for code in descendants:
+                    self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
 
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)

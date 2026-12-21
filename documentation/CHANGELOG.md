@@ -160,6 +160,24 @@ Grunnboksutskrift er flyttet fra «Omfatter» for «Tinglysing» til «Grunnbok�
 
 «Grunnbok» har gjensidig «Se også» til «Tinglysing» og «Matrikkel». «Eiendomsgrenser» har gjensidig «Se også» til «Deling og sammenslåing av eiendom» og «Oppmåling». Oppslagstabellen foreslår `JUST` for «Grunnbok». For «Deling og sammenslåing av eiendom» velger utgiveren datatema ut fra innholdet i datasettet ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Samtykke til helsehjelp, medvirkning og helseutgifter
+
+Eksisterende merking kan beholdes. Alle temaene beholder ID og samlingsmedlemskap.
+
+- «Samtykke» heter nå «Samtykke til helsehjelp» (`040046`). Bruk dette temaet for samtykke til behandling og «Taushetsplikt og personvern i helsetjenesten» (`040047`) for samtykke til å dele helseopplysninger. Temaene har gjensidig «Se også» ([#758](https://github.com/Informasjonsforvaltning/los/issues/758)).
+- «Brukermedvirkning» heter nå «Pasient- og brukermedvirkning» (`040045`) og ligger direkte under «Helse og omsorg». Temaet dekker både samvalg i egen behandling og medvirkning i utviklingen av tjenestene. **Uttrekk som bare følger hierarkiet under «Pasientrettigheter» omfatter ikke lenger `040045`.** Ta med dette temaet særskilt for å beholde samme dekning ([#759](https://github.com/Informasjonsforvaltning/los/issues/759)).
+- «Medvirkning» heter nå «Demokratisk medvirkning» (`020002`) og beholder sine fire undertemaer. Bruk dette temaet for eldrerådets mandat. Bruk begge medvirkningstemaene når en rapport beskriver hvordan eldrerådet både representerer brukerne i utviklingen av omsorgstjenestene og gir råd til kommunestyret.
+
+«Betaling og refusjon av helseutgifter» (`040050`) erstatter navnet «Betaling og refusjon». Temaet dekker også annen egenbetaling. De tre undertemaene har fått tydeligere merknader på begge målformer ([#760](https://github.com/Informasjonsforvaltning/los/issues/760)).
+
+| Ressurs | Los-tema | ID |
+| --- | --- | --- |
+| Datasett over registrerte egenandeler | Egenandel for helsetjenester | `040078` |
+| Tjeneste for å sjekke om frikort er utstedt | Frikort for helsetjenester | `040079` |
+| Søknad om refusjon etter behandling i utlandet | Refusjon av helseutgifter | `040080` |
+
+Oppslagstabellen foreslår `GOVE` for «Demokratisk medvirkning» og undertemaene. «Pasientrettigheter» og undertemaene får `HEAL`. «Pasient- og brukermedvirkning» har en egen direkte kobling til `HEAL`. «Se også» overfører ingen forslag mellom grenene ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
