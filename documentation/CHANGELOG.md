@@ -193,6 +193,22 @@ Oppslagstabellen foreslår `GOVE` for «Demokratisk medvirkning» og undertemaen
 
 De to siste temaene i tabellen har gjensidig «Se også». Oppslagstabellen foreslår `HEAL` direkte for «Fastlege». «Pasientreise» og begge undertemaene får `HEAL` via «Pasientrettigheter» ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### Hjelpemidler og bilstønad
+
+«Hjelpemidler» (`040010`) har fått tre nye undertemaer. «Ortopediske hjelpemidler» og «Bevegelseshjelpemidler» er sidestilt og har gjensidig «Se også». «Bevegelseshjelpemidler» beholder ID, betegnelser og medlemskap i «Alvorlig sykt barn» ([#763](https://github.com/Informasjonsforvaltning/los/issues/763)).
+
+| Ressurs | Los-tema | ID |
+| --- | --- | --- |
+| Søknad om benprotese eller informasjon om en støtteskinne for håndleddet | Ortopediske hjelpemidler | `040096` |
+| Produktoversikt over rullestoler og rullatorer eller veiledning om personløftere | Bevegelseshjelpemidler | `040056` |
+| Søknad om lån til kjøp av en spesialtilpasset kassebil | Stønad til kjøp av bil | `040097` |
+| Veiledning om montering av rullestolheis i egen bil | Tilpasning av bil ved funksjonsnedsettelse | `040098` |
+| Godkjenning av en ombygd bil | Kjøretøygodkjenning | `130068` |
+
+«Bilstønad» står i «Omfatter» på begge målformer for både kjøp og tilpasning. De to temaene har gjensidig «Se også». Merk en samlet oversikt over støtte til kjøp og tilpasning med begge temaene ([#764](https://github.com/Informasjonsforvaltning/los/issues/764)).
+
+«Hjelpemidler» og de ni undertemaene får ingen automatiske forslag til EUs datatema. Utgiveren kan for eksempel velge `HEAL` for data om tilgang til hjelpemidler og `SOCI` for data om arbeidsdeltakelse etter type hjelpemiddel ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
