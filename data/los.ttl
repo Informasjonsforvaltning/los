@@ -21,7 +21,8 @@ xkos:inclusionNote rdfs:label "Includes"@en,
         "Døme og presiseringar av kva omgrepet omfattar."@nn .
 
 los:001 a skos:Collection ;
-    skos:member los:020007,
+    skos:member los:010008,
+        los:020007,
         los:020008,
         los:020009,
         los:020012,
@@ -120,6 +121,7 @@ los:001 a skos:Collection ;
         los:120006,
         los:120020,
         los:120021,
+        los:120046,
         los:130025,
         los:130029,
         los:140011,
@@ -278,6 +280,8 @@ los:003 a skos:Collection ;
         los:120039,
         los:120040,
         los:120041,
+        los:120047,
+        los:120048,
         los:130008,
         los:130009,
         los:130013,
@@ -503,7 +507,6 @@ los:009 a skos:Collection ;
         los:080047,
         los:080055,
         los:120003,
-        los:120009,
         los:120010,
         los:120016,
         los:120017,
@@ -511,7 +514,10 @@ los:009 a skos:Collection ;
         los:120030,
         los:120031,
         los:120032,
-        los:120033 ;
+        los:120033,
+        los:120046,
+        los:120047,
+        los:120048 ;
     skos:prefLabel "Losing and finding a job"@en,
         "Miste og finne jobb"@nb,
         "Miste og finne jobb"@nn ;
@@ -3756,14 +3762,6 @@ los:010005 a skos:Concept ;
         "Arbeidsmiljø"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:010008 a skos:Concept ;
-    skos:broader los:010007 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Qualification programme"@en,
-        "Kvalifiseringsprogram"@nb,
-        "Kvalifiseringsprogram"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:010009 a skos:Concept ;
     xkos:inclusionNote "tilrettelegging i ordinært arbeid, tilpassede arbeidsoppgaver, varig tilrettelagt arbeid"@nb,
         "tilrettelegging i ordinært arbeid, tilpassa arbeidsoppgåver, varig tilrettelagt arbeid"@nn ;
@@ -3774,16 +3772,6 @@ los:010009 a skos:Concept ;
     skos:prefLabel "Workplace accommodation"@en,
         "Tilrettelegging i arbeidslivet"@nb,
         "Tilrettelegging i arbeidslivet"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:010012 a skos:Concept ;
-    xkos:inclusionNote "arbeidsledig, permittert, mistet jobben, delvis arbeidsledig, tilbake i arbeid"@nb,
-        "arbeidslaus, permittert, mista jobben, delvis arbeidslaus, tilbake i arbeid"@nn ;
-    skos:broader los:010001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Unemployment and temporary layoff"@en,
-        "Arbeidsledighet og permittering"@nb,
-        "Arbeidsløyse og permittering"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:010013 a skos:Concept ;
@@ -6208,6 +6196,17 @@ los:010010 a skos:Concept ;
         "Opphaldsløyve for arbeid"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:010012 a skos:Concept ;
+    xkos:inclusionNote "arbeidsledig, permittert, mistet jobben, delvis arbeidsledig, tilbake i arbeid"@nb,
+        "arbeidslaus, permittert, mista jobben, delvis arbeidslaus, tilbake i arbeid"@nn ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Unemployment and temporary layoff"@en,
+        "Arbeidsledighet og permittering"@nb,
+        "Arbeidsløyse og permittering"@nn ;
+    skos:related los:120030 ;
+    euvoc:status concept-status:CURRENT .
+
 los:010014 a skos:Concept ;
     xkos:inclusionNote "oppfølging for å komme i arbeid, jobbrettet veiledning, bistand til å skaffe eller beholde arbeid, oppfølging av arbeidssøker"@nb,
         "oppfølging for å kome i arbeid, jobbretta rettleiing, bistand til å skaffe eller behalde arbeid, oppfølging av arbeidssøkjar"@nn ;
@@ -6631,29 +6630,6 @@ los:120008 a skos:Concept ;
         "Ytingar til einsleg mor eller far"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120009 a skos:Concept ;
-    xkos:inclusionNote "dagpenger og andre økonomiske ytelser ved arbeidsledighet"@nb,
-        "dagpengar og andre økonomiske ytingar ved arbeidsløyse"@nn ;
-    skos:altLabel "Inntektssikring og utgiftsdekning ved arbeidsledighet"@nb,
-        "Inntektssikring og utgiftsdekking under arbeidsløyse"@nn ;
-    skos:broader los:120002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120030 ;
-    skos:prefLabel "Unemployment benefits"@en,
-        "Ytelser ved arbeidsledighet"@nb,
-        "Ytingar ved arbeidsløyse"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120030 a skos:Concept ;
-    xkos:inclusionNote "søknad, vilkår, meldekort, ventetid, beregning og utbetaling av dagpenger"@nb,
-        "søknad, vilkår, meldekort, ventetid, berekning og utbetaling av dagpengar"@nn ;
-    skos:broader los:120009 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Unemployment benefit"@en,
-        "Dagpenger"@nb,
-        "Dagpengar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120031 a skos:Concept ;
     xkos:inclusionNote "sykmelding, søknad, arbeidsgiverperiode, beregning, gradering og utbetaling av sykepenger"@nb,
         "sjukmelding, søknad, arbeidsgjevarperiode, berekning, gradering og utbetaling av sjukepengar"@nn ;
@@ -6980,14 +6956,17 @@ los:010006 a skos:Concept ;
         "Arbeidssøking"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:010007 a skos:Concept ;
-    skos:broader los:010001 ;
+los:010008 a skos:Concept ;
+    xkos:inclusionNote "Individuelt tilpasset program for å komme i arbeid, blant annet arbeidsrettede tiltak, opplæring, veiledning og individuell oppfølging."@nb,
+        "Individuelt tilpassa program for å kome i arbeid, mellom anna arbeidsretta tiltak, opplæring, rettleiing og individuell oppfølging."@nn ;
+    skos:altLabel "KVP"@nb,
+        "KVP"@nn ;
+    skos:broader los:010007 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:010008,
-        los:010014 ;
-    skos:prefLabel "Labour market measures"@en,
-        "Arbeidsmarkedstiltak"@nb,
-        "Arbeidsmarknadstiltak"@nn ;
+    skos:prefLabel "Qualification programme"@en,
+        "Kvalifiseringsprogram"@nb,
+        "Kvalifiseringsprogram"@nn ;
+    skos:related los:120046 ;
     euvoc:status concept-status:CURRENT .
 
 los:010011 a skos:Concept ;
@@ -7381,6 +7360,41 @@ los:120015 a skos:Concept ;
     skos:prefLabel "Student financial support"@en,
         "Utdanningsstøtte"@nb,
         "Utdanningsstøtte"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120030 a skos:Concept ;
+    xkos:inclusionNote "Delvis erstatning for tapt arbeidsinntekt ved arbeidsledighet eller permittering, blant annet dagpenger for fiskere og fangstfolk."@nb,
+        "Delvis erstatning for tapt arbeidsinntekt ved arbeidsløyse eller permittering, mellom anna dagpengar for fiskarar og fangstfolk."@nn ;
+    skos:broader los:120002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Unemployment benefit"@en,
+        "Dagpenger"@nb,
+        "Dagpengar"@nn ;
+    skos:related los:010012 ;
+    euvoc:status concept-status:CURRENT .
+
+los:120045 a skos:Concept ;
+    xkos:inclusionNote "Økonomiske ytelser til livsopphold og dekning av ekstrautgifter ved deltakelse i arbeidsrettede tiltak, kvalifiseringsprogram, utdanning og andre aktiviteter for å komme i eller beholde arbeid."@nb,
+        "Økonomiske ytingar til livsopphald og dekking av ekstrautgifter ved deltaking i arbeidsretta tiltak, kvalifiseringsprogram, utdanning og andre aktivitetar for å kome i eller halde på arbeid."@nn ;
+    skos:broader los:120002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120046,
+        los:120047,
+        los:120048 ;
+    skos:prefLabel "Benefits for work-oriented activities"@en,
+        "Ytelser ved arbeidsrettet aktivitet"@nb,
+        "Ytingar ved arbeidsretta aktivitet"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120046 a skos:Concept ;
+    xkos:inclusionNote "Økonomisk ytelse til deltakere i kvalifiseringsprogrammet, blant annet beregning, utbetaling og reduksjon ved fravær."@nb,
+        "Økonomisk yting til deltakarar i kvalifiseringsprogrammet, mellom anna utrekning, utbetaling og reduksjon ved fråvær."@nn ;
+    skos:broader los:120045 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Qualification benefit"@en,
+        "Kvalifiseringsstønad"@nb,
+        "Kvalifiseringsstønad"@nn ;
+    skos:related los:010008 ;
     euvoc:status concept-status:CURRENT .
 
 los:130013 a skos:Concept ;
@@ -7790,6 +7804,32 @@ los:120011 a skos:Concept ;
         "Ytingar ved sjukdom i familien"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:120047 a skos:Concept ;
+    xkos:inclusionNote "Støtte til dekning av ekstrautgifter ved arbeidsrettede tiltak, utredning, arbeidssøking og utdanning for å komme i eller beholde arbeid. Omfatter blant annet reise, flytting, bolig, overnatting, læremidler og pass av barn."@nb,
+        "Støtte til dekning av ekstrautgifter ved arbeidsretta tiltak, utgreiing, arbeidssøking og utdanning for å kome i eller halde på arbeid. Omfattar mellom anna reise, flytting, bustad, overnatting, læremiddel og pass av barn."@nn ;
+    skos:altLabel "Tilleggsstønader"@nb,
+        "Tilleggsstønader"@nn ;
+    skos:broader los:120045 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Supplemental benefits for work-oriented activities"@en,
+        "Tilleggsstønader ved arbeidsrettet aktivitet"@nb,
+        "Tilleggsstønader ved arbeidsretta aktivitet"@nn ;
+    skos:related los:010007,
+        los:120048 ;
+    euvoc:status concept-status:CURRENT .
+
+los:120048 a skos:Concept ;
+    xkos:inclusionNote "Økonomisk ytelse til livsopphold ved deltakelse i arbeidsmarkedstiltak, blant annet søknad, meldekort, barnetillegg, beregning og utbetaling."@nb,
+        "Økonomisk yting til livsopphald ved deltaking i arbeidsmarknadstiltak, mellom anna søknad, meldekort, barnetillegg, utrekning og utbetaling."@nn ;
+    skos:broader los:120045 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Employment scheme benefits"@en,
+        "Tiltakspenger"@nb,
+        "Tiltakspengar"@nn ;
+    skos:related los:010007,
+        los:120047 ;
+    euvoc:status concept-status:CURRENT .
+
 los:130031 a skos:Concept ;
     xkos:inclusionNote "transport av varer, frakt, logistikk, tillatelse for godstransport og terminalhåndtering"@nb,
         "transport av varer, frakt, logistikk, løyve for godstransport og terminalhandtering"@nn ;
@@ -7879,6 +7919,18 @@ los:150034 a skos:Concept ;
     skos:prefLabel "Electricity grid"@en,
         "Elektrisitetsnett"@nb,
         "Elektrisitetsnett"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:010007 a skos:Concept ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:010008,
+        los:010014 ;
+    skos:prefLabel "Labour market measures"@en,
+        "Arbeidsmarkedstiltak"@nb,
+        "Arbeidsmarknadstiltak"@nn ;
+    skos:related los:120047,
+        los:120048 ;
     euvoc:status concept-status:CURRENT .
 
 los:020003 a skos:Concept ;
@@ -8782,27 +8834,6 @@ los:080003 a skos:Concept ;
         "Grunnskuleopplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120002 a skos:Concept ;
-    xkos:exclusionNote "Økonomisk sosialhjelp til livsopphold og akutt økonomisk hjelp hører under «Økonomisk sosialhjelp». Bostøtte hører under «Boligsosial støtte»."@nb,
-        "Økonomisk sosialhjelp til livsopphald og akutt økonomisk hjelp høyrer under «Økonomisk sosialhjelp». Bustøtte høyrer under «Bustadsosial støtte»."@nn ;
-    xkos:inclusionNote "Trygdeytelser, pensjoner og andre økonomiske ytelser som skal sikre inntekt, bidra til forsørgelse av barn eller dekke ekstrautgifter i bestemte livssituasjoner. Omfatter også menerstatning og støtte til utdanning i form av stipend og lån."@nb,
-        "Trygdeytingar, pensjonar og andre økonomiske ytingar som skal sikre inntekt, bidra til å forsørgje barn eller dekkje ekstrautgifter i bestemte livssituasjonar. Omfattar òg meinerstatning og støtte til utdanning i form av stipend og lån."@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
-    skos:broader los:120001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120008,
-        los:120009,
-        los:120010,
-        los:120011,
-        los:120012,
-        los:120013,
-        los:120014,
-        los:120015 ;
-    skos:prefLabel "Financial benefits and income security"@en,
-        "Økonomiske ytelser og inntektssikring"@nb,
-        "Økonomiske ytingar og inntektssikring"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:150022 a skos:Concept ;
     xkos:exclusionNote "Infrastruktur som primært håndterer overvann, hører til Overvannsinfrastruktur."@nb,
         "Infrastruktur som primært handterer overvatn, høyrer til Overvassinfrastruktur."@nn ;
@@ -8840,6 +8871,28 @@ los:080012 a skos:Concept ;
     skos:prefLabel "School environment and pupil welfare"@en,
         "Skolemiljø og elevvelferd"@nb,
         "Skulemiljø og elevvelferd"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120002 a skos:Concept ;
+    xkos:exclusionNote "Økonomisk sosialhjelp til livsopphold og akutt økonomisk hjelp hører under «Økonomisk sosialhjelp». Bostøtte hører under «Boligsosial støtte»."@nb,
+        "Økonomisk sosialhjelp til livsopphald og akutt økonomisk hjelp høyrer under «Økonomisk sosialhjelp». Bustøtte høyrer under «Bustadsosial støtte»."@nn ;
+    xkos:inclusionNote "Trygdeytelser, pensjoner og andre økonomiske ytelser som skal sikre inntekt, bidra til forsørgelse av barn eller dekke ekstrautgifter i bestemte livssituasjoner. Omfatter også menerstatning og støtte til utdanning i form av stipend og lån."@nb,
+        "Trygdeytingar, pensjonar og andre økonomiske ytingar som skal sikre inntekt, bidra til å forsørgje barn eller dekkje ekstrautgifter i bestemte livssituasjonar. Omfattar òg meinerstatning og støtte til utdanning i form av stipend og lån."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
+    skos:broader los:120001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120008,
+        los:120010,
+        los:120011,
+        los:120012,
+        los:120013,
+        los:120014,
+        los:120015,
+        los:120030,
+        los:120045 ;
+    skos:prefLabel "Financial benefits and income security"@en,
+        "Økonomiske ytelser og inntektssikring"@nb,
+        "Økonomiske ytingar og inntektssikring"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130003 a skos:Concept ;

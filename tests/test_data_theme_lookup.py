@@ -87,6 +87,20 @@ class DataThemeLookupTest(unittest.TestCase):
         self.assertCountEqual(actual, expected)
         self.assertNotIn((str(EU.SOCI), "120002"), self.suggestions("010013"))  # Arbeidsevne
 
+    def test_work_topics_do_not_inherit_soci_from_related_benefits(self):
+        pairs = (
+            ("010008", "120046"),  # Kvalifiseringsprogram og kvalifiseringsstønad
+            ("010007", "120047"),  # Arbeidsmarkedstiltak og tilleggsstønader
+            ("010007", "120048"),  # Arbeidsmarkedstiltak og tiltakspenger
+            ("010012", "120030"),  # Arbeidsledighet og permittering og dagpenger
+        )
+        for work, benefit in pairs:
+            with self.subTest(work=work, benefit=benefit):
+                self.assertIn((LOS[work], SKOS.related, LOS[benefit]), self.graph)
+                self.assertIn((LOS[benefit], SKOS.related, LOS[work]), self.graph)
+                self.assertEqual(self.suggestions(benefit), {(str(EU.SOCI), "120002")})
+                self.assertNotIn((str(EU.SOCI), "120002"), self.suggestions(work))
+
     def test_individual_plan_has_no_fixed_data_theme(self):
         self.assertIn((LOS["050036"], SKOS.broader, LOS["050001"]), self.graph)
         self.assertEqual(self.suggestions("050036"), set())
