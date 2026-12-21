@@ -86,6 +86,16 @@ class DataThemeLookupTest(unittest.TestCase):
         ]
         self.assertCountEqual(actual, expected)
 
+    def test_pension_and_supplementary_benefits_share_a_source_across_branches(self):
+        for code, parent in (
+            ("120060", "120014"),  # Avtalefestet pensjon
+            ("120061", "120014"),  # Supplerende stønad til eldre med kort botid
+            ("120062", "120010"),  # Supplerende stønad til uføre flyktninger
+        ):
+            with self.subTest(code=code):
+                self.assertEqual(set(self.graph.objects(LOS[code], SKOS.broader)), {LOS[parent]})
+                self.assertEqual(self.suggestions(code), {(str(EU.SOCI), "120002")})
+
     def test_related_topics_do_not_inherit_soci_from_benefits(self):
         source = (str(EU.SOCI), "120002")
         pairs = (
