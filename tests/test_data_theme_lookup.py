@@ -40,6 +40,7 @@ class DataThemeLookupTest(unittest.TestCase):
             ),
             "ECON": ("090037", "110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),
+            "TRAN": ("090036", "130001"),
             "HEAL": (
                 "040002", "040007", "040008", "040045", "040054",
                 "040084", "040090", "040091", "040092", "040093",
@@ -66,6 +67,24 @@ class DataThemeLookupTest(unittest.TestCase):
                 with self.subTest(code=code):
                     self.assertEqual(self.suggestions(code), {(str(EU[theme]), source)})
                     self.assertNotIn((LOS[code], SKOS.broadMatch, EU[theme]), self.graph)
+
+    def test_transport_suggestions_follow_the_hierarchy(self):
+        source = "130001"
+        parent = LOS[source]
+        branch = set(self.graph.transitive_subjects(SKOS.broader, parent))
+        self.assertIn(LOS["130065"], branch)  # Ruteplanlegging for bil
+        self.assertIn(LOS["150004"], branch)  # Vegnett has an ID from Infrastruktur.
+        for topic in branch - {parent}:
+            self.assertNotIn((topic, SKOS.broadMatch, EU.TRAN), self.graph)
+        rows = [
+            (LOS[row["los_id"]], row["data_theme_uri"], row["kilde_los_id"])
+            for row in self.rows if LOS[row["los_id"]] in branch or row["kilde_los_id"] == source
+        ]
+        self.assertCountEqual(rows, [(topic, str(EU.TRAN), source) for topic in branch])
+
+        # The link from Fiskefartøy must not transfer TRAN to Fiskeri og havbruk.
+        self.assertIn((LOS["130042"], SKOS.related, LOS["140016"]), self.graph)
+        self.assertEqual(self.suggestions("140016"), {(str(EU.AGRI), "140011")})
 
     def test_estate_topics_share_one_direct_just_mapping(self):
         source = "050008"
