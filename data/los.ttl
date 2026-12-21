@@ -4153,17 +4153,6 @@ los:040055 a skos:Concept ;
         "Teknologiske hjelpemiddel"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040056 a skos:Concept ;
-    skos:altLabel "Mobility assistive products"@en,
-        "Forflytningshjelpemidler"@nb,
-        "Forflyttingshjelpemiddel"@nn ;
-    skos:broader los:040010 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Mobility aids"@en,
-        "Bevegelseshjelpemidler"@nb,
-        "Rørslehjelpemiddel"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:040057 a skos:Concept ;
     skos:broader los:040010 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -4349,6 +4338,39 @@ los:040095 a skos:Concept ;
         "Reisestøtte til pasienter og ledsagere"@nb,
         "Reisestøtte til pasientar og følgjepersonar"@nn ;
     skos:related los:040080 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040096 a skos:Concept ;
+    xkos:inclusionNote "Arm- og benproteser, ortoser, støtteskinner, korsetter, fotsenger, ortopedisk fottøy og ortopediske aktivitetshjelpemidler."@nb,
+        "Arm- og beinprotesar, ortosar, støtteskinner, korsett, fotsenger, ortopedisk fottøy og ortopediske aktivitetshjelpemiddel."@nn ;
+    skos:broader los:040010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Orthopaedic aids"@en,
+        "Ortopediske hjelpemidler"@nb,
+        "Ortopediske hjelpemiddel"@nn ;
+    skos:related los:040056 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040097 a skos:Concept ;
+    xkos:inclusionNote "Bilstønad i form av tilskudd og lån til kjøp av bil ved nedsatt funksjonsevne, blant annet bil til arbeid og utdanning og spesialtilpasset kassebil."@nb,
+        "Bilstønad i form av tilskot og lån til kjøp av bil ved nedsett funksjonsevne, mellom anna bil til arbeid og utdanning og spesialtilpassa kassebil."@nn ;
+    skos:broader los:040010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Financial support for buying a car"@en,
+        "Stønad til kjøp av bil"@nb,
+        "Stønad til kjøp av bil"@nn ;
+    skos:related los:040098 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040098 a skos:Concept ;
+    xkos:inclusionNote "Tilpasning av bil til førerens eller passasjerens behov, blant annet rullestolheis, rampe, håndbetjent gass og brems, spesialstyring og tilpasning av sitteplass. Bilstønad til spesialutstyr og ombygging inngår også."@nb,
+        "Tilpassing av bil til behova til føraren eller passasjeren, mellom anna rullestolheis, rampe, handstyrt gass og brems, spesialstyring og tilpassing av sitjeplass. Bilstønad til spesialutstyr og ombygging inngår òg."@nn ;
+    skos:broader los:040010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Car adaptations for people with disabilities"@en,
+        "Tilpasning av bil ved funksjonsnedsettelse"@nb,
+        "Tilpassing av bil ved funksjonsnedsetjing"@nn ;
+    skos:related los:040097 ;
     euvoc:status concept-status:CURRENT .
 
 los:050015 a skos:Concept ;
@@ -6309,6 +6331,20 @@ los:040054 a skos:Concept ;
         "Apotek"@nb,
         "Apotek"@nn ;
     skos:related los:040009 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040056 a skos:Concept ;
+    xkos:inclusionNote "Hjelpemidler til gange, mobilitet og forflytning, blant annet rullestoler, rullatorer og personløftere."@nb,
+        "Hjelpemiddel til gange, mobilitet og forflytting, mellom anna rullestolar, rullatorar og personløftarar."@nn ;
+    skos:altLabel "Mobility assistive products"@en,
+        "Forflytningshjelpemidler"@nb,
+        "Forflyttingshjelpemiddel"@nn ;
+    skos:broader los:040010 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Mobility aids"@en,
+        "Bevegelseshjelpemidler"@nb,
+        "Rørslehjelpemiddel"@nn ;
+    skos:related los:040096 ;
     euvoc:status concept-status:CURRENT .
 
 los:040062 a skos:Concept ;
@@ -8988,20 +9024,6 @@ los:040004 a skos:Concept ;
         "Psykisk helse"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:040010 a skos:Concept ;
-    skos:broader los:040001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040055,
-        los:040056,
-        los:040057,
-        los:040058,
-        los:040059,
-        los:040083 ;
-    skos:prefLabel "Assistive products"@en,
-        "Hjelpemidler"@nb,
-        "Hjelpemiddel"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:060015 a skos:Concept ;
     xkos:inclusionNote "kulturprogram, kulturkalender, arrangementskalender, billett, påmelding"@nb,
         "kulturprogram, kulturkalender, arrangementskalender, billett, påmelding"@nn ;
@@ -9473,6 +9495,23 @@ los:010001 a skos:Concept ;
         "Arbeid"@nb,
         "Arbeid"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:040010 a skos:Concept ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040055,
+        los:040056,
+        los:040057,
+        los:040058,
+        los:040059,
+        los:040083,
+        los:040096,
+        los:040097,
+        los:040098 ;
+    skos:prefLabel "Assistive products"@en,
+        "Hjelpemidler"@nb,
+        "Hjelpemiddel"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080012 a skos:Concept ;

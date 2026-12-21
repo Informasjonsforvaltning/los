@@ -240,6 +240,20 @@ class DataThemeLookupTest(unittest.TestCase):
             self.assertIn((left, SKOS.related, right), self.graph)
             self.assertIn((right, SKOS.related, left), self.graph)
 
+    def test_assistive_products_have_no_direct_or_inherited_data_theme(self):
+        # Issues 763 and 764 leave the choice of EU theme to the dataset publisher.
+        parent = LOS["040010"]
+        children = {
+            "040055", "040056", "040057", "040058", "040059", "040083",
+            "040096", "040097", "040098",
+        }
+        self.assertEqual(set(self.graph.objects(parent, SKOS.broader)), {LOS["040001"]})
+        self.assertEqual(set(self.graph.objects(parent, SKOS.narrower)), {LOS[c] for c in children})
+        for code in children | {"040010"}:
+            with self.subTest(code=code):
+                self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
+                self.assertEqual(self.suggestions(code), set())
+
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)
         self.assertEqual(set(self.graph.objects(LOS["010015"], SKOS.broadMatch)), set())
