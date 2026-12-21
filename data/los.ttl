@@ -116,9 +116,9 @@ los:001 a skos:Collection ;
         los:100052,
         los:110004,
         los:120003,
-        los:120004,
         los:120005,
         los:120006,
+        los:120018,
         los:120020,
         los:120021,
         los:120046,
@@ -278,6 +278,7 @@ los:003 a skos:Collection ;
         los:120013,
         los:120014,
         los:120015,
+        los:120019,
         los:120030,
         los:120031,
         los:120032,
@@ -1074,19 +1075,6 @@ los:050032 a skos:Concept ;
     skos:prefLabel "Confirmation of parental responsibility"@en,
         "Bekreftelse på foreldreansvar"@nb,
         "Stadfesting på foreldreansvar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:050035 a skos:Concept ;
-    xkos:inclusionNote "vern av personopplysninger, rettigheter ved behandling og virksomheters ansvar, blant annet informasjon om brudd på personopplysningssikkerheten"@nb,
-        "vern av personopplysningar, rettar ved behandling og ansvaret verksemdene har, mellom anna informasjon om brot på personopplysningstryggleiken"@nn ;
-    skos:altLabel "Personvern"@nb,
-        "Personvern"@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
-    skos:broader los:050001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Data protection and processing of personal data"@en,
-        "Personvern og behandling av personopplysninger"@nb,
-        "Personvern og behandling av personopplysningar"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050036 a skos:Concept ;
@@ -2764,16 +2752,6 @@ los:120007 a skos:Concept ;
         "Likestilling og diskriminering"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120019 a skos:Concept ;
-    xkos:inclusionNote "søknad om gjeldsordning, frivillig gjeldsordning, tvungen gjeldsordning og endring av gjeldsordning"@nb,
-        "søknad om gjeldsordning, frivillig gjeldsordning, tvungen gjeldsordning og endring av gjeldsordning"@nn ;
-    skos:broader los:120004 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Debt settlement"@en,
-        "Gjeldsordning"@nb,
-        "Gjeldsordning"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120023 a skos:Concept ;
     xkos:exclusionNote "Kommunal bolig og midlertidig botilbud gjelder selve boligtilbudet, ikke økonomisk støtte til boutgifter."@nb,
         "Kommunal bustad og mellombels butilbod gjeld sjølve bustadtilbodet, ikkje økonomisk støtte til buutgifter."@nn ;
@@ -3795,6 +3773,31 @@ los:170001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
+los:180006 a skos:Concept ;
+    xkos:inclusionNote "Forsikringsavtaler, forsikringsvilkår, forsikringspremier, forsikringsdekning, skademeldinger og forsikringsoppgjør for privatpersoner. Omfatter blant annet personforsikring, innboforsikring, reiseforsikring og kjøretøyforsikring."@nb,
+        "Forsikringsavtalar, forsikringsvilkår, forsikringspremiar, forsikringsdekning, skademeldingar og forsikringsoppgjer for privatpersonar. Omfattar mellom anna personforsikring, innbuforsikring, reiseforsikring og køyretøyforsikring."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Insurance"@en,
+        "Forsikring"@nb,
+        "Forsikring"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:180008 a skos:Concept ;
+    xkos:inclusionNote "Opprettelse og oppheving av frivillig sperre mot utlevering av kredittopplysninger om en privatperson, blant annet for å forebygge økonomisk misbruk ved identitetstyveri."@nb,
+        "Oppretting og oppheving av frivillig sperre mot utlevering av kredittopplysningar om ein privatperson, mellom anna for å førebyggje økonomisk misbruk ved identitetstjuveri."@nn ;
+    skos:altLabel "Frivillig kredittsperre"@nb,
+        "Sperre mot utlevering av kredittopplysninger"@nb,
+        "Frivillig kredittsperre"@nn,
+        "Sperre mot utlevering av kredittopplysningar"@nn ;
+    skos:broader los:180004 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Credit freeze"@en,
+        "Kredittsperre"@nb,
+        "Kredittsperre"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:010003 a skos:Concept ;
     xkos:inclusionNote "Lønn, feriepenger og annen godtgjørelse for eget arbeid, blant annet provisjon og honorar for frilansoppdrag som utbetales som lønn."@nb,
         "Løn, feriepengar og anna godtgjersle for eige arbeid, mellom anna provisjon og honorar for frilansoppdrag som oppdragsgjevaren betaler ut som løn."@nn ;
@@ -4481,6 +4484,20 @@ los:050034 a skos:Concept ;
     skos:prefLabel "Certificate of probate"@en,
         "Skifteattest"@nb,
         "Skifteattest"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050035 a skos:Concept ;
+    xkos:inclusionNote "vern av personopplysninger, rettigheter ved behandling og virksomheters ansvar, blant annet informasjon om brudd på personopplysningssikkerheten"@nb,
+        "vern av personopplysningar, rettar ved behandling og ansvaret verksemdene har, mellom anna informasjon om brot på personopplysningstryggleiken"@nn ;
+    skos:altLabel "Personvern"@nb,
+        "Personvern"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Data protection and processing of personal data"@en,
+        "Personvern og behandling av personopplysninger"@nb,
+        "Personvern og behandling av personopplysningar"@nn ;
+    skos:related los:180004 ;
     euvoc:status concept-status:CURRENT .
 
 los:060010 a skos:Concept ;
@@ -5220,18 +5237,6 @@ los:090030 a skos:Concept ;
         "Kart"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090037 a skos:Concept ;
-    xkos:inclusionNote "Boliglån, egenkapital, finansiering av kjøp, bygging og utbedring av bolig, refinansiering av boliglån, renter og lånevilkår."@nb,
-        "Bustadlån, eigenkapital, finansiering av kjøp, bygging og utbetring av bustad, refinansiering av bustadlån, renter og lånevilkår."@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
-    skos:broader los:090002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Housing finance"@en,
-        "Boligfinansiering"@nb,
-        "Bustadfinansiering"@nn ;
-    skos:related los:120063 ;
-    euvoc:status concept-status:CURRENT .
-
 los:100013 a skos:Concept ;
     xkos:inclusionNote "Helhetlig ROS, risikoanalyse, sårbarhetsanalyse, scenarioer, risikovurdering og farekartlegging som inngår i en risiko- og sårbarhetsanalyse."@nb,
         "Heilskapleg ROS, risikoanalyse, sårbarheitsanalyse, scenario, risikovurdering og farekartlegging som inngår i ein risiko- og sårbarheitsanalyse."@nn ;
@@ -5431,16 +5436,6 @@ los:120017 a skos:Concept ;
     skos:prefLabel "Emergency financial assistance"@en,
         "Akutt økonomisk hjelp"@nb,
         "Akutt økonomisk hjelp"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120018 a skos:Concept ;
-    xkos:inclusionNote "budsjett, betalingsproblemer, ubetalte regninger, gjeldsoversikt, kreditorer og nedbetalingsavtale"@nb,
-        "budsjett, betalingsproblem, ubetalte rekningar, gjeldsoversikt, kreditorar og nedbetalingsavtale"@nn ;
-    skos:broader los:120004 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Financial and debt counselling"@en,
-        "Økonomisk rådgivning og gjeldsrådgivning"@nb,
-        "Økonomisk rådgiving og gjeldsrådgiving"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:120020 a skos:Concept ;
@@ -6120,6 +6115,18 @@ los:150071 a skos:Concept ;
         "Reinseanlegg for overvatn"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:180005 a skos:Concept ;
+    xkos:inclusionNote "Sparing og plassering av private midler, blant annet banksparing, boligsparing for ungdom, aksjer, verdipapirfond, individuell pensjonssparing, avkastning, risiko og kostnader."@nb,
+        "Sparing og plassering av private midlar, mellom anna banksparing, bustadsparing for ungdom, aksjar, verdipapirfond, individuell pensjonssparing, avkastning, risiko og kostnader."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Saving and investing"@en,
+        "Sparing og investering"@nb,
+        "Sparing og investering"@nn ;
+    skos:related los:180002 ;
+    euvoc:status concept-status:CURRENT .
+
 los:010002 a skos:Concept ;
     xkos:inclusionNote "arbeidsavtale, arbeidsgiver, arbeidstaker, frilanser, fagorganisering, ansettelse, oppsigelse"@nb,
         "arbeidsavtale, arbeidsgivar, arbeidstakar, frilansar, fagorganisering, tilsetjing, oppseiing"@nn ;
@@ -6589,6 +6596,19 @@ los:090031 a skos:Concept ;
         "Oppmåling"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:090037 a skos:Concept ;
+    xkos:inclusionNote "Boliglån, egenkapital, finansiering av kjøp, bygging og utbedring av bolig, refinansiering av boliglån, renter og lånevilkår."@nb,
+        "Bustadlån, eigenkapital, finansiering av kjøp, bygging og utbetring av bustad, refinansiering av bustadlån, renter og lånevilkår."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    skos:broader los:090002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Housing finance"@en,
+        "Boligfinansiering"@nb,
+        "Bustadfinansiering"@nn ;
+    skos:related los:120063,
+        los:180003 ;
+    euvoc:status concept-status:CURRENT .
+
 los:110009 a skos:Concept ;
     xkos:inclusionNote "Hvordan arbeidsinntekt, næringsinntekt, pensjonsinntekt, kapitalinntekt, formue, gjeld og fradrag inngår i skattegrunnlaget."@nb,
         "Korleis arbeidsinntekt, næringsinntekt, pensjonsinntekt, kapitalinntekt, formue, gjeld og frådrag inngår i skattegrunnlaget."@nn ;
@@ -6634,6 +6654,17 @@ los:110023 a skos:Concept ;
     skos:prefLabel "Tax settlement"@en,
         "Skatteoppgjør"@nb,
         "Skatteoppgjer"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120019 a skos:Concept ;
+    xkos:inclusionNote "Søknad om gjeldsordning, åpning av gjeldsforhandlinger, frivillig og tvungen gjeldsordning, gjennomføring, endring og opphør av gjeldsordning."@nb,
+        "Søknad om gjeldsordning, opning av gjeldsforhandlingar, frivillig og tvungen gjeldsordning, gjennomføring, endring og opphøyr av gjeldsordning."@nn ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Debt settlement"@en,
+        "Gjeldsordning"@nb,
+        "Gjeldsordning"@nn ;
+    skos:related los:120018 ;
     euvoc:status concept-status:CURRENT .
 
 los:120021 a skos:Concept ;
@@ -7078,6 +7109,33 @@ los:160001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
+los:180002 a skos:Concept ;
+    xkos:inclusionNote "Opprettelse, bruk og avslutning av bankkonto, disposisjonsrett, bankkort, nettbank, betaling av regninger, pengeoverføringer og faste betalingsavtaler."@nb,
+        "Oppretting, bruk og avslutning av bankkonto, disposisjonsrett, bankkort, nettbank, betaling av rekningar, pengeoverføringar og faste betalingsavtalar."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Bank accounts and payments"@en,
+        "Bankkonto og betaling"@nb,
+        "Bankkonto og betaling"@nn ;
+    skos:related los:050029,
+        los:180005 ;
+    euvoc:status concept-status:CURRENT .
+
+los:180007 a skos:Concept ;
+    xkos:inclusionNote "Vansker med å betale regninger, renter og avdrag, misligholdt gjeld, gjeldsproblemer og registrering og sletting av betalingsanmerkninger."@nb,
+        "Vanskar med å betale rekningar, renter og avdrag, misleghalden gjeld, gjeldsproblem og registrering og sletting av betalingsmerknader."@nn ;
+    skos:altLabel "Betalingsproblemer"@nb,
+        "Betalingsproblem"@nn ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Payment difficulties"@en,
+        "Betalingsvansker"@nb,
+        "Betalingsvanskar"@nn ;
+    skos:related los:120018,
+        los:180004 ;
+    euvoc:status concept-status:CURRENT .
+
 los:010006 a skos:Concept ;
     xkos:inclusionNote "CV, jobbsøknad, søknadsbrev, jobbintervju"@nb,
         "CV, jobbsøknad, søknadsbrev, jobbintervju"@nn ;
@@ -7285,20 +7343,6 @@ los:050018 a skos:Concept ;
         "Elektronisk identifikasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050029 a skos:Concept ;
-    xkos:inclusionNote "Registrering og endring av bankkonto for utbetalinger fra offentlige virksomheter til personer, dødsbo og virksomheter. Omfatter også opplysninger om utenlandsk konto, som IBAN og BIC/SWIFT, når utbetaleren trenger dem."@nb,
-        "Registrering og endring av bankkonto for utbetalingar frå offentlege verksemder til personar, dødsbu og verksemder. Omfattar òg opplysningar om utanlandsk konto, som IBAN og BIC/SWIFT, når utbetalaren treng dei."@nn ;
-    skos:altLabel "Account number"@en,
-        "Kontonummer"@nb,
-        "Kontonummer"@nn ;
-    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
-    skos:broader los:050001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Bank account for payments from public authorities"@en,
-        "Konto for offentlige utbetalinger"@nb,
-        "Konto for offentlege utbetalingar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:050048 a skos:Concept ;
     xkos:exclusionNote "Registrering av postadresse og bostedsadresse i Folkeregisteret."@nb,
         "Registrering av postadresse og bustadadresse i Folkeregisteret."@nn ;
@@ -7504,18 +7548,6 @@ los:110022 a skos:Concept ;
     skos:prefLabel "Tax return for wealth and income tax"@en,
         "Skattemelding for formues- og inntektsskatt"@nb,
         "Skattemelding for formues- og inntektsskatt"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120004 a skos:Concept ;
-    xkos:inclusionNote "budsjett, betalingsproblemer, gjeldsoversikt, kreditorer, nedbetalingsavtale og gjeldsordning"@nb,
-        "budsjett, betalingsproblem, gjeldsoversikt, kreditorar, nedbetalingsavtale og gjeldsordning"@nn ;
-    skos:broader los:120001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120018,
-        los:120019 ;
-    skos:prefLabel "Financial counselling and debt"@en,
-        "Økonomisk rådgivning og gjeld"@nb,
-        "Økonomisk rådgiving og gjeld"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:120015 a skos:Concept ;
@@ -7772,6 +7804,20 @@ los:160004 a skos:Concept ;
         los:120006 ;
     euvoc:status concept-status:CURRENT .
 
+los:180003 a skos:Concept ;
+    xkos:inclusionNote "Låneavtaler, kredittavtaler, forbrukslån, billån, kredittkort, renter, lånevilkår, nedbetaling og refinansiering for privatpersoner."@nb,
+        "Låneavtalar, kredittavtalar, forbrukslån, billån, kredittkort, renter, lånevilkår, nedbetaling og refinansiering for privatpersonar."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Loans and credit"@en,
+        "Lån og kreditt"@nb,
+        "Lån og kreditt"@nn ;
+    skos:related los:090037,
+        los:120018,
+        los:180004 ;
+    euvoc:status concept-status:CURRENT .
+
 los:020002 a skos:Concept ;
     xkos:inclusionNote "ungdomsråd, eldreråd, medvirkningsråd"@nb,
         "ungdomsråd, eldreråd, medverkningsråd"@nn ;
@@ -7867,6 +7913,21 @@ los:040050 a skos:Concept ;
     skos:prefLabel "Payment and reimbursement"@en,
         "Betaling og refusjon"@nb,
         "Betaling og refusjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050029 a skos:Concept ;
+    xkos:inclusionNote "Registrering og endring av bankkonto for utbetalinger fra offentlige virksomheter til personer, dødsbo og virksomheter. Omfatter også opplysninger om utenlandsk konto, som IBAN og BIC/SWIFT, når utbetaleren trenger dem."@nb,
+        "Registrering og endring av bankkonto for utbetalingar frå offentlege verksemder til personar, dødsbu og verksemder. Omfattar òg opplysningar om utanlandsk konto, som IBAN og BIC/SWIFT, når utbetalaren treng dei."@nn ;
+    skos:altLabel "Account number"@en,
+        "Kontonummer"@nb,
+        "Kontonummer"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/GOVE> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Bank account for payments from public authorities"@en,
+        "Konto for offentlige utbetalinger"@nb,
+        "Konto for offentlege utbetalingar"@nn ;
+    skos:related los:180002 ;
     euvoc:status concept-status:CURRENT .
 
 los:050047 a skos:Concept ;
@@ -8192,6 +8253,22 @@ los:150034 a skos:Concept ;
         "Elektrisitetsnett"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:180004 a skos:Concept ;
+    xkos:inclusionNote "Vurdering av privatpersoners kredittverdighet, innhenting og utlevering av kredittopplysninger, kredittscore, gjenpartsbrev og innsyn i egne kredittopplysninger."@nb,
+        "Vurdering av kor kredittverdige privatpersonar er, innhenting og utlevering av kredittopplysningar, kredittskår, gjenpartsbrev og innsyn i eigne kredittopplysningar."@nn ;
+    skos:altLabel "Kredittsjekk"@nb,
+        "Kredittsjekk"@nn ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:180008 ;
+    skos:prefLabel "Credit assessment"@en,
+        "Kredittvurdering"@nb,
+        "Kredittvurdering"@nn ;
+    skos:related los:050035,
+        los:180003,
+        los:180007 ;
+    euvoc:status concept-status:CURRENT .
+
 los:010007 a skos:Concept ;
     skos:broader los:010001 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -8425,6 +8502,19 @@ los:110007 a skos:Concept ;
         "Meirverdiavgift"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:120001 a skos:Concept ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120002,
+        los:120003,
+        los:120005,
+        los:120006,
+        los:120007 ;
+    skos:prefLabel "Social and economic security"@en,
+        "Sosial og økonomisk trygghet"@nb,
+        "Sosial og økonomisk tryggleik"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
 los:120012 a skos:Concept ;
     xkos:inclusionNote "Inntektssikring under svangerskapet og økonomisk støtte til foreldre i forbindelse med fødsel eller adopsjon."@nb,
         "Inntektssikring under svangerskapet og økonomisk støtte til foreldre i samband med fødsel eller adopsjon."@nn ;
@@ -8436,6 +8526,19 @@ los:120012 a skos:Concept ;
     skos:prefLabel "Pregnancy, birth and adoption benefits"@en,
         "Ytelser ved svangerskap, fødsel og adopsjon"@nb,
         "Ytingar ved svangerskap, fødsel og adopsjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120018 a skos:Concept ;
+    xkos:inclusionNote "Råd og veiledning om personlig økonomi, budsjettering, forebygging og håndtering av betalingsproblemer, oversikt over gjeld, kontakt med kreditorer og inngåelse av nedbetalingsavtaler."@nb,
+        "Råd og rettleiing om personleg økonomi, budsjettering, førebygging og handtering av betalingsproblem, oversikt over gjeld, kontakt med kreditorar og inngåing av nedbetalingsavtalar."@nn ;
+    skos:broader los:180001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Financial and debt counselling"@en,
+        "Økonomi- og gjeldsrådgivning"@nb,
+        "Økonomi- og gjeldsrådgiving"@nn ;
+    skos:related los:120019,
+        los:180003,
+        los:180007 ;
     euvoc:status concept-status:CURRENT .
 
 los:120049 a skos:Concept ;
@@ -8625,20 +8728,6 @@ los:100008 a skos:Concept ;
     skos:prefLabel "Conscription and military service"@en,
         "Verneplikt og militærtjeneste"@nb,
         "Verneplikt og militærteneste"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120001 a skos:Concept ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120002,
-        los:120003,
-        los:120004,
-        los:120005,
-        los:120006,
-        los:120007 ;
-    skos:prefLabel "Social and economic security"@en,
-        "Sosial og økonomisk trygghet"@nb,
-        "Sosial og økonomisk tryggleik"@nn ;
-    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:120006 a skos:Concept ;
@@ -9129,6 +9218,27 @@ los:150065 a skos:Concept ;
     skos:prefLabel "Stormwater infrastructure"@en,
         "Overvannsinfrastruktur"@nb,
         "Overvassinfrastruktur"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:180001 a skos:Concept ;
+    xkos:inclusionNote "Personers og husholdningers forvaltning av egne økonomiske midler, blant annet budsjettering, forbruk, sparing, investering, banktjenester, betaling, lån, kreditt, forsikring og håndtering av gjeld."@nb,
+        "Korleis personar og hushald forvaltar eigne økonomiske midlar, mellom anna budsjettering, forbruk, sparing, investering, banktenester, betaling, lån, kreditt, forsikring og handtering av gjeld."@nn ;
+    skos:altLabel "Personlig økonomi"@nb,
+        "Personleg økonomi"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120018,
+        los:120019,
+        los:180002,
+        los:180003,
+        los:180004,
+        los:180005,
+        los:180006,
+        los:180007 ;
+    skos:prefLabel "Personal finance"@en,
+        "Privatøkonomi"@nb,
+        "Privatøkonomi"@nn ;
+    skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
 los:070006 a skos:Concept ;
@@ -9698,7 +9808,8 @@ los:040001 a skos:Concept ;
         los:140001,
         los:150001,
         los:160001,
-        los:170001 ;
+        los:170001,
+        los:180001 ;
     skos:prefLabel "Los"@en,
         "Los"@nb,
         "Los"@nn .

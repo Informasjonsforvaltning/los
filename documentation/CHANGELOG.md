@@ -106,6 +106,25 @@ Oppslagstabellen foreslår `GOVE` for postadressen via `050002` og for de tre di
 - «Leie av bolig» (`090008`) dekker både inngåelse, endring og avslutning av leieavtaler. Fullmaktsløsningen må vise hvilke av handlingene en representant kan utføre ([#746](https://github.com/Informasjonsforvaltning/los/issues/746)).
 - «Midlertidig botilbud» (`120021`) og «Akuttovernatting» (`120022`) har fått gjensidig «Se også». Begge kan dekke akutte behov. Bruk «Midlertidig botilbud» for hjelp til å skaffe et midlertidig sted å bo og «Akuttovernatting» når plass tildeles for én natt om gangen. De tidligere «Omfatter ikke»-merknadene er fjernet på begge målformer ([#770](https://github.com/Informasjonsforvaltning/los/issues/770)).
 
+### Privatøkonomi
+
+«Privatøkonomi» (`180001`) er det 18. hovedtemaet i Los. Det har åtte direkte undertemaer ([#753](https://github.com/Informasjonsforvaltning/los/issues/753)).
+
+- De seks nye undertemaene er «Bankkonto og betaling» (`180002`), «Lån og kreditt» (`180003`), «Kredittvurdering» (`180004`), «Sparing og investering» (`180005`), «Forsikring» (`180006`) og «Betalingsvansker» (`180007`). Under «Kredittvurdering» ligger «Kredittsperre» (`180008`).
+- «Økonomi- og gjeldsrådgivning» (`120018`, tidligere «Økonomisk rådgivning og gjeldsrådgivning») og «Gjeldsordning» (`120019`) har flyttet fra «Sosial og økonomisk trygghet». Behold eksisterende merking med disse ID-ene. Uttrekk under «Sosial og økonomisk trygghet» finner ikke lenger de to temaene via hierarkiet.
+- «Økonomi- og gjeldsrådgivning» erstatter `120004` i «Kommune» og er fortsatt med i «Miste og finne jobb». «Gjeldsordning» inngår i «Stat».
+
+**Vurder hver ressurs merket med «Økonomisk rådgivning og gjeld» (`120004`) på nytt.** Temaet er avviklet. Flere temaer kan passe for samme ressurs.
+
+| Ressurs | Aktuelt tema |
+| --- | --- |
+| Oversikt over husholdningens samlede økonomi | Privatøkonomi |
+| Kartlegging av betalingsproblemer | Betalingsvansker |
+| Råd om å få oversikt over gjeld til flere kreditorer | Økonomi- og gjeldsrådgivning |
+| Søknad om gjeldsordning | Gjeldsordning |
+
+Oppslagstabellen foreslår `ECON` for «Privatøkonomi», «Bankkonto og betaling», «Lån og kreditt», «Sparing og investering» og «Forsikring». De fem øvrige temaene har ingen faste forslag. Utgiveren velger datatema ut fra innholdet i datasettet ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.

@@ -157,6 +157,22 @@ class DataThemeLookupTest(unittest.TestCase):
         self.assertFalse(list(self.graph.objects(start_loan, SKOS.broadMatch)))
         self.assertEqual(self.suggestions("120063"), set())
 
+    def test_personal_finance_has_only_direct_econ_mappings(self):
+        parent = LOS["180001"]
+        children = {"180002", "180003", "180004", "180005", "180006", "180007", "120018", "120019"}
+        self.assertTrue(list(self.graph.objects(parent, SKOS.topConceptOf)))
+        self.assertEqual(set(self.graph.objects(parent, SKOS.narrower)), {LOS[c] for c in children})
+        self.assertEqual(set(self.graph.objects(LOS["180008"], SKOS.broader)), {LOS["180004"]})
+        self.assertNotIn(LOS["120004"], self.graph.all_nodes())
+        self.assertEqual(self.suggestions("120004"), set())
+
+        direct = {"180001", "180002", "180003", "180005", "180006"}
+        for code in children | {"180001", "180008"}:
+            with self.subTest(code=code):
+                matches = {EU.ECON} if code in direct else set()
+                self.assertEqual(set(self.graph.objects(LOS[code], SKOS.broadMatch)), matches)
+                self.assertEqual(self.suggestions(code), {(str(theme), code) for theme in matches})
+
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)
         self.assertEqual(set(self.graph.objects(LOS["010015"], SKOS.broadMatch)), set())
