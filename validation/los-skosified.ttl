@@ -1141,6 +1141,53 @@ los:050041 a skos:Concept ;
         "Opphaldsstatus"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:050042 a skos:Concept ;
+    xkos:inclusionNote "Å gi, bruke, endre og trekke tilbake en fullmakt som gir en annen person adgang til å opptre på fullmaktsgiverens vegne i bestemte saker eller innenfor avgrensede områder. Omfatter både digitale og papirbaserte fullmakter."@nb,
+        "Å gi, bruke, endre og trekkje tilbake ei fullmakt som gir ein annan person høve til å opptre på vegner av fullmaktsgivaren i bestemte saker eller innanfor avgrensa område. Omfattar både digitale og papirbaserte fullmakter."@nn ;
+    skos:altLabel "Alminnelig fullmakt"@nb,
+        "Alminneleg fullmakt"@nn ;
+    skos:broader los:050005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Ordinary power of attorney"@en,
+        "Vanlig fullmakt"@nb,
+        "Vanleg fullmakt"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050043 a skos:Concept ;
+    xkos:inclusionNote "Opprettelse, innhold, ikrafttredelse, stadfesting og bruk av fullmakt som skal gjelde dersom fullmaktsgiveren senere ikke lenger kan ivareta egne interesser. Omfatter også vedvarende fullmakt."@nb,
+        "Oppretting, innhald, ikraftsetjing, stadfesting og bruk av fullmakt som skal gjelde dersom fullmaktsgivaren seinare ikkje lenger kan ta vare på eigne interesser. Omfattar òg vedvarande fullmakt."@nn ;
+    skos:altLabel "Framtidsfullmakt"@nb ;
+    skos:broader los:050005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Lasting power of attorney"@en,
+        "Fremtidsfullmakt"@nb,
+        "Framtidsfullmakt"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050044 a skos:Concept ;
+    xkos:inclusionNote "Nærståendes lovbestemte rett til å ivareta enkelte dagligdagse økonomiske forhold for en person som på grunn av sykdom eller skade ikke kan ivareta disse selv, blant annet betaling av regninger."@nb,
+        "Den lovfesta retten nærståande har til å ta hand om enkelte daglegdagse økonomiske forhold for ein person som på grunn av sjukdom eller skade ikkje kan gjere det sjølv, mellom anna betaling av rekningar."@nn ;
+    skos:altLabel "Legalfullmakt"@nb,
+        "Nærståendes representasjonsrett"@nb,
+        "Legalfullmakt"@nn,
+        "Representasjonsrett for nærståande"@nn ;
+    skos:broader los:050005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Statutory right of representation for close family members"@en,
+        "Legalfullmakt for nærstående"@nb,
+        "Legalfullmakt for nærståande"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050045 a skos:Concept ;
+    xkos:inclusionNote "Vergemål for voksne og mindreårige, opprettelse, endring og opphør av vergemål, vergens mandat og oppgaver, vergefullmakter, forvaltning av midler, statsforvalterens samtykke til disposisjoner, vergeregnskap og tilsyn med verger."@nb,
+        "Verjemål for vaksne og mindreårige, oppretting, endring og opphøyr av verjemål, mandatet og oppgåvene til verja, verjefullmakter, forvaltning av midlar, samtykke frå statsforvaltaren til disposisjonar, verjerekneskap og tilsyn med verjer."@nn ;
+    skos:broader los:050005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Guardianship"@en,
+        "Vergemål"@nb,
+        "Verjemål"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:060011 a skos:Concept ;
     xkos:inclusionNote "allemannsretten, ferdselsrett, opphold i utmark"@nb,
         "allemannsretten, ferdselsrett, opphald i utmark"@nn ;
@@ -6312,18 +6359,6 @@ los:050004 a skos:Concept ;
         "Statsborgarskap"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:050005 a skos:Concept ;
-    xkos:inclusionNote "representant, verge, fremtidsfullmakt, legalfullmakt"@nb,
-        "representant, verge, framtidsfullmakt, legalfullmakt"@nn ;
-    skos:altLabel "Representasjon"@nb,
-        "Representasjon"@nn ;
-    skos:broader los:050001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Power of attorney and guardianship"@en,
-        "Fullmakt og vergemål"@nb,
-        "Fullmakt og verjemål"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:050011 a skos:Concept ;
     skos:broader los:050002 ;
     skos:inScheme <https://id.norge.no/los> ;
@@ -8349,6 +8384,23 @@ los:040011 a skos:Concept ;
     skos:prefLabel "Pregnancy and childbirth"@en,
         "Svangerskap og fødsel"@nb,
         "Svangerskap og fødsel"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:050005 a skos:Concept ;
+    xkos:inclusionNote "Ordninger som gir en person adgang til å representere en annen person i personlige eller økonomiske forhold. Omfatter også digital representasjon og dokumentasjon av representasjonsrett."@nb,
+        "Ordningar som gir ein person høve til å representere ein annan person i personlege eller økonomiske forhold. Omfattar òg digital representasjon og dokumentasjon av representasjonsrett."@nn ;
+    skos:altLabel "Representasjon"@nb,
+        "Representasjon"@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/JUST> ;
+    skos:broader los:050001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:050042,
+        los:050043,
+        los:050044,
+        los:050045 ;
+    skos:prefLabel "Power of attorney and guardianship"@en,
+        "Fullmakt og vergemål"@nb,
+        "Fullmakt og verjemål"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:070004 a skos:Concept ;
