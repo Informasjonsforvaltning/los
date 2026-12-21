@@ -1,31 +1,32 @@
 # Los publiseringspakke
 
-**Los 4.0 – arbeidsutgave 4** omfatter hele vokabularet. «Film» og «Kino» har fått hvert sitt tema. «Universell utforming av IKT» ligger nå under «Digital inkludering». Utgaven inneholder også endringer innen blant annet skatt, helse og omsorg samt innreise og opphold. [Endringsloggen](documentation/CHANGELOG.md) viser endringene per fagområde og gir råd om eksisterende merking.
+**Los 4.0 – arbeidsutgave 5** omfatter hele vokabularet. «Privatøkonomi» er nytt hovedtema. Utgaven skiller blant annet mellom ulike former for fullmakt, mellom ytelser og tjenester og mellom gebyrer og tjenestene de gjelder. [Endringsloggen](documentation/CHANGELOG.md) viser hva som er endret og hvilke tidligere merkinger som må vurderes på nytt.
 
 ## Versjon
 
 | Egenskap | Verdi |
 | --- | --- |
-| `dct:hasVersion` | `4.0.0-rc.1.4` |
-| `owl:versionInfo` | Los 4.0 – arbeidsutgave 4 |
-| `dct:issued` | `2026-12-16` |
+| `dct:hasVersion` | `4.0.0-rc.1.5` |
+| `owl:versionInfo` | Los 4.0 – arbeidsutgave 5 |
+| `dct:issued` | `2026-12-21` |
 
 Høringspakken for RC1 ble satt sammen 6. august 2026 og oppdatert 24. august 2026. Oppdateringen omfattet revidert struktur for drikkevanns-, spillvanns- og overvannsinfrastruktur, utvidet medlemskap i samlingen «Kommune» og en samlet kvalitetssikring av etiketter og inklusjonsmerknader på bokmål, nynorsk og engelsk.
 
 ## Innlasting og kvalitetssikring i Skosmos
 
-Etter fletting og bestått validering på `master` merkes den flettede versjonen med taggen `v4.0.0-rc.1.4`. Bruk `data/los.ttl` fra denne taggen til manuell innlasting i Skosmos. Da kan arbeidet på hovedgrenen fortsette uavhengig av innlastingen.
+Etter fletting og bestått validering på `master` merkes den flettede versjonen med taggen `v4.0.0-rc.1.5`. Bruk `data/los.ttl` fra denne taggen til manuell innlasting i Skosmos.
 
-Kontroller først at «Versjon» viser **Los 4.0 – arbeidsutgave 4**. Prøv deretter disse oppslagene på bokmål.
+Kontroller først at «Versjon» viser **Los 4.0 – arbeidsutgave 5**. «Privatøkonomi» skal være ett av 18 hovedtemaer og ha åtte direkte undertemaer. Prøv deretter disse oppslagene.
 
 | Kontroll | Forventet resultat |
 | --- | --- |
-| Åpne «Kunst og kultur» | «Film» og «Kino» er to sidestilte temaer med «Se også» begge veier. Avgrensningen skal prøves med Norsk filminstitutt i [#738](https://github.com/Informasjonsforvaltning/los/issues/738). |
-| Søk på «Digital tilgjengelighet» | «Universell utforming av IKT» vises under «Digital inkludering», som ligger under «Digitalisering og IKT». [#736](https://github.com/Informasjonsforvaltning/los/issues/736) |
-| Søk på «frikort» | Både «Frikort for helsetjenester» og «Skattekort og frikort» skal være lette å finne. [#668](https://github.com/Informasjonsforvaltning/los/issues/668) |
-| Søk på «a-melding» og «lønnsrapportering» | Begge søkene gir treff på «Arbeidsgiverrapportering». [#672](https://github.com/Informasjonsforvaltning/los/issues/672) |
+| Søk på «Legalfullmakt» | «Legalfullmakt for nærstående» vises som ett av fire undertemaer under «Fullmakt og vergemål». [#741](https://github.com/Informasjonsforvaltning/los/issues/741) |
+| Søk på «pleiepenger» på bokmål og «pleiepengar» på nynorsk | Det skal være mulig å skille pleiepenger i livets sluttfase fra pleiepenger for sykt barn eller voksen med utviklingshemming. [#784](https://github.com/Informasjonsforvaltning/los/issues/784) |
+| Søk på «Pasientsikkerhet» og «Pasienttryggleik» på hver sin målform | Begge gir «Pasient- og brukersikkerhet» med ID `040100`. Følg «Se også» til «Pasientskade» og tilbake. [#777](https://github.com/Informasjonsforvaltning/los/issues/777) |
+| Åpne «Arv og skifte» | Seks direkte undertemaer, blant dem «Skifteattest» og «Uskifteattest». [#778](https://github.com/Informasjonsforvaltning/los/issues/778) |
+| Søk på «Avfallsgebyr» | «Renovasjonsgebyr» vises. Kontroller i både Skosmos og API-et at «Renovasjonsgebyr» og «Feie- og tilsynsgebyr» er direkte medlemmer av «Kommune». [#779](https://github.com/Informasjonsforvaltning/los/issues/779) |
 
-Oppdater [arbeidssiden](docs/index.md) når innlastingen er bekreftet. Oppgi utgave `4.0.0-rc.1.4` og Los-tema ved tilbakemelding på denne pakken.
+Oppdater [arbeidssiden](docs/index.md) når innlastingen er bekreftet. Oppgi utgave `4.0.0-rc.1.5`, Los-tema, språk og faktisk resultat ved tilbakemeldinger.
 
 ## Innhold
 
@@ -81,16 +82,16 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 
 | Innhold | Antall |
 | --- | ---: |
-| Temaer (`skos:Concept`) | 756 |
-| Hovedtemaer | 17 |
+| Temaer (`skos:Concept`) | 812 |
+| Hovedtemaer | 18 |
 | Samlinger (`skos:Collection`) | 10 |
-| Koblinger til overordnet tema (`skos:broader`) | 739 |
-| Koblinger til underordnet tema (`skos:narrower`) | 739 |
-| Gjensidige «Se også»-koblinger | 18 |
-| `skos:related`-tripler | 36 |
-| Direkte koblinger til EUs datatemaer (`skos:broadMatch`) | 40 |
-| Los-temaer med forslag i oppslagstabellen | 83 |
-| RDF-tripler i alt | 8 521 |
+| Koblinger til overordnet tema (`skos:broader`) | 794 |
+| Koblinger til underordnet tema (`skos:narrower`) | 794 |
+| Gjensidige «Se også»-koblinger | 78 |
+| `skos:related`-tripler | 156 |
+| Direkte koblinger til EUs datatemaer (`skos:broadMatch`) | 61 |
+| Los-temaer med forslag i oppslagstabellen | 268 |
+| RDF-tripler i alt | 9 308 |
 
 `xkos:belongsTo` er ikke tatt med i denne utgaven.
 
@@ -106,7 +107,7 @@ Byggeresultatet legges i `site/` og skal ikke redigeres eller sjekkes inn manuel
 - Samsvar med Excel-kilden og statisk RDF: identisk graf
 - `skos:prefLabel`/`skos:altLabel`-kollisjoner: ingen
 - Inklusjons- og eksklusjonsmerknader uten parallelltekst på bokmål og nynorsk: ingen
-- Skosify fullførte med 8 521 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
+- Skosify fullførte med 9 308 tripler inn og ut. Resultatet er isomorft med publiseringsfilen.
 
 Skosify-loggen inneholder informative meldinger om at verktøyet ikke transformerer enkelte XKOS- og EUVoc-egenskaper. Egenskapene er beholdt.
 

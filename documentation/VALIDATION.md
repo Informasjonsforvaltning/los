@@ -1,6 +1,6 @@
 # Validering av Los
 
-Arbeidsutgave `4.0.0-rc.1.4` ble validert 16. desember 2026. Kontrollen omfatter hele vokabularet med 756 temaer, 10 samlinger og 17 toppbegreper.
+Arbeidsutgave `4.0.0-rc.1.5` ble validert 21. desember 2026. Kontrollen omfatter hele vokabularet med 812 temaer, 10 samlinger og 18 hovedtemaer.
 
 ## RDF-syntaks
 
@@ -27,7 +27,7 @@ pyshacl -s validation/los-shapes.ttl -f human data/los.ttl
 
 ## Skosify
 
-Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 8 521 tripler.
+Skosify fullførte og produserte en graf som er isomorf med publiseringsfilen. Begge grafene inneholder 9 308 tripler.
 
 ```bash
 skosify --no-enrich-mappings -o validation/los-skosified.ttl \
@@ -63,7 +63,13 @@ Følgende er kontrollert programmatisk:
 
 ## Oppslag i EUs datatemaer
 
-[Oppslagstabellen](../data/los-data-theme.csv) har én rad for hver av 83 lokale ID-er. For 40 temaer er kilden en direkte `skos:broadMatch`. For 43 temaer er kilden et overordnet tema. «Film» og «Kino» gir hver sitt direkte oppslag på `EDUC`. «Digital inkludering» gir `SOCI`, og «Universell utforming av IKT» har ingen automatisk anbefaling.
+[Oppslagstabellen](../data/los-data-theme.csv) gir ett forslag for hver av 268 lokale ID-er. For 61 temaer er kilden en direkte `skos:broadMatch`. For 207 temaer er kilden et overordnet tema.
+
+- «Trafikk og transport» og alle 99 undertemaer gir `TRAN` med `130001` som kilde. «Sjøkart» beholder sin direkte kobling til `TRAN` med `090036` som kilde.
+- «Økonomiske ytelser og inntektssikring» og undertemaene gir til sammen 36 forslag til `SOCI` og tre til `EDUC`. «Utdanningsstøtte» og de to undertemaene får `EDUC` fra `120015`.
+- «Pasientreise» gir `HEAL` fra «Pasientrettigheter». «Hjelpemidler» og de ni undertemaene har ingen automatiske forslag.
+
+De 25 automatiske testene er bestått. En egen sammenligning med hovedgrenen etter [#810](https://github.com/Informasjonsforvaltning/los/pull/810) bekrefter at de 168 tidligere radene er uendret og at de 100 nye radene følger transporthierarkiet.
 
 ## SKOS Play
 
