@@ -38,7 +38,7 @@ class DataThemeLookupTest(unittest.TestCase):
                 "060021", "060045", "060046", "060047",
                 "060048", "060049", "060050", "060051", "060052", "060053", "120015",
             ),
-            "ECON": ("110009", "110023", "110029", "110030", "110031"),
+            "ECON": ("090037", "110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),
             "HEAL": ("040002", "040007", "040054", "040084", "040090", "040091", "040092"),
         }
@@ -147,6 +147,15 @@ class DataThemeLookupTest(unittest.TestCase):
                 self.assertIn((LOS[related], SKOS.related, LOS[benefit]), self.graph)
                 self.assertEqual(self.suggestions(benefit), {source})
                 self.assertNotIn(source, self.suggestions(related))
+
+    def test_start_loan_does_not_inherit_econ_from_housing_finance(self):
+        start_loan, housing_finance = LOS["120063"], LOS["090037"]
+        self.assertEqual(set(self.graph.objects(start_loan, SKOS.broader)), {LOS["120005"]})
+        self.assertEqual(set(self.graph.objects(housing_finance, SKOS.broader)), {LOS["090002"]})
+        self.assertIn((start_loan, SKOS.related, housing_finance), self.graph)
+        self.assertIn((housing_finance, SKOS.related, start_loan), self.graph)
+        self.assertFalse(list(self.graph.objects(start_loan, SKOS.broadMatch)))
+        self.assertEqual(self.suggestions("120063"), set())
 
     def test_occupational_injury_has_no_fixed_data_theme(self):
         self.assertIn((LOS["010015"], SKOS.broader, LOS["010001"]), self.graph)

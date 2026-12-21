@@ -2774,18 +2774,6 @@ los:120019 a skos:Concept ;
         "Gjeldsordning"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120022 a skos:Concept ;
-    xkos:exclusionNote "Midlertidig botilbud gjelder et mindre akutt og ofte lengre boligbehov."@nb,
-        "Mellombels butilbod gjeld eit mindre akutt og ofte lengre bustadbehov."@nn ;
-    xkos:inclusionNote "overnatting samme dag eller natt, akutt husvære og kortvarig overnatting ved manglende bolig"@nb,
-        "overnatting same dag eller natt, akutt husvære og kortvarig overnatting ved manglande bustad"@nn ;
-    skos:broader los:120005 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Emergency accommodation"@en,
-        "Akuttovernatting"@nb,
-        "Akuttovernatting"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120023 a skos:Concept ;
     xkos:exclusionNote "Kommunal bolig og midlertidig botilbud gjelder selve boligtilbudet, ikke økonomisk støtte til boutgifter."@nb,
         "Kommunal bustad og mellombels butilbod gjeld sjølve bustadtilbodet, ikkje økonomisk støtte til buutgifter."@nn ;
@@ -5104,6 +5092,8 @@ los:080110 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:090008 a skos:Concept ;
+    xkos:inclusionNote "Inngåelse, endring og avslutning av leieavtaler for bolig, husleie, depositum og rettigheter og plikter for leietakere og utleiere."@nb,
+        "Inngåing, endring og avslutning av leigeavtalar for bustad, husleige, depositum og rettar og plikter for leigetakarar og utleigarar."@nn ;
     skos:altLabel "Husleie"@nb,
         "leiebolig"@nb,
         "Husleige"@nn,
@@ -5228,6 +5218,18 @@ los:090030 a skos:Concept ;
     skos:prefLabel "Maps"@en,
         "Kart"@nb,
         "Kart"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:090037 a skos:Concept ;
+    xkos:inclusionNote "Boliglån, egenkapital, finansiering av kjøp, bygging og utbedring av bolig, refinansiering av boliglån, renter og lånevilkår."@nb,
+        "Bustadlån, eigenkapital, finansiering av kjøp, bygging og utbetring av bustad, refinansiering av bustadlån, renter og lånevilkår."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/ECON> ;
+    skos:broader los:090002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Housing finance"@en,
+        "Boligfinansiering"@nb,
+        "Bustadfinansiering"@nn ;
+    skos:related los:120063 ;
     euvoc:status concept-status:CURRENT .
 
 los:100013 a skos:Concept ;
@@ -5451,18 +5453,15 @@ los:120020 a skos:Concept ;
         "Kommunal bustad"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120021 a skos:Concept ;
-    xkos:exclusionNote "Akuttovernatting gjelder et mer akutt og kortvarig behov."@nb,
-        "Akuttovernatting gjeld eit meir akutt og kortvarig behov."@nn ;
-    xkos:inclusionNote "midlertidig bolig, kortvarig botilbud og bolig i en overgangsperiode"@nb,
-        "mellombels bustad, kortvarig butilbod og bustad i ein overgangsperiode"@nn ;
-    skos:altLabel "Midlertidig bolig"@nb,
-        "Mellombels bustad"@nn ;
+los:120022 a skos:Concept ;
+    xkos:inclusionNote "Overnattingstilbud for personer som mangler et sted å sove, der plass tilbys for én natt om gangen."@nb,
+        "Overnattingstilbod for personar som manglar ein stad å sove, der ein får tilbod om plass for éi natt om gongen."@nn ;
     skos:broader los:120005 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Temporary accommodation"@en,
-        "Midlertidig botilbud"@nb,
-        "Mellombels butilbod"@nn ;
+    skos:prefLabel "Emergency accommodation"@en,
+        "Akuttovernatting"@nb,
+        "Akuttovernatting"@nn ;
+    skos:related los:120021 ;
     euvoc:status concept-status:CURRENT .
 
 los:120038 a skos:Concept ;
@@ -5499,6 +5498,17 @@ los:120041 a skos:Concept ;
     skos:prefLabel "Student loan"@en,
         "Studielån"@nb,
         "Studielån"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120063 a skos:Concept ;
+    xkos:inclusionNote "Kommunale startlån til personer som har vansker med å få tilstrekkelig boliglån i vanlig bank. Omfatter kjøp, bygging, utbedring og tilpasning av bolig, refinansiering og startlån til førstegangsetablerere."@nb,
+        "Kommunale startlån til personar som har vanskar med å få stort nok bustadlån i vanleg bank. Omfattar kjøp, bygging, utbetring og tilpassing av bustad, refinansiering og startlån til førstegongsetablerarar."@nn ;
+    skos:broader los:120005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Municipal start-up loan for housing"@en,
+        "Startlån"@nb,
+        "Startlån"@nn ;
+    skos:related los:090037 ;
     euvoc:status concept-status:CURRENT .
 
 los:130008 a skos:Concept ;
@@ -6624,6 +6634,19 @@ los:110023 a skos:Concept ;
     skos:prefLabel "Tax settlement"@en,
         "Skatteoppgjør"@nb,
         "Skatteoppgjer"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120021 a skos:Concept ;
+    xkos:inclusionNote "Hjelp til å skaffe et midlertidig sted å bo når man står uten bolig, også ved akutt boligbehov."@nb,
+        "Hjelp til å skaffe ein mellombels stad å bu når ein står utan bustad, også ved akutt bustadbehov."@nn ;
+    skos:altLabel "Midlertidig bolig"@nb,
+        "Mellombels bustad"@nn ;
+    skos:broader los:120005 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Temporary accommodation"@en,
+        "Midlertidig botilbud"@nb,
+        "Mellombels butilbod"@nn ;
+    skos:related los:120022 ;
     euvoc:status concept-status:CURRENT .
 
 los:120031 a skos:Concept ;
@@ -8812,43 +8835,6 @@ los:080004 a skos:Concept ;
         "Vidaregåande opplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:090002 a skos:Concept ;
-    xkos:inclusionNote "Kjøp, salg og leie av bolig, boligstandard og ulike måter å eie og organisere boliger på, blant annet boligselskaper (borettslag og boligaksjeselskaper) og eierseksjonssameier."@nb,
-        "Kjøp, sal og leige av bustad, bustadstandard og ulike måtar å eige og organisere bustader på, mellom anna bustadselskap (burettslag og bustadaksjeselskap) og eigarseksjonssameige."@nn ;
-    skos:broader los:090001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:090007,
-        los:090008,
-        los:090009,
-        los:090010,
-        los:090011 ;
-    skos:prefLabel "Housing"@en,
-        "Bolig"@nb,
-        "Bustad"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120005 a skos:Concept ;
-    xkos:exclusionNote "Dette begrepet gjelder sosial hjelp knyttet til bolig."@nb,
-        "Dette begrepet gjeld sosial hjelp knytt til bustad."@nn ;
-    xkos:inclusionNote "kommunal bolig, midlertidig botilbud, bostøtte og boligsosial veiledning"@nb,
-        "kommunal bustad, mellombels butilbod, bustøtte og bustadsosial rettleiing"@nn ;
-    skos:altLabel "Boligsosial hjelp"@nb,
-        "Botilbud"@nb,
-        "Bustadsosial hjelp"@nn,
-        "Butilbod"@nn ;
-    skos:broader los:120001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120020,
-        los:120021,
-        los:120022,
-        los:120023,
-        los:120024,
-        los:120025 ;
-    skos:prefLabel "Housing-related social support"@en,
-        "Boligsosial støtte"@nb,
-        "Bustadsosial støtte"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:130025 a skos:Concept ;
     xkos:inclusionNote "rutesatt persontransport, bestillingstransport i det offentlige kollektivtilbudet, billetter og takster, ruteinformasjon, reisegaranti og kollektivknutepunkt"@nb,
         "rutesett persontransport, bestillingstransport i det offentlege kollektivtilbodet, billettar og takstar, ruteinformasjon, reisegaranti og kollektivknutepunkt"@nn ;
@@ -9016,6 +9002,22 @@ los:070001 a skos:Concept ;
     skos:topConceptOf <https://id.norge.no/los> ;
     euvoc:status concept-status:CURRENT .
 
+los:090002 a skos:Concept ;
+    xkos:inclusionNote "Kjøp, salg og leie av bolig, boligstandard og ulike måter å eie og organisere boliger på, blant annet boligselskaper (borettslag og boligaksjeselskaper) og eierseksjonssameier."@nb,
+        "Kjøp, sal og leige av bustad, bustadstandard og ulike måtar å eige og organisere bustader på, mellom anna bustadselskap (burettslag og bustadaksjeselskap) og eigarseksjonssameige."@nn ;
+    skos:broader los:090001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:090007,
+        los:090008,
+        los:090009,
+        los:090010,
+        los:090011,
+        los:090037 ;
+    skos:prefLabel "Housing"@en,
+        "Bolig"@nb,
+        "Bustad"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:100010 a skos:Concept ;
     xkos:exclusionNote "Utbygging, kapasitet og ordinær drift av nett og datasentre hører under «Digital infrastruktur». Ressurser som også handler om sikkerheten eller beredskapen for digitale tjenester, kan merkes med begge temaene."@nb,
         "Utbygging, kapasitet og ordinær drift av nett og datasenter høyrer under «Digital infrastruktur». Ressursar som òg handlar om tryggleiken eller beredskapen for digitale tenester, kan merkjast med begge temaa."@nn ;
@@ -9034,6 +9036,29 @@ los:100010 a skos:Concept ;
     skos:prefLabel "Digital security and preparedness"@en,
         "Digital sikkerhet og beredskap"@nb,
         "Digital tryggleik og beredskap"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120005 a skos:Concept ;
+    xkos:exclusionNote "Dette begrepet gjelder sosial hjelp knyttet til bolig."@nb,
+        "Dette begrepet gjeld sosial hjelp knytt til bustad."@nn ;
+    xkos:inclusionNote "kommunal bolig, midlertidig botilbud, bostøtte og boligsosial veiledning"@nb,
+        "kommunal bustad, mellombels butilbod, bustøtte og bustadsosial rettleiing"@nn ;
+    skos:altLabel "Boligsosial hjelp"@nb,
+        "Botilbud"@nb,
+        "Bustadsosial hjelp"@nn,
+        "Butilbod"@nn ;
+    skos:broader los:120001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120020,
+        los:120021,
+        los:120022,
+        los:120023,
+        los:120024,
+        los:120025,
+        los:120063 ;
+    skos:prefLabel "Housing-related social support"@en,
+        "Boligsosial støtte"@nb,
+        "Bustadsosial støtte"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:120010 a skos:Concept ;
