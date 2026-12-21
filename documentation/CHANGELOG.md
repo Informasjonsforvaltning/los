@@ -69,6 +69,21 @@ Behold «Ytelser ved svangerskap, fødsel og adopsjon» (`120012`) for samlede o
 
 «Ytelser ved dødsfall» (`120013`), «Barnepensjon» (`120043`) og «Ytelser til gjenlevende ektefelle, partner eller samboer» (`120044`) inngår nå direkte i både «Stat» og «Dødsfall og arv». Bruk både «Ytelser ved dødsfall» og «Gravferd» (`050016`) for ressurser om gravferdsstønad eller stønad ved båretransport. Merknaden for «Barnepensjon» er uendret ([#789](https://github.com/Informasjonsforvaltning/los/issues/789)).
 
+### Fullmakt og vergemål
+
+«Fullmakt og vergemål» (`050005`) har fått fire direkte undertemaer. Velg tema etter hva som gir personen rett til å representere en annen. Behold `050005` for oversikter som sammenligner flere ordninger ([#741](https://github.com/Informasjonsforvaltning/los/issues/741)).
+
+| Ny lokal ID | Tema | Alternative betegnelser på bokmål |
+| --- | --- | --- |
+| `050042` | Vanlig fullmakt | Alminnelig fullmakt |
+| `050043` | Fremtidsfullmakt | Framtidsfullmakt |
+| `050044` | Legalfullmakt for nærstående | Legalfullmakt, Nærståendes representasjonsrett |
+| `050045` | Vergemål | – |
+
+«Omfatter» for «Vanlig fullmakt» presiserer at en annen person kan opptre på fullmaktsgiverens vegne. En tjeneste som en fullmektig kan bruke, beholder sitt faglige tema. Los-merkingen avgjør ikke hvilke handlinger fullmektigen kan utføre.
+
+«Fullmakt og vergemål» har en direkte `skos:broadMatch` til «Justis, rettssystem og offentlig sikkerhet» (`JUST`). Oppslagstabellen foreslår `JUST` for de fire undertemaene via `050005` ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
