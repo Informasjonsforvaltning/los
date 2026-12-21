@@ -1,6 +1,6 @@
 Los custom quality report
 =========================
-Source SHA-256: 05a8ead736b2224ef7d0ab3d4bf4141a42963b87ad731e41e710e8672f0d5073
+Source SHA-256: a94140a5b7efcdef0238ce9384dadbbdbe14b58491422036a7a61aa5de1d93dd
 Published graph exactly matches Excel source plus static RDF: yes
 Triples: 8521
 Concepts: 756
@@ -9,9 +9,9 @@ Top concepts: 17
 broader relations: 739
 related relations (both directions): 36
 narrower relations: 739
-altLabel values: 558
+altLabel values: 554
 inclusionNote values: 1068
-exclusionNote values: 216
+exclusionNote values: 218
 euvoc:comment values: 3
 Missing inverse narrower: 0
 Hierarchy cycles: 0
