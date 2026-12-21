@@ -273,15 +273,20 @@ los:003 a skos:Collection ;
         los:110022,
         los:110023,
         los:120002,
+        los:120011,
+        los:120012,
         los:120015,
         los:120030,
         los:120031,
         los:120032,
         los:120033,
+        los:120034,
         los:120036,
+        los:120037,
         los:120039,
         los:120040,
         los:120041,
+        los:120042,
         los:120047,
         los:120048,
         los:120050,
@@ -290,6 +295,9 @@ los:003 a skos:Collection ;
         los:120054,
         los:120055,
         los:120056,
+        los:120057,
+        los:120058,
+        los:120059,
         los:130008,
         los:130009,
         los:130013,
@@ -404,10 +412,10 @@ los:005 a skos:Collection ;
         los:080069,
         los:120011,
         los:120034,
-        los:120035,
         los:120042,
         los:120054,
         los:120055,
+        los:120057,
         los:130029 ;
     skos:prefLabel "Seriously ill child"@en,
         "Alvorlig sykt barn"@nb,
@@ -566,7 +574,8 @@ los:010 a skos:Collection ;
         los:120037,
         los:120038,
         los:120050,
-        los:120051 ;
+        los:120051,
+        los:120059 ;
     skos:prefLabel "Having a child"@en,
         "Få barn"@nb,
         "Få barn"@nn ;
@@ -3773,18 +3782,6 @@ los:010003 a skos:Concept ;
         "Arbeidsinntekt"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:010009 a skos:Concept ;
-    xkos:inclusionNote "tilrettelegging i ordinært arbeid, tilpassede arbeidsoppgaver, varig tilrettelagt arbeid"@nb,
-        "tilrettelegging i ordinært arbeid, tilpassa arbeidsoppgåver, varig tilrettelagt arbeid"@nn ;
-    skos:altLabel "Tilrettelagt arbeid"@nb,
-        "Tilrettelagt arbeid"@nn ;
-    skos:broader los:010001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Workplace accommodation"@en,
-        "Tilrettelegging i arbeidslivet"@nb,
-        "Tilrettelegging i arbeidslivet"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:020004 a skos:Concept ;
     xkos:inclusionNote "kommunestyrevalg, fylkestingsvalg, stortingsvalg, lokalvalg, valgresultat, stemmegivning"@nb,
         "kommunestyreval, fylkestingsval, stortingsval, lokalval, valresultat, røysting"@nn ;
@@ -4290,17 +4287,6 @@ los:040071 a skos:Concept ;
     skos:prefLabel "Rehabilitation"@en,
         "Rehabilitering"@nb,
         "Rehabilitering"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:040072 a skos:Concept ;
-    skos:altLabel "Palliative treatment"@en,
-        "Lindrende behandling"@nb,
-        "Lindrande behandling"@nn ;
-    skos:broader los:040013 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Palliative care"@en,
-        "Palliasjon"@nb,
-        "Palliasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040073 a skos:Concept ;
@@ -5464,38 +5450,6 @@ los:120021 a skos:Concept ;
         "Mellombels butilbod"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120034 a skos:Concept ;
-    xkos:exclusionNote "Dette begrepet gjelder den økonomiske ytelsen."@nb,
-        "Dette begrepet gjeld den økonomiske ytinga."@nn ;
-    xkos:inclusionNote "omsorgsdager, sykt barn, fravær fra arbeid, arbeidsgiverperiode og utbetaling"@nb,
-        "omsorgsdagar, sjukt barn, fråvær frå arbeid, arbeidsgjevarperiode og utbetaling"@nn ;
-    skos:broader los:120011 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Care benefit for sick children"@en,
-        "Omsorgspenger"@nb,
-        "Omsorgspengar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120035 a skos:Concept ;
-    xkos:inclusionNote "pleie av sykt barn eller nærstående, søknad, legeerklæring, gradering og utbetaling"@nb,
-        "pleie av sjukt barn eller nærståande, søknad, legeerklæring, gradering og utbetaling"@nn ;
-    skos:broader los:120011 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Attendance allowance"@en,
-        "Pleiepenger"@nb,
-        "Pleiepengar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120037 a skos:Concept ;
-    xkos:inclusionNote "søknad, vilkår og utbetaling av engangsstønad ved fødsel eller adopsjon"@nb,
-        "søknad, vilkår og utbetaling av eingongsstønad ved fødsel eller adopsjon"@nn ;
-    skos:broader los:120012 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Lump-sum grant for birth and adoption"@en,
-        "Engangsstønad ved fødsel og adopsjon"@nb,
-        "Eingongsstønad ved fødsel og adopsjon"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120038 a skos:Concept ;
     xkos:inclusionNote "Midlertidig inntektssikring for enslig mor eller far som er alene om omsorgen for barn."@nb,
         "Mellombels inntektssikring for einsleg mor eller far som er åleine om omsorga for barn."@nn ;
@@ -5540,18 +5494,6 @@ los:120041 a skos:Concept ;
     skos:prefLabel "Student loan"@en,
         "Studielån"@nb,
         "Studielån"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:120042 a skos:Concept ;
-    xkos:exclusionNote "Dette begrepet gjelder den økonomiske ytelsen."@nb,
-        "Dette begrepet gjeld den økonomiske ytinga."@nn ;
-    xkos:inclusionNote "opplæring for å kunne ta vare på barn eller nærstående med funksjonsnedsettelse eller langvarig sykdom"@nb,
-        "opplæring for å kunne ta hand om barn eller nærståande med funksjonsnedsetjing eller langvarig sjukdom"@nn ;
-    skos:broader los:120011 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Training allowance"@en,
-        "Opplæringspenger"@nb,
-        "Opplæringspengar"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130008 a skos:Concept ;
@@ -6197,6 +6139,19 @@ los:010005 a skos:Concept ;
     skos:related los:010015 ;
     euvoc:status concept-status:CURRENT .
 
+los:010009 a skos:Concept ;
+    xkos:inclusionNote "tilrettelegging i ordinært arbeid, tilpassede arbeidsoppgaver, varig tilrettelagt arbeid"@nb,
+        "tilrettelegging i ordinært arbeid, tilpassa arbeidsoppgåver, varig tilrettelagt arbeid"@nn ;
+    skos:altLabel "Tilrettelagt arbeid"@nb,
+        "Tilrettelagt arbeid"@nn ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Workplace accommodation"@en,
+        "Tilrettelegging i arbeidslivet"@nb,
+        "Tilrettelegging i arbeidslivet"@nn ;
+    skos:related los:120059 ;
+    euvoc:status concept-status:CURRENT .
+
 los:010010 a skos:Concept ;
     skos:altLabel "Work permit"@en,
         "Arbeidstillatelse"@nb,
@@ -6356,6 +6311,18 @@ los:040064 a skos:Concept ;
         "Assistert befruktning"@nb,
         "Assistert befruktning"@nn ;
     skos:related los:040084 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040072 a skos:Concept ;
+    skos:altLabel "Palliative treatment"@en,
+        "Lindrende behandling"@nb,
+        "Lindrande behandling"@nn ;
+    skos:broader los:040013 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Palliative care"@en,
+        "Palliasjon"@nb,
+        "Palliasjon"@nn ;
+    skos:related los:120058 ;
     euvoc:status concept-status:CURRENT .
 
 los:040084 a skos:Concept ;
@@ -6627,14 +6594,44 @@ los:120033 a skos:Concept ;
         "Uføretrygd"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:120034 a skos:Concept ;
+    xkos:inclusionNote "Inntektssikring ved fravær fra arbeid når barnet eller barnepasseren er syk, eller barnet trenger oppfølging på grunn av sykdom. Omfatter også omsorgsdager (sykt barn-dager), ekstra omsorgsdager, fordeling av omsorgsdager og arbeidsgivers utbetaling og refusjon av omsorgspenger."@nb,
+        "Inntektssikring ved fråvær frå arbeid når barnet eller barnepassaren er sjuk, eller barnet treng oppfølging på grunn av sjukdom. Omfattar òg omsorgsdagar (sjukt barn-dagar), ekstra omsorgsdagar, fordeling av omsorgsdagar og utbetaling av omsorgspengar frå arbeidsgjevaren og refusjon til arbeidsgjevaren."@nn ;
+    skos:broader los:120011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Care benefit for sick children"@en,
+        "Omsorgspenger"@nb,
+        "Omsorgspengar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:120036 a skos:Concept ;
-    xkos:inclusionNote "søknad, uttak, fordeling, kvoter, dekningsgrad og utbetaling av foreldrepenger"@nb,
-        "søknad, uttak, fordeling, kvotar, dekningsgrad og utbetaling av foreldrepengar"@nn ;
+    xkos:inclusionNote "Inntektssikring ved fødsel eller adopsjon, inkludert uttak før fødselen, mødrekvote, fedrekvote, medmorkvote, fellesperiode, dekningsgrad og gradert uttak."@nb,
+        "Inntektssikring ved fødsel eller adopsjon, inkludert uttak før fødselen, mødrekvote, fedrekvote, medmorkvote, fellesperiode, dekningsgrad og gradert uttak."@nn ;
     skos:broader los:120012 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Parental benefit"@en,
         "Foreldrepenger"@nb,
         "Foreldrepengar"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120037 a skos:Concept ;
+    xkos:inclusionNote "Økonomisk støtte i form av et engangsbeløp ved fødsel eller adopsjon, både når søkeren ikke har opptjent rett til foreldrepenger og når søkeren velger engangsstønad i stedet."@nb,
+        "Økonomisk støtte i form av ein eingongssum ved fødsel eller adopsjon, både når søkjaren ikkje har tent opp rett til foreldrepengar og når søkjaren vel eingongsstønad i staden."@nn ;
+    skos:broader los:120012 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Lump-sum grant for birth and adoption"@en,
+        "Engangsstønad ved fødsel og adopsjon"@nb,
+        "Eingongsstønad ved fødsel og adopsjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120042 a skos:Concept ;
+    xkos:inclusionNote "Inntektssikring ved fravær fra arbeid for å få nødvendig opplæring i å ta vare på et barn med langvarig sykdom eller funksjonsnedsettelse. Omfatter også slik opplæring etter at barnet har fylt 18 år."@nb,
+        "Inntektssikring ved fråvær frå arbeid for å få nødvendig opplæring i å ta vare på eit barn med langvarig sjukdom eller funksjonsnedsetjing. Omfattar òg slik opplæring etter at barnet har fylt 18 år."@nn ;
+    skos:broader los:120011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Training allowance"@en,
+        "Opplæringspenger"@nb,
+        "Opplæringspengar"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:120050 a skos:Concept ;
@@ -6679,6 +6676,27 @@ los:120056 a skos:Concept ;
         "Menerstatning"@nb,
         "Meinerstatning"@nn ;
     skos:related los:010015 ;
+    euvoc:status concept-status:CURRENT .
+
+los:120057 a skos:Concept ;
+    xkos:inclusionNote "Inntektssikring ved fravær fra arbeid for å pleie barn med behov for kontinuerlig tilsyn og pleie som følge av sykdom eller skade. Omfatter også pleie av voksne med utviklingshemming ved livstruende eller annen svært alvorlig sykdom."@nb,
+        "Inntektssikring ved fråvær frå arbeid for å pleie barn som treng kontinuerleg tilsyn og pleie på grunn av sjukdom eller skade. Omfattar òg pleie av vaksne med utviklingshemming ved livstruande eller annan svært alvorleg sjukdom."@nn ;
+    skos:broader los:120011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Attendance allowance for a sick child or an adult with an intellectual disability"@en,
+        "Pleiepenger for sykt barn eller voksen med utviklingshemming"@nb,
+        "Pleiepengar for sjukt barn eller vaksen med utviklingshemming"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:120058 a skos:Concept ;
+    xkos:inclusionNote "Inntektssikring ved fravær fra arbeid for å pleie en nærstående hjemme i livets sluttfase."@nb,
+        "Inntektssikring ved fråvær frå arbeid for å pleie ein nærståande heime i sluttfasen av livet."@nn ;
+    skos:broader los:120011 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Attendance allowance for end-of-life care"@en,
+        "Pleiepenger i livets sluttfase"@nb,
+        "Pleiepengar i sluttfasen av livet"@nn ;
+    skos:related los:040072 ;
     euvoc:status concept-status:CURRENT .
 
 los:130009 a skos:Concept ;
@@ -7378,20 +7396,6 @@ los:120004 a skos:Concept ;
         "Økonomisk rådgiving og gjeld"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120012 a skos:Concept ;
-    xkos:inclusionNote "foreldrepenger, svangerskapspenger og engangsstønad ved fødsel eller adopsjon"@nb,
-        "foreldrepengar, svangerskapspengar og eingongsstønad ved fødsel eller adopsjon"@nn ;
-    skos:altLabel "Inntektssikring og utgiftsdekning ved svangerskap, fødsel og adopsjon"@nb,
-        "Inntektssikring og utgiftsdekking ved svangerskap, fødsel og adopsjon"@nn ;
-    skos:broader los:120002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120036,
-        los:120037 ;
-    skos:prefLabel "Pregnancy, birth and adoption benefits"@en,
-        "Ytelser ved svangerskap, fødsel og adopsjon"@nb,
-        "Ytingar ved svangerskap, fødsel og adopsjon"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120013 a skos:Concept ;
     xkos:inclusionNote "barnepensjon, gravferdsstønad og ytelser til gjenlevende"@nb,
         "barnepensjon, gravferdsstønad og ytingar til attlevande"@nn ;
@@ -7487,6 +7491,17 @@ los:120055 a skos:Concept ;
         "Hjelpestønad"@nb,
         "Hjelpestønad"@nn ;
     skos:related los:040077 ;
+    euvoc:status concept-status:CURRENT .
+
+los:120059 a skos:Concept ;
+    xkos:inclusionNote "Inntektssikring under svangerskapet når arbeidet kan medføre risiko for det ufødte barnet og tilrettelegging eller omplassering ikke er tilstrekkelig. Omfatter også graderte svangerskapspenger."@nb,
+        "Inntektssikring under svangerskapet når arbeidet kan innebere ein risiko for det ufødde barnet og tilrettelegging eller omplassering ikkje er tilstrekkeleg. Omfattar òg graderte svangerskapspengar."@nn ;
+    skos:broader los:120012 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Pregnancy benefit"@en,
+        "Svangerskapspenger"@nb,
+        "Svangerskapspengar"@nn ;
+    skos:related los:010009 ;
     euvoc:status concept-status:CURRENT .
 
 los:130013 a skos:Concept ;
@@ -7873,23 +7888,6 @@ los:120003 a skos:Concept ;
         "Økonomisk sosialhjelp"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:120011 a skos:Concept ;
-    xkos:exclusionNote "Dette begrepet gjelder økonomiske ytelser til den som gir omsorg."@nb,
-        "Dette begrepet gjeld økonomiske ytingar til den som gir omsorg."@nn ;
-    xkos:inclusionNote "omsorgspenger, pleiepenger, opplæringspenger og ytelser ved sykdom hos barn eller andre nærstående"@nb,
-        "omsorgspengar, pleiepengar, opplæringspengar og ytingar ved sjukdom hos barn eller andre nærståande"@nn ;
-    skos:altLabel "Inntektssikring og utgiftsdekning ved sykdom i familien"@nb,
-        "Inntektssikring og utgiftsdekking ved sjukdom i familien"@nn ;
-    skos:broader los:120002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:120034,
-        los:120035,
-        los:120042 ;
-    skos:prefLabel "Benefits when a family member is ill"@en,
-        "Ytelser ved sykdom i familien"@nb,
-        "Ytingar ved sjukdom i familien"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120047 a skos:Concept ;
     xkos:inclusionNote "Støtte til dekning av ekstrautgifter ved arbeidsrettede tiltak, utredning, arbeidssøking og utdanning for å komme i eller beholde arbeid. Omfatter blant annet reise, flytting, bolig, overnatting, læremidler og pass av barn."@nb,
         "Støtte til dekning av ekstrautgifter ved arbeidsretta tiltak, utgreiing, arbeidssøking og utdanning for å kome i eller halde på arbeid. Omfattar mellom anna reise, flytting, bustad, overnatting, læremiddel og pass av barn."@nn ;
@@ -8240,6 +8238,19 @@ los:110007 a skos:Concept ;
         "Meirverdiavgift"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:120012 a skos:Concept ;
+    xkos:inclusionNote "Inntektssikring under svangerskapet og økonomisk støtte til foreldre i forbindelse med fødsel eller adopsjon."@nb,
+        "Inntektssikring under svangerskapet og økonomisk støtte til foreldre i samband med fødsel eller adopsjon."@nn ;
+    skos:broader los:120002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120036,
+        los:120037,
+        los:120059 ;
+    skos:prefLabel "Pregnancy, birth and adoption benefits"@en,
+        "Ytelser ved svangerskap, fødsel og adopsjon"@nb,
+        "Ytingar ved svangerskap, fødsel og adopsjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:120049 a skos:Concept ;
     xkos:inclusionNote "Offentlige ytelser som bidrar til å forsørge barn, blant annet støtte til løpende utgifter, inntektssikring for foreldre som er alene om omsorgen og støtte til pass av barn i forbindelse med arbeid."@nb,
         "Offentlege ytingar som bidreg til å forsørgje barn, mellom anna støtte til løpande utgifter, inntektssikring for foreldre som er åleine om omsorga og støtte til pass av barn i samband med arbeid."@nn ;
@@ -8441,6 +8452,20 @@ los:120006 a skos:Concept ;
         "Sosial inkludering og deltakelse"@nb,
         "Sosial inkludering og deltaking"@nn ;
     skos:related los:160004 ;
+    euvoc:status concept-status:CURRENT .
+
+los:120011 a skos:Concept ;
+    xkos:inclusionNote "Økonomiske ytelser som erstatter tapt arbeidsinntekt ved fravær fra arbeid for å ta vare på barn eller andre nærstående, eller for å få nødvendig opplæring i å gi slik omsorg."@nb,
+        "Økonomiske ytingar som erstattar tapt arbeidsinntekt ved fråvær frå arbeid for å ta vare på barn eller andre nærståande, eller for å få nødvendig opplæring i å gi slik omsorg."@nn ;
+    skos:broader los:120002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:120034,
+        los:120042,
+        los:120057,
+        los:120058 ;
+    skos:prefLabel "Income replacement benefits for caregivers"@en,
+        "Inntektssikring ved pleie og omsorg"@nb,
+        "Inntektssikring ved pleie og omsorg"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:130017 a skos:Concept ;

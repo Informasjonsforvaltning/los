@@ -41,6 +41,24 @@
 - «Sykepenger», «Arbeidsavklaringspenger» og «Uføretrygd» har fått presiserte merknader på bokmål og nynorsk. Sykepengeforsikring er omtalt under «Sykepenger». «Arbeidsavklaringspenger» beholder «AAP» som alternativ betegnelse og har fått «Se også» til «Arbeidsevne» ([#772](https://github.com/Informasjonsforvaltning/los/issues/772)).
 - «Yrkesskade og yrkessykdom» (`010015`) ligger under «Arbeid» og har «Se også» til «Arbeidsmiljø» og «Menerstatning» (`120056`). «Menerstatning» ligger under `120010` og dekker også menerstatning ved pasientskade. Begge de nye temaene inngår i «Stat». Bruk «Yrkesskade og yrkessykdom» for en skademelding og begge temaene for en søknad om menerstatning ved yrkesskade ([#775](https://github.com/Informasjonsforvaltning/los/issues/775)).
 
+### Pleie og omsorg
+
+«Ytelser ved sykdom i familien» (`120011`) heter nå «Inntektssikring ved pleie og omsorg». Behold eksisterende merking med `120011`. Temaet og alle fire undertemaene inngår direkte i «Stat». Av disse fem inngår alle unntatt «Pleiepenger i livets sluttfase» også direkte i «Alvorlig sykt barn» ([#783](https://github.com/Informasjonsforvaltning/los/issues/783)).
+
+**Sjekk eksisterende merking med «Pleiepenger» (`120035`).** Temaet er avviklet. Vurder hver ressurs og velg ett eller begge de nye temaene ([#784](https://github.com/Informasjonsforvaltning/los/issues/784)).
+
+- Bruk «Pleiepenger for sykt barn eller voksen med utviklingshemming» (`120057`) når et barn trenger kontinuerlig tilsyn og pleie på grunn av sykdom eller skade. Samme tema dekker pleie av voksne med utviklingshemming ved livstruende eller annen svært alvorlig sykdom.
+- Bruk «Pleiepenger i livets sluttfase» (`120058`) ved pleie av en nærstående hjemme i livets sluttfase. «Se også» knytter ytelsen til «Palliasjon».
+- Merk ressurser som sammenligner de to ordningene med begge temaene.
+
+«Omsorgspenger» (`120034`) og «Opplæringspenger» (`120042`) har fått tydeligere merknader på bokmål og nynorsk. Bruk «Omsorgspenger» for inntektssikring når barnet eller barnepasseren er syk. Bruk «Opplæringspenger» for inntektssikring under nødvendig opplæring i å ta vare på barnet. «Omfatter ikke» er fjernet fra begge temaene og fra `120011` ([#785](https://github.com/Informasjonsforvaltning/los/issues/785), [#786](https://github.com/Informasjonsforvaltning/los/issues/786)).
+
+### Svangerskap, fødsel og adopsjon
+
+«Svangerskapspenger» (`120059`) er nytt undertema ved siden av «Foreldrepenger» og «Engangsstønad ved fødsel og adopsjon». Det har «Se også» til «Tilrettelegging i arbeidslivet». Alle tre ytelsene og det overordnede temaet inngår direkte i «Stat» og «Få barn» ([#787](https://github.com/Informasjonsforvaltning/los/issues/787)).
+
+Behold «Ytelser ved svangerskap, fødsel og adopsjon» (`120012`) for samlede oversikter. Ressurser som bare gjelder svangerskapspenger, kan merkes med `120059`. Merknadene for `120012`, «Foreldrepenger» (`120036`) og «Engangsstønad ved fødsel og adopsjon» (`120037`) er presisert. Velg tema ut fra hvorfor ytelsen gis. Foreldrepenger kan også tas ut før fødselen ([#788](https://github.com/Informasjonsforvaltning/los/issues/788)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
