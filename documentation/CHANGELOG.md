@@ -15,6 +15,25 @@
 
 **Sjekk eksisterende merking med «Ytelser ved arbeidsledighet» (`120009`).** Temaet er avviklet. Vurder hver ressurs før ommerking. Bruk «Dagpenger» når ressursen gjelder dagpenger, og velg de aktuelle ytelsene når flere ordninger omtales. Bruk «Arbeidsledighet og permittering» når ressursen gjelder selve arbeidsledigheten eller permitteringen.
 
+### Ytelser til forsørgelse av barn og barnebidrag
+
+«Ytelser til forsørgelse av barn» (`120049`) har fem direkte undertemaer. Det overordnede temaet og alle fem ytelsene får `SOCI` som forslag via «Økonomiske ytelser og inntektssikring» ([#780](https://github.com/Informasjonsforvaltning/los/issues/780)).
+
+| Undertema | Lokal ID | Direkte medlemskap i samlinger |
+| --- | --- | --- |
+| Barnetrygd | `120050` | Stat og Få barn |
+| Kontantstøtte | `120051` | Stat og Få barn |
+| Bidragsforskudd | `120052` | Stat |
+| Overgangsstønad til enslig mor eller far | `120038` | Få barn |
+| Stønad til barnetilsyn | `120053` | Ingen |
+
+«Barnebidrag» (`030038`) ligger under «Foreldreskap» og inngår i «Stat». Bruk «Barnebidrag» for private avtaler, fastsettelse og innkreving av bidrag, og «Bidragsforskudd» for den offentlige ytelsen. «Se også» knytter de to temaene sammen. «Barnebidrag» har også en kobling til «Barnets bosted og samvær», og «Kontantstøtte» til «Barnehageplass» ([#766](https://github.com/Informasjonsforvaltning/los/issues/766), [#767](https://github.com/Informasjonsforvaltning/los/issues/767)).
+
+**Sjekk eksisterende merking med «Ytelser til enslig mor eller far» (`120008`).** Temaet er avviklet. Vurder hver ressurs før ommerking. Behold merking med `120038` selv om «Overgangsstønad» har fått et mer presist navn.
+
+- Velg den eller de ytelsene ressursen gjelder. Bruk `120049` for en samlet omtale av forsørgelsesytelsene. Oppgi «enslig mor eller far» som målgruppe der det er relevant.
+- Bruk «Stønad til barnetilsyn» for støtte til SFO mens forsørgeren er i arbeid. Bruk «Tilleggsstønader ved arbeidsrettet aktivitet» (`120047`) for dekning av SFO som ekstrautgift ved deltakelse i et arbeidsmarkedstiltak ([#773](https://github.com/Informasjonsforvaltning/los/issues/773)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.
