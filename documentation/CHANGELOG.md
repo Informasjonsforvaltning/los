@@ -246,6 +246,10 @@ To nye temaer i «Kommune» gjør det mulig å finne gebyrsatser, reduksjoner og
 
 Bruk begge temaene når et datasett sammenligner de to gebyrene på tvers av kommuner. Utgiveren kan da velge `ECON` som EU-datatema. Oppslagstabellen gir ingen automatiske forslag for de to gebyrene ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
+### EUs datatema for trafikk og transport
+
+«Trafikk og transport» (`130001`) har fått en direkte kobling til `TRAN` med `skos:broadMatch`. Oppslagstabellen foreslår `TRAN` for hovedtemaet og alle 99 undertemaer, med `130001` som kilde. For eksempel får «Ruteplanlegging for bil» forslaget via «Trafikkinformasjon». «Sjøkart» beholder sin egen direkte kobling til `TRAN` ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
+
 ## Los 4.0 – arbeidsutgave 4 (4.0.0-rc.1.4), 2026-12-16
 
 Arbeidsutgave 4 omfatter hele Los med endringene til og med [#739](https://github.com/Informasjonsforvaltning/los/pull/739). Vokabularet har 756 temaer, hvorav 17 er hovedtemaer, og 10 samlinger. Siden arbeidsutgave 3 har 48 temaer kommet til, 6 er avviklet og 16 har fått ny plassering i hierarkiet.

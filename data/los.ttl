@@ -9950,6 +9950,7 @@ los:100001 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:130001 a skos:Concept ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/TRAN> ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:130002,
         los:130003,
