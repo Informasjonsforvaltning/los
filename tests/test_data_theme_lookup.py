@@ -90,11 +90,13 @@ class DataThemeLookupTest(unittest.TestCase):
         source = (str(EU.SOCI), "120002")
         pairs = (
             ("010008", "120046"),  # Kvalifiseringsprogram og kvalifiseringsstønad
+            ("010009", "120059"),  # Tilrettelegging i arbeidslivet og svangerskapspenger
             ("010007", "120047"),  # Arbeidsmarkedstiltak og tilleggsstønader
             ("010007", "120048"),  # Arbeidsmarkedstiltak og tiltakspenger
             ("010012", "120030"),  # Arbeidsledighet og permittering ↔ Dagpenger
             ("010013", "120032"),  # Arbeidsevne og arbeidsavklaringspenger
             ("010015", "120056"),  # Yrkesskade og yrkessykdom ↔ Menerstatning
+            ("040072", "120058"),  # Palliasjon og pleiepenger i livets sluttfase
             ("040077", "120055"),  # Omsorgsstønad og hjelpestønad
             ("080015", "120051"),  # Barnehageplass og kontantstøtte
             ("030038", "120052"),  # Barnebidrag og bidragsforskudd
@@ -111,8 +113,8 @@ class DataThemeLookupTest(unittest.TestCase):
         self.assertEqual(set(self.graph.objects(LOS["010015"], SKOS.broadMatch)), set())
         self.assertEqual(self.suggestions("010015"), set())
 
-    def test_retired_benefit_groups_have_no_suggestions(self):
-        for code in ("120008", "120009"):  # Issues 780 and 782
+    def test_retired_benefit_topics_have_no_suggestions(self):
+        for code in ("120008", "120009", "120035"):  # Issues 780, 782 and 784
             with self.subTest(code=code):
                 self.assertEqual(self.suggestions(code), set())
 
