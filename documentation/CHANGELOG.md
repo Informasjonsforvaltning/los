@@ -1,5 +1,11 @@
 # Endringslogg
 
+## Endringer etter arbeidsutgave 5
+
+- «Yrkessjåførkompetanse» har nå «YSK» som alternativ betegnelse på både bokmål og nynorsk ([#563](https://github.com/Informasjonsforvaltning/los/issues/563)).
+- «Tilrettelagt fritid» omfatter også fritidsassistanse ved organisering og gjennomføring av aktiviteter. «Fritidskontakt» er tatt ut av merknaden og beholdt som alternativ betegnelse for «Støttekontakt». «Se også» knytter de to temaene sammen begge veier ([#660](https://github.com/Informasjonsforvaltning/los/issues/660)).
+- «Omfatter ikke» for «Dødsattest» viser nå til «Attester og utskrifter fra Folkeregisteret» på bokmål og «Attestar og utskrifter frå Folkeregisteret» på nynorsk ([#665](https://github.com/Informasjonsforvaltning/los/issues/665)).
+
 ## Los 4.0 – arbeidsutgave 5 (4.0.0-rc.1.5), 2026-12-21
 
 Arbeidsutgave 5 omfatter hele Los med endringene til og med [#811](https://github.com/Informasjonsforvaltning/los/pull/811). Vokabularet har 812 temaer, hvorav 18 er hovedtemaer, og 10 samlinger. «Privatøkonomi» er nytt hovedtema. Siden arbeidsutgave 4 har 60 temaer kommet til og fire er avviklet. Av temaene som er videreført, har 11 fått nytt navn på bokmål og fem har byttet direkte overordnet tema.
