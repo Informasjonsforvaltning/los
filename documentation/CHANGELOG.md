@@ -5,6 +5,8 @@
 - «Yrkessjåførkompetanse» har nå «YSK» som alternativ betegnelse på både bokmål og nynorsk ([#563](https://github.com/Informasjonsforvaltning/los/issues/563)).
 - «Tilrettelagt fritid» omfatter også fritidsassistanse ved organisering og gjennomføring av aktiviteter. «Fritidskontakt» er tatt ut av merknaden og beholdt som alternativ betegnelse for «Støttekontakt». «Se også» knytter de to temaene sammen begge veier ([#660](https://github.com/Informasjonsforvaltning/los/issues/660)).
 - «Omfatter ikke» for «Dødsattest» viser nå til «Attester og utskrifter fra Folkeregisteret» på bokmål og «Attestar og utskrifter frå Folkeregisteret» på nynorsk ([#665](https://github.com/Informasjonsforvaltning/los/issues/665)).
+- «Arbeidsforhold» omfatter blant annet ansettelsesformer og arbeidsavtaler. Regler om varsling ved permittering hører under «Rettigheter og plikter i arbeidslivet», som nå har gjensidig «Se også» med «Arbeidsledighet og permittering» ([#816](https://github.com/Informasjonsforvaltning/los/issues/816)).
+- Målinger av strålingsnivåer hører under «Stråling og strålevern». Tiltak for å beskytte mennesker og miljø mot stråling hører under «Strålevern». «Se også» knytter «Strålevern» og «CBRNE-hendelser» sammen begge veier ([#817](https://github.com/Informasjonsforvaltning/los/issues/817)).
 
 ## Los 4.0 – arbeidsutgave 5 (4.0.0-rc.1.5), 2026-12-21
 

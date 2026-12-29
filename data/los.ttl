@@ -2654,19 +2654,6 @@ los:100055 a skos:Concept ;
         "Brannberedskap"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:100056 a skos:Concept ;
-    xkos:inclusionNote "Beredskap og samarbeid mellom etater om å håndtere alvorlige hendelser med kjemiske stoffer (C, fra engelsk chemical), biologiske stoffer som kan gi sykdom (B), radioaktive stoffer eller strålekilder (R), nukleært materiale som kjernebrensel (N) eller eksplosiver (E)."@nb,
-        "Beredskap og samarbeid mellom etatar om å handtere alvorlege hendingar med kjemiske stoff (C, frå engelsk chemical), biologiske stoff som kan gi sjukdom (B), radioaktive stoff eller strålekjelder (R), nukleært materiale som kjernebrensel (N) eller eksplosiv (E)."@nn ;
-    skos:altLabel "CBRNE"@en,
-        "CBRNE"@nb,
-        "CBRNE"@nn ;
-    skos:broader los:100001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "CBRNE incidents"@en,
-        "CBRNE-hendelser"@nb,
-        "CBRNE-hendingar"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:110010 a skos:Concept ;
     xkos:inclusionNote "Skattemessig behandling av renter, utbytte og annen avkastning på kapital, samt gevinster og tap."@nb,
         "Skattemessig behandling av renter, utbyte og anna avkastning på kapital, og av gevinstar og tap."@nn ;
@@ -4648,6 +4635,8 @@ los:060043 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:070008 a skos:Concept ;
+    xkos:inclusionNote "Ioniserende og ikke-ioniserende stråling, strålekilder, radioaktivitet og måling og overvåking av strålingsnivåer i omgivelsene. Omfatter også strålevern."@nb,
+        "Ioniserande og ikkje-ioniserande stråling, strålekjelder, radioaktivitet og måling og overvaking av strålingsnivå i omgjevnadene. Omfattar òg strålevern."@nn ;
     skos:broader los:070001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:070042 ;
@@ -4770,16 +4759,6 @@ los:070039 a skos:Concept ;
     skos:prefLabel "Noise pollution"@en,
         "Støy"@nb,
         "Støy"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:070042 a skos:Concept ;
-    xkos:inclusionNote "ioniserende stråling, radioaktivitet, strålekilde, vern mot stråling"@nb,
-        "ioniserande stråling, radioaktivitet, strålekjelde, vern mot stråling"@nn ;
-    skos:broader los:070008 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Radiation protection"@en,
-        "Strålevern"@nb,
-        "Strålevern"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080022 a skos:Concept ;
@@ -5241,6 +5220,20 @@ los:100036 a skos:Concept ;
         "Krigsutflytting"@nb,
         "Krigsutflytting"@nn ;
     skos:related los:100018 ;
+    euvoc:status concept-status:CURRENT .
+
+los:100056 a skos:Concept ;
+    xkos:inclusionNote "Beredskap og samarbeid mellom etater om å håndtere alvorlige hendelser med kjemiske stoffer (C, fra engelsk chemical), biologiske stoffer som kan gi sykdom (B), radioaktive stoffer eller strålekilder (R), nukleært materiale som kjernebrensel (N) eller eksplosiver (E)."@nb,
+        "Beredskap og samarbeid mellom etatar om å handtere alvorlege hendingar med kjemiske stoff (C, frå engelsk chemical), biologiske stoff som kan gi sjukdom (B), radioaktive stoff eller strålekjelder (R), nukleært materiale som kjernebrensel (N) eller eksplosiv (E)."@nn ;
+    skos:altLabel "CBRNE"@en,
+        "CBRNE"@nb,
+        "CBRNE"@nn ;
+    skos:broader los:100001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "CBRNE incidents"@en,
+        "CBRNE-hendelser"@nb,
+        "CBRNE-hendingar"@nn ;
+    skos:related los:070042 ;
     euvoc:status concept-status:CURRENT .
 
 los:100057 a skos:Concept ;
@@ -6068,26 +6061,14 @@ los:180005 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:010002 a skos:Concept ;
-    xkos:inclusionNote "arbeidsavtale, arbeidsgiver, arbeidstaker, frilanser, fagorganisering, ansettelse, oppsigelse"@nb,
-        "arbeidsavtale, arbeidsgivar, arbeidstakar, frilansar, fagorganisering, tilsetjing, oppseiing"@nn ;
+    xkos:inclusionNote "Tilknytningen mellom arbeidsgiver og arbeidstaker, blant annet ansettelsesformer, arbeidsavtaler, stillingsprosent, endring og avslutning av arbeidsforhold. Omfatter også fagorganisering og skillet mellom ansettelse og frilansoppdrag."@nb,
+        "Tilknytinga mellom arbeidsgivar og arbeidstakar, mellom anna tilsetjingsformer, arbeidsavtalar, stillingsprosent, endring og avslutning av arbeidsforhold. Omfattar òg fagorganisering og skiljet mellom tilsetjing og frilansoppdrag."@nn ;
     skos:broader los:010001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:010004 ;
     skos:prefLabel "Employment relationship"@en,
         "Arbeidsforhold"@nb,
         "Arbeidsforhold"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:010004 a skos:Concept ;
-    xkos:inclusionNote "ferierettigheter, inkluderende arbeidsliv, lønnsfastsetting, sosial dumping, permisjon, permittering, sykefravær"@nb,
-        "ferierettar, inkluderande arbeidsliv, lønnsfastsetjing, sosial dumping, permisjon, permittering, sjukefråvær"@nn ;
-    skos:altLabel "Rettigheter og plikter"@nb,
-        "Rettar og plikter"@nn ;
-    skos:broader los:010002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Rights and obligations in working life"@en,
-        "Rettigheter og plikter i arbeidslivet"@nb,
-        "Rettar og plikter i arbeidslivet"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:010005 a skos:Concept ;
@@ -6123,17 +6104,6 @@ los:010010 a skos:Concept ;
     skos:prefLabel "Residence permit for work"@en,
         "Oppholdstillatelse for arbeid"@nb,
         "Opphaldsløyve for arbeid"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:010012 a skos:Concept ;
-    xkos:inclusionNote "arbeidsledig, permittert, mistet jobben, delvis arbeidsledig, tilbake i arbeid"@nb,
-        "arbeidslaus, permittert, mista jobben, delvis arbeidslaus, tilbake i arbeid"@nn ;
-    skos:broader los:010001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Unemployment and temporary layoff"@en,
-        "Arbeidsledighet og permittering"@nb,
-        "Arbeidsløyse og permittering"@nn ;
-    skos:related los:120030 ;
     euvoc:status concept-status:CURRENT .
 
 los:010013 a skos:Concept ;
@@ -6606,6 +6576,17 @@ los:070024 a skos:Concept ;
         "Avfallsinnsamling"@nb,
         "Avfallsinnsamling"@nn ;
     skos:related los:070055 ;
+    euvoc:status concept-status:CURRENT .
+
+los:070042 a skos:Concept ;
+    xkos:inclusionNote "Forebygging av skadelige virkninger av stråling på mennesker og miljø. Omfatter blant annet sikker bruk av strålekilder, skjerming, kontroll av stråledoser og tilsyn med strålebruk."@nb,
+        "Førebygging av skadelege verknader av stråling på menneske og miljø. Omfattar mellom anna trygg bruk av strålekjelder, skjerming, kontroll av stråledosar og tilsyn med strålebruk."@nn ;
+    skos:broader los:070008 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Radiation protection"@en,
+        "Strålevern"@nb,
+        "Strålevern"@nn ;
+    skos:related los:100056 ;
     euvoc:status concept-status:CURRENT .
 
 los:070055 a skos:Concept ;
@@ -7260,6 +7241,19 @@ los:180002 a skos:Concept ;
         los:180005 ;
     euvoc:status concept-status:CURRENT .
 
+los:010004 a skos:Concept ;
+    xkos:inclusionNote "Arbeidstakeres og arbeidsgiveres rettigheter og plikter, blant annet ved lønnsfastsetting, ferie, permisjon, sykefravær, permittering og oppsigelse. Omfatter også inkluderende arbeidsliv og tiltak mot sosial dumping."@nb,
+        "Rettane og pliktene til arbeidstakarar og arbeidsgivarar, mellom anna ved lønnsfastsetjing, ferie, permisjon, sjukefråvær, permittering og oppseiing. Omfattar òg inkluderande arbeidsliv og tiltak mot sosial dumping."@nn ;
+    skos:altLabel "Rettigheter og plikter"@nb,
+        "Rettar og plikter"@nn ;
+    skos:broader los:010002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Rights and obligations in working life"@en,
+        "Rettigheter og plikter i arbeidslivet"@nb,
+        "Rettar og plikter i arbeidslivet"@nn ;
+    skos:related los:010012 ;
+    euvoc:status concept-status:CURRENT .
+
 los:010006 a skos:Concept ;
     xkos:inclusionNote "CV, jobbsøknad, søknadsbrev, jobbintervju"@nb,
         "CV, jobbsøknad, søknadsbrev, jobbintervju"@nn ;
@@ -7291,6 +7285,18 @@ los:010011 a skos:Concept ;
     skos:prefLabel "Professional authorisation"@en,
         "Yrkesautorisasjon"@nb,
         "Yrkesautorisasjon"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:010012 a skos:Concept ;
+    xkos:inclusionNote "arbeidsledig, permittert, mistet jobben, delvis arbeidsledig, tilbake i arbeid"@nb,
+        "arbeidslaus, permittert, mista jobben, delvis arbeidslaus, tilbake i arbeid"@nn ;
+    skos:broader los:010001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Unemployment and temporary layoff"@en,
+        "Arbeidsledighet og permittering"@nb,
+        "Arbeidsløyse og permittering"@nn ;
+    skos:related los:010004,
+        los:120030 ;
     euvoc:status concept-status:CURRENT .
 
 los:010015 a skos:Concept ;
