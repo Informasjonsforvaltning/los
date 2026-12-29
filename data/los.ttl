@@ -107,6 +107,7 @@ los:001 a skos:Collection ;
         los:080045,
         los:080049,
         los:080064,
+        los:080102,
         los:090002,
         los:090018,
         los:090023,
@@ -198,6 +199,7 @@ los:002 a skos:Collection ;
         los:080038,
         los:080044,
         los:080064,
+        los:080102,
         los:090022,
         los:090024,
         los:100013,
@@ -274,6 +276,7 @@ los:003 a skos:Collection ;
         los:080040,
         los:080048,
         los:080055,
+        los:080102,
         los:100007,
         los:100008,
         los:100009,
@@ -1982,14 +1985,6 @@ los:080101 a skos:Concept ;
         "Innlosjering"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:080102 a skos:Concept ;
-    skos:broader los:080012 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Safe and positive school environment"@en,
-        "Trygt og godt skolemiljø"@nb,
-        "Trygt og godt skulemiljø"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:080103 a skos:Concept ;
     xkos:inclusionNote "Mobbing og andre krenkelser i skolemiljøet, også digitalt. Omfatter forekomst, forebygging, avdekking og oppfølging."@nb,
         "Mobbing og andre krenkingar i skulemiljøet, òg digitalt. Omfattar førekomst, førebygging, avdekking og oppfølging."@nn ;
@@ -2042,16 +2037,6 @@ los:080108 a skos:Concept ;
     skos:prefLabel "Completion rate in education"@en,
         "Gjennomføring i utdanning"@nb,
         "Gjennomføring i utdanning"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:080109 a skos:Concept ;
-    xkos:inclusionNote "fysiske, digitale, pedagogiske, psykososiale og organisatoriske forhold ved læringsmiljøet, inkludert universell utforming av læringsmiljøet. Dette omfatter også studiemiljø ved fagskoler, høyskoler og universiteter."@nb,
-        "fysiske, digitale, pedagogiske, psykososiale og organisatoriske forhold ved læringsmiljøet, inkludert universell utforming av læringsmiljøet. Dette omfattar også studiemiljø ved fagskular, høgskular og universitet."@nn ;
-    skos:broader los:080001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Learning environment"@en,
-        "Læringsmiljø"@nb,
-        "Læringsmiljø"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080111 a skos:Concept ;
@@ -5017,6 +5002,17 @@ los:080074 a skos:Concept ;
         "Tospråkleg opplæring i fag"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080109 a skos:Concept ;
+    xkos:inclusionNote "Fysiske, digitale, pedagogiske, psykososiale og organisatoriske forhold som påvirker læring på tvers av opplærings- og utdanningsnivåer. Omfatter blant annet læringskultur, universell utforming av læringsmiljøet og studiemiljø ved fagskoler, høyskoler og universiteter."@nb,
+        "Fysiske, digitale, pedagogiske, psykososiale og organisatoriske forhold som påverkar læring på tvers av opplærings- og utdanningsnivå. Omfattar mellom anna læringskultur, universell utforming av læringsmiljøet og studiemiljø ved fagskular, høgskular og universitet."@nn ;
+    skos:broader los:080001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Learning environment"@en,
+        "Læringsmiljø"@nb,
+        "Læringsmiljø"@nn ;
+    skos:related los:080012 ;
+    euvoc:status concept-status:CURRENT .
+
 los:080110 a skos:Concept ;
     xkos:inclusionNote "veiledning om valg av utdanning og yrke og om karriereskifte, karriereinformasjon, karrierelæring og utvikling av karrierekompetanse, blant annet gjennom tilbud ved karrieresentre"@nb,
         "rettleiing om val av utdanning og yrke og om karriereskifte, karriereinformasjon, karrierelæring og utvikling av karrierekompetanse, mellom anna gjennom tilbod ved karrieresenter"@nn ;
@@ -7732,6 +7728,19 @@ los:080071 a skos:Concept ;
         "Morsmålsbasert opplæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080102 a skos:Concept ;
+    xkos:inclusionNote "Elevenes rett til et trygt og godt fysisk og psykososialt skolemiljø og skolens plikt til å forebygge brudd på denne retten. Omfatter også skolens aktivitetsplikt, skriftlige tiltaksplaner og statsforvalterens håndheving i saker om det psykososiale skolemiljøet."@nb,
+        "Elevane sin rett til eit trygt og godt fysisk og psykososialt skulemiljø og skulen si plikt til å førebyggje brot på denne retten. Omfattar òg aktivitetsplikta til skulen, skriftlege tiltaksplanar og korleis statsforvaltaren handhevar reglane i saker om det psykososiale skulemiljøet."@nn ;
+    skos:altLabel "Safe and positive school environment"@en,
+        "Trygt og godt skolemiljø"@nb,
+        "Trygt og godt skulemiljø"@nn ;
+    skos:broader los:080012 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Right to a safe and positive school environment"@en,
+        "Rett til et trygt og godt skolemiljø"@nb,
+        "Rett til eit trygt og godt skulemiljø"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:080104 a skos:Concept ;
     xkos:inclusionNote "internasjonale og interkulturelle dimensjoner i opplæring og utdanning, blant annet internasjonalt utdanningssamarbeid, læringsmobilitet og internasjonalisering hjemme"@nb,
         "internasjonale og interkulturelle dimensjonar i opplæring og utdanning, mellom anna internasjonalt utdanningssamarbeid, læringsmobilitet og internasjonalisering heime"@nn ;
@@ -9677,25 +9686,6 @@ los:040010 a skos:Concept ;
         "Hjelpemiddel"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:080012 a skos:Concept ;
-    skos:altLabel "Skolemiljø"@nb,
-        "Skulemiljø"@nn ;
-    skos:broader los:080001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:080059,
-        los:080060,
-        los:080061,
-        los:080062,
-        los:080063,
-        los:080064,
-        los:080065,
-        los:080101,
-        los:080102 ;
-    skos:prefLabel "School environment and pupil welfare"@en,
-        "Skolemiljø og elevvelferd"@nb,
-        "Skulemiljø og elevvelferd"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:120002 a skos:Concept ;
     xkos:exclusionNote "Økonomisk sosialhjelp til livsopphold og akutt økonomisk hjelp hører under «Økonomisk sosialhjelp». Bostøtte hører under «Boligsosial støtte»."@nb,
         "Økonomisk sosialhjelp til livsopphald og akutt økonomisk hjelp høyrer under «Økonomisk sosialhjelp». Bustøtte høyrer under «Bustadsosial støtte»."@nn ;
@@ -9814,6 +9804,28 @@ los:060001 a skos:Concept ;
         "Kultur, idrett og fritid"@nb,
         "Kultur, idrett og fritid"@nn ;
     skos:topConceptOf <https://id.norge.no/los> ;
+    euvoc:status concept-status:CURRENT .
+
+los:080012 a skos:Concept ;
+    xkos:inclusionNote "Elevenes fysiske og psykososiale skolemiljø og velferdstilbud knyttet til skolehverdagen, blant annet skolemat, skolebibliotek, skoleskyss, innlosjering og ulykkesforsikring."@nb,
+        "Det fysiske og psykososiale skulemiljøet til elevane og velferdstilbod knytte til skulekvardagen, mellom anna skulemat, skulebibliotek, skuleskyss, innlosjering og ulykkesforsikring."@nn ;
+    skos:altLabel "Skolemiljø"@nb,
+        "Skulemiljø"@nn ;
+    skos:broader los:080001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:080059,
+        los:080060,
+        los:080061,
+        los:080062,
+        los:080063,
+        los:080064,
+        los:080065,
+        los:080101,
+        los:080102 ;
+    skos:prefLabel "School environment and pupil welfare"@en,
+        "Skolemiljø og elevvelferd"@nb,
+        "Skulemiljø og elevvelferd"@nn ;
+    skos:related los:080109 ;
     euvoc:status concept-status:CURRENT .
 
 los:100005 a skos:Concept ;
