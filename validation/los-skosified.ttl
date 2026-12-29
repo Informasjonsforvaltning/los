@@ -2061,6 +2061,18 @@ los:080109 a skos:Concept ;
         "Læringsmiljø"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:080111 a skos:Concept ;
+    xkos:inclusionNote "Studieprogrammer, enkeltemner og andre utdanningstilbud ved universiteter og høyskoler, blant annet fagområder, studiesteder, gradsnivå, omfang og undervisningsformer."@nb,
+        "Studieprogram, enkeltemne og andre utdanningstilbod ved universitet og høgskular, mellom anna fagområde, studiestader, gradsnivå, omfang og undervisningsformer."@nn ;
+    skos:altLabel "Studietilbud ved universiteter og høyskoler"@nb,
+        "Studietilbod ved universitet og høgskular"@nn ;
+    skos:broader los:080006 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Study programmes and courses at universities and university colleges"@en,
+        "Utdanningstilbud ved universiteter og høyskoler"@nb,
+        "Utdanningstilbod ved universitet og høgskular"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:090007 a skos:Concept ;
     skos:altLabel "Boligkjøp"@nb,
         "boligsalg"@nb,
@@ -4861,13 +4873,13 @@ los:080036 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:080037 a skos:Concept ;
-    skos:altLabel "Fagskole"@nb,
-        "Fagskule"@nn ;
+    xkos:inclusionNote "Utdanninger som tilbys ved fagskoler, blant annet fagområder, studiesteder, omfang og undervisningsformer."@nb,
+        "Utdanningar som blir tilbydde ved fagskular, mellom anna fagområde, studiestader, omfang og undervisningsformer."@nn ;
     skos:broader los:080005 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Higher vocational education programme"@en,
-        "Fagskoleutdanning"@nb,
-        "Fagskuleutdanning"@nn ;
+        "Utdanningstilbud ved fagskoler"@nb,
+        "Utdanningstilbod ved fagskular"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080038 a skos:Concept ;
@@ -7668,6 +7680,10 @@ los:070035 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:080005 a skos:Concept ;
+    xkos:inclusionNote "Høyere yrkesfaglig utdanning ved fagskoler, blant annet organisering, finansiering, kvalitet og utvikling av utdanningsområdet."@nb,
+        "Høgare yrkesfagleg utdanning ved fagskular, mellom anna organisering, finansiering, kvalitet og utvikling av utdanningsområdet."@nn ;
+    skos:altLabel "Fagskoleutdanning"@nb,
+        "Fagskuleutdanning"@nn ;
     skos:broader los:080001 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:narrower los:080037,
@@ -8703,18 +8719,6 @@ los:070007 a skos:Concept ;
         "Forureining"@nn ;
     euvoc:status concept-status:CURRENT .
 
-los:080006 a skos:Concept ;
-    skos:broader los:080001 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:080039,
-        los:080040,
-        los:080041,
-        los:080042 ;
-    skos:prefLabel "Higher education"@en,
-        "Høyere utdanning"@nb,
-        "Høgare utdanning"@nn ;
-    euvoc:status concept-status:CURRENT .
-
 los:080013 a skos:Concept ;
     xkos:inclusionNote "tilpasset opplæring og individuell tilrettelegging, blant annet tilrettelegging av studiesituasjon, undervisning, praksis og eksamen i høyere utdanning og fagskole"@nb,
         "tilpassa opplæring og individuell tilrettelegging, mellom anna tilrettelegging av studiesituasjon, undervisning, praksis og eksamen i høgare utdanning og fagskule"@nn ;
@@ -8936,6 +8940,19 @@ los:050005 a skos:Concept ;
     skos:prefLabel "Power of attorney and guardianship"@en,
         "Fullmakt og vergemål"@nb,
         "Fullmakt og verjemål"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:080006 a skos:Concept ;
+    skos:broader los:080001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:080039,
+        los:080040,
+        los:080041,
+        los:080042,
+        los:080111 ;
+    skos:prefLabel "Higher education"@en,
+        "Høyere utdanning"@nb,
+        "Høgare utdanning"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:080007 a skos:Concept ;
