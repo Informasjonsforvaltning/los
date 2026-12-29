@@ -36,7 +36,7 @@ class DataThemeLookupTest(unittest.TestCase):
             "JUST": ("020028", "020029", "020031", "050005", "050008", "050035", "050037", "090038"),
             "EDUC": (
                 "060021", "060045", "060046", "060047",
-                "060048", "060049", "060050", "060051", "060052", "060053", "120015",
+                "060048", "060049", "060050", "060051", "060052", "060053", "080001", "120015",
             ),
             "ECON": ("090037", "110009", "110023", "110029", "110030", "110031"),
             "AGRI": ("140011",),
@@ -68,23 +68,51 @@ class DataThemeLookupTest(unittest.TestCase):
                     self.assertEqual(self.suggestions(code), {(str(EU[theme]), source)})
                     self.assertNotIn((LOS[code], SKOS.broadMatch, EU[theme]), self.graph)
 
-    def test_transport_suggestions_follow_the_hierarchy(self):
-        source = "130001"
+    def assert_branch_suggestions(self, source, theme):
+        """Check that only the root maps directly and every topic gets exactly one suggestion."""
         parent = LOS[source]
         branch = set(self.graph.transitive_subjects(SKOS.broader, parent))
-        self.assertIn(LOS["130065"], branch)  # Ruteplanlegging for bil
-        self.assertIn(LOS["150004"], branch)  # Vegnett has an ID from Infrastruktur.
         for topic in branch - {parent}:
-            self.assertNotIn((topic, SKOS.broadMatch, EU.TRAN), self.graph)
+            self.assertNotIn((topic, SKOS.broadMatch, theme), self.graph)
         rows = [
             (LOS[row["los_id"]], row["data_theme_uri"], row["kilde_los_id"])
             for row in self.rows if LOS[row["los_id"]] in branch or row["kilde_los_id"] == source
         ]
-        self.assertCountEqual(rows, [(topic, str(EU.TRAN), source) for topic in branch])
+        self.assertCountEqual(rows, [(topic, str(theme), source) for topic in branch])
+        return branch
+
+    def test_transport_suggestions_follow_the_hierarchy(self):
+        branch = self.assert_branch_suggestions("130001", EU.TRAN)
+        self.assertIn(LOS["130065"], branch)  # Ruteplanlegging for bil
+        self.assertIn(LOS["150004"], branch)  # Vegnett has an ID from Infrastruktur.
 
         # The link from Fiskefartøy must not transfer TRAN to Fiskeri og havbruk.
         self.assertIn((LOS["130042"], SKOS.related, LOS["140016"]), self.graph)
         self.assertEqual(self.suggestions("140016"), {(str(EU.AGRI), "140011")})
+
+    def test_education_suggestions_follow_the_hierarchy(self):
+        branch = self.assert_branch_suggestions("080001", EU.EDUC)
+        for code in ("080037", "080048", "080049", "080064", "080111"):
+            self.assertIn(LOS[code], branch)
+
+        # Related topics outside the education hierarchy keep their own suggestions.
+        for inside, outside in (("080015", "120051"), ("080110", "010014"), ("080049", "060004")):
+            self.assertIn((LOS[inside], SKOS.related, LOS[outside]), self.graph)
+            self.assertNotIn((str(EU.EDUC), "080001"), self.suggestions(outside))
+        self.assertEqual(self.suggestions("120051"), {(str(EU.SOCI), "120002")})
+        self.assertNotIn(str(EU.EDUC), {uri for uri, _ in self.suggestions("010014")})
+
+    def test_folk_high_school_and_municipal_school_of_arts(self):
+        parent, retired = LOS["080001"], LOS["080008"]
+        self.assertNotIn(retired, self.graph.all_nodes())
+        self.assertFalse(self.suggestions("080008"))
+        for code, collection in (("080048", "003"), ("080049", "001")):
+            topic = LOS[code]
+            self.assertEqual(set(self.graph.objects(topic, SKOS.broader)), {parent})
+            self.assertIn((parent, SKOS.narrower, topic), self.graph)
+            self.assertIn((LOS[collection], SKOS.member, topic), self.graph)
+        self.assertIn((LOS["060004"], SKOS.related, LOS["080049"]), self.graph)
+        self.assertNotIn((LOS["080048"], SKOS.related, LOS["120015"]), self.graph)
 
     def test_estate_topics_share_one_direct_just_mapping(self):
         source = "050008"
