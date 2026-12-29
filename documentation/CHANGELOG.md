@@ -7,6 +7,9 @@
 - «Omfatter ikke» for «Dødsattest» viser nå til «Attester og utskrifter fra Folkeregisteret» på bokmål og «Attestar og utskrifter frå Folkeregisteret» på nynorsk ([#665](https://github.com/Informasjonsforvaltning/los/issues/665)).
 - «Arbeidsforhold» omfatter blant annet ansettelsesformer og arbeidsavtaler. Regler om varsling ved permittering hører under «Rettigheter og plikter i arbeidslivet», som nå har gjensidig «Se også» med «Arbeidsledighet og permittering» ([#816](https://github.com/Informasjonsforvaltning/los/issues/816)).
 - Målinger av strålingsnivåer hører under «Stråling og strålevern». Tiltak for å beskytte mennesker og miljø mot stråling hører under «Strålevern». «Se også» knytter «Strålevern» og «CBRNE-hendelser» sammen begge veier ([#817](https://github.com/Informasjonsforvaltning/los/issues/817)).
+- «Amming» er flyttet fra «Barsel» til «Ernæring». Eksisterende merking med «Amming» kan beholdes. Ressurser som bare er merket med «Amming», inngår nå i uttrekk på «Ernæring» og «Helsefremming og forebygging» og faller ut av uttrekk på «Barsel» og «Svangerskap og fødsel». «Barsel» og «Amming» har fått «Omfatter» og gjensidig «Se også». Begge er fortsatt med i «Få barn» ([#818](https://github.com/Informasjonsforvaltning/los/issues/818)).
+- «Allmennlegetjenester» er nytt tema under «Helse og omsorg». «Fastlege» og «Legevakt» er flyttet under «Allmennlegetjenester» og beholder sine ID-er. Alle tre er direkte medlemmer av «Kommune» ([#819](https://github.com/Informasjonsforvaltning/los/issues/819)).
+- Oppslagstabellen for EUs Data Theme foreslår nå «Helse» (HEAL) for «Amming» via «Helsefremming og forebygging» og direkte for «Allmennlegetjenester». «Fastlege» og «Legevakt» beholder sine direkte koblinger ([#474](https://github.com/Informasjonsforvaltning/los/issues/474)).
 
 ## Los 4.0 – arbeidsutgave 5 (4.0.0-rc.1.5), 2026-12-21
 

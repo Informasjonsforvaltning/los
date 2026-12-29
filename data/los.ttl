@@ -66,6 +66,7 @@ los:001 a skos:Collection ;
         los:040093,
         los:040099,
         los:040100,
+        los:040101,
         los:050006,
         los:050007,
         los:050016,
@@ -725,17 +726,6 @@ los:040017 a skos:Concept ;
     skos:prefLabel "Screening"@en,
         "Screening"@nb,
         "Screening"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:040018 a skos:Concept ;
-    skos:altLabel "Diet"@en,
-        "Kosthold"@nb,
-        "Kosthald"@nn ;
-    skos:broader los:040002 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Nutrition"@en,
-        "Ernæring"@nb,
-        "Ernæring"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040019 a skos:Concept ;
@@ -4066,6 +4056,18 @@ los:040016 a skos:Concept ;
         "Vaksinasjon"@nn ;
     euvoc:status concept-status:CURRENT .
 
+los:040018 a skos:Concept ;
+    skos:altLabel "Diet"@en,
+        "Kosthold"@nb,
+        "Kosthald"@nn ;
+    skos:broader los:040002 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040065 ;
+    skos:prefLabel "Nutrition"@en,
+        "Ernæring"@nb,
+        "Ernæring"@nn ;
+    euvoc:status concept-status:CURRENT .
+
 los:040022 a skos:Concept ;
     xkos:inclusionNote "miljørettet helsevern og helsemessige forhold i omgivelsene"@nb,
         "miljøretta helsevern og helsemessige forhold i omgjevnadene"@nn ;
@@ -4183,17 +4185,6 @@ los:040061 a skos:Concept ;
     skos:prefLabel "Childbirth"@en,
         "Fødsel"@nb,
         "Fødsel"@nn ;
-    euvoc:status concept-status:CURRENT .
-
-los:040065 a skos:Concept ;
-    skos:altLabel "Breast milk feeding"@en,
-        "Morsmelkgiving"@nb,
-        "Morsmjølkgiving"@nn ;
-    skos:broader los:040062 ;
-    skos:inScheme <https://id.norge.no/los> ;
-    skos:prefLabel "Breastfeeding"@en,
-        "Amming"@nb,
-        "Amming"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:040068 a skos:Concept ;
@@ -6292,15 +6283,17 @@ los:040056 a skos:Concept ;
     euvoc:status concept-status:CURRENT .
 
 los:040062 a skos:Concept ;
+    xkos:inclusionNote "Tiden etter fødselen, blant annet barselopphold, barselomsorg og oppfølging av mor og barn i barseltiden."@nb,
+        "Tida etter fødselen, mellom anna barselopphald, barselomsorg og oppfølging av mor og barn i barseltida."@nn ;
     skos:altLabel "Postnatal period"@en,
         "Barseltid"@nb,
         "Barseltid"@nn ;
     skos:broader los:040011 ;
     skos:inScheme <https://id.norge.no/los> ;
-    skos:narrower los:040065 ;
     skos:prefLabel "Postpartum period"@en,
         "Barsel"@nb,
         "Barsel"@nn ;
+    skos:related los:040065 ;
     euvoc:status concept-status:CURRENT .
 
 los:040064 a skos:Concept ;
@@ -6310,6 +6303,20 @@ los:040064 a skos:Concept ;
         "Assistert befruktning"@nb,
         "Assistert befruktning"@nn ;
     skos:related los:040084 ;
+    euvoc:status concept-status:CURRENT .
+
+los:040065 a skos:Concept ;
+    xkos:inclusionNote "Amming og morsmelk som ernæring for barn, blant annet ammeveiledning, ammeproblemer, pumping og oppbevaring av morsmelk."@nb,
+        "Amming og morsmjølk som ernæring for barn, mellom anna ammerettleiing, ammeproblem, pumping og oppbevaring av morsmjølk."@nn ;
+    skos:altLabel "Breast milk feeding"@en,
+        "Morsmelkgiving"@nb,
+        "Morsmjølkgiving"@nn ;
+    skos:broader los:040018 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:prefLabel "Breastfeeding"@en,
+        "Amming"@nb,
+        "Amming"@nn ;
+    skos:related los:040062 ;
     euvoc:status concept-status:CURRENT .
 
 los:040072 a skos:Concept ;
@@ -6341,7 +6348,7 @@ los:040090 a skos:Concept ;
     xkos:inclusionNote "Kommunal legevakttjeneste for helsehjelp som ikke kan vente når fastlegen er utilgjengelig. Omfatter kontakt med legevaktsentralen på 116 117, vurdering av henvendelser og konsultasjoner ved legevakten."@nb,
         "Kommunal legevaktteneste for helsehjelp som ikkje kan vente når fastlegen er utilgjengeleg. Omfattar kontakt med legevaktsentralen på 116 117, vurdering av førespurnader og konsultasjonar ved legevakta."@nn ;
     skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
-    skos:broader los:040001 ;
+    skos:broader los:040101 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Out-of-hours medical service"@en,
         "Legevakt"@nb,
@@ -6353,7 +6360,7 @@ los:040093 a skos:Concept ;
     xkos:inclusionNote "Fastlegeordningen, valg og bytte av fastlege, ventelister, fastlegelister, fastlegeavtaler, tilgang til fastlege og kapasitet i fastlegetjenesten."@nb,
         "Fastlegeordninga, val og byte av fastlege, ventelister, fastlegelister, fastlegeavtalar, tilgang til fastlege og kapasitet i fastlegetenesta."@nn ;
     skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
-    skos:broader los:040001 ;
+    skos:broader los:040101 ;
     skos:inScheme <https://id.norge.no/los> ;
     skos:prefLabel "Regular general practitioner"@en,
         "Fastlege"@nb,
@@ -7468,6 +7475,19 @@ los:040092 a skos:Concept ;
     skos:prefLabel "Prison health services"@en,
         "Fengselshelsetjeneste"@nb,
         "Fengselshelseteneste"@nn ;
+    euvoc:status concept-status:CURRENT .
+
+los:040101 a skos:Concept ;
+    xkos:inclusionNote "Fastlegeordningen, legevakt og allmennmedisinske tjenester i blant annet sykehjem, fengsel, helsestasjoner og skolehelsetjenesten. Planlegging, organisering, bemanning og kapasitet i allmennlegetjenesten."@nb,
+        "Fastlegeordninga, legevakt og allmennmedisinske tenester mellom anna på sjukeheimar, i fengsel, på helsestasjonar og i skulehelsetenesta. Planlegging, organisering, bemanning og kapasitet i allmennlegetenesta."@nn ;
+    skos:broadMatch <http://publications.europa.eu/resource/authority/data-theme/HEAL> ;
+    skos:broader los:040001 ;
+    skos:inScheme <https://id.norge.no/los> ;
+    skos:narrower los:040090,
+        los:040093 ;
+    skos:prefLabel "General practitioner services"@en,
+        "Allmennlegetjenester"@nb,
+        "Allmennlegetenester"@nn ;
     euvoc:status concept-status:CURRENT .
 
 los:050006 a skos:Concept ;
@@ -10102,12 +10122,11 @@ los:040001 a skos:Concept ;
         los:040045,
         los:040054,
         los:040084,
-        los:040090,
         los:040091,
         los:040092,
-        los:040093,
         los:040099,
-        los:040100 ;
+        los:040100,
+        los:040101 ;
     skos:prefLabel "Health and care"@en,
         "Helse og omsorg"@nb,
         "Helse og omsorg"@nn ;
