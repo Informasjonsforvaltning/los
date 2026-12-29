@@ -44,7 +44,7 @@ class DataThemeLookupTest(unittest.TestCase):
             "HEAL": (
                 "040002", "040007", "040008", "040045", "040054",
                 "040084", "040090", "040091", "040092", "040093",
-                "040099", "040100",
+                "040099", "040100", "040101",
             ),
         }
         for theme, codes in groups.items():
@@ -60,7 +60,7 @@ class DataThemeLookupTest(unittest.TestCase):
             ("050047", "GOVE", ("050048", "050049", "050050")),
             ("140011", "AGRI", ("140012", "140037", "140038", "140039")),
             ("040007", "HEAL", ("040074", "040075", "040076", "040085", "040086", "040089")),
-            ("040002", "HEAL", ("040020", "040021", "040087", "040088")),
+            ("040002", "HEAL", ("040018", "040020", "040021", "040065", "040087", "040088")),
         )
         for source, theme, codes in groups:
             for code in codes:
@@ -265,18 +265,43 @@ class DataThemeLookupTest(unittest.TestCase):
                 for code in descendants:
                     self.assertFalse(list(self.graph.objects(LOS[code], SKOS.broadMatch)))
 
-    def test_gp_and_patient_travel_hierarchy_and_links(self):
-        gp, travel = LOS["040093"], LOS["040049"]
-        self.assertEqual(set(self.graph.objects(gp, SKOS.broader)), {LOS["040001"]})
-        self.assertIn((LOS["001"], SKOS.member, gp), self.graph)
+    def test_breastfeeding_under_nutrition_and_related_to_postpartum_period(self):
+        nutrition, postpartum, breastfeeding = LOS["040018"], LOS["040062"], LOS["040065"]
+        for topic, parent in (
+            (nutrition, LOS["040002"]), (breastfeeding, nutrition), (postpartum, LOS["040011"]),
+        ):
+            self.assertEqual(set(self.graph.objects(topic, SKOS.broader)), {parent})
+            self.assertIn((parent, SKOS.narrower, topic), self.graph)
+        self.assertNotIn((postpartum, SKOS.narrower, breastfeeding), self.graph)
+        for topic in (postpartum, breastfeeding):
+            self.assertIn((LOS["010"], SKOS.member, topic), self.graph)
+        self.assertIn((postpartum, SKOS.related, breastfeeding), self.graph)
+        self.assertIn((breastfeeding, SKOS.related, postpartum), self.graph)
+        # The related link to breastfeeding must not transfer HEAL to postpartum care.
+        self.assertEqual(self.suggestions("040062"), set())
+
+    def test_general_practitioner_services_hierarchy_memberships_and_links(self):
+        services, gp, urgent_care = LOS["040101"], LOS["040093"], LOS["040090"]
+        self.assertEqual(set(self.graph.objects(services, SKOS.broader)), {LOS["040001"]})
+        self.assertIn((LOS["040001"], SKOS.narrower, services), self.graph)
+        self.assertEqual(set(self.graph.objects(services, SKOS.narrower)), {gp, urgent_care})
+        for topic in (gp, urgent_care):
+            self.assertEqual(set(self.graph.objects(topic, SKOS.broader)), {services})
+            self.assertNotIn((LOS["040001"], SKOS.narrower, topic), self.graph)
+        for topic in (services, gp, urgent_care):
+            self.assertIn((LOS["001"], SKOS.member, topic), self.graph)
+        self.assertIn((gp, SKOS.related, urgent_care), self.graph)
+        self.assertIn((urgent_care, SKOS.related, gp), self.graph)
+
+    def test_patient_travel_hierarchy_and_links(self):
+        travel = LOS["040049"]
         self.assertEqual(set(self.graph.objects(travel, SKOS.broader)), {LOS["040008"]})
         self.assertIn((LOS["005"], SKOS.member, travel), self.graph)
         self.assertEqual(set(self.graph.objects(travel, SKOS.narrower)), {LOS["040094"], LOS["040095"]})
         for code in ("040094", "040095"):
             self.assertEqual(set(self.graph.objects(LOS[code], SKOS.broader)), {travel})
-        for left, right in ((gp, LOS["040090"]), (LOS["040095"], LOS["040080"])):
-            self.assertIn((left, SKOS.related, right), self.graph)
-            self.assertIn((right, SKOS.related, left), self.graph)
+        self.assertIn((LOS["040095"], SKOS.related, LOS["040080"]), self.graph)
+        self.assertIn((LOS["040080"], SKOS.related, LOS["040095"]), self.graph)
 
     def test_patient_injury_and_safety_hierarchy_memberships_and_links(self):
         injury, safety = LOS["040099"], LOS["040100"]
